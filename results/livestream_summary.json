@@ -1,0 +1,131 @@
+{
+ "skill_spread_sd_bb_per_hr": 3.8287117432125415,
+ "luck_sd_bb_per_sqrt_hr": 106.83313865096896,
+ "hours_for_skill_to_equal_luck": 778.5860797942621,
+ "split_half_winrate_spearman_50h_halves": 0.1603812566190385,
+ "split_half_n": 240,
+ "population_mean_bb_per_hr": 0.8059911346892588,
+ "wls_bb_per_hr_per_10pp_gto_distance": {
+  "coef": -1.3932485138069164,
+  "se": 0.47541011234948105,
+  "p": 0.0035401191771733303
+ },
+ "players": 619,
+ "sessions": 21496,
+ "hours": 95542.15000000001,
+ "date_range": [
+  "2011-02-26",
+  "2026-12-08"
+ ],
+ "spearman_all": {
+  "gto_distance_vs_bb_per_hr": {
+   "rho": -0.128,
+   "p": 0.00433,
+   "n": 494
+  },
+  "gto_distance_vs_win_session_pct": {
+   "rho": -0.208,
+   "p": 3.01e-06,
+   "n": 494
+  },
+  "gto_distance_vs_result_volatility": {
+   "rho": 0.307,
+   "p": 2.97e-12,
+   "n": 494
+  },
+  "gto_distance_vs_style_sd_vpip": {
+   "rho": 0.471,
+   "p": 1.16e-28,
+   "n": 494
+  },
+  "vpip_vs_bb_per_hr_shrunk": {
+   "rho": -0.141,
+   "p": 0.00165,
+   "n": 494
+  },
+  "aggression_ratio_vs_bb_per_hr_shrunk": {
+   "rho": 0.17,
+   "p": 0.000142,
+   "n": 494
+  },
+  "style_consistency_vs_bb_per_hr_shrunk": {
+   "rho": 0.037,
+   "p": 0.417,
+   "n": 494
+  }
+ },
+ "spearman_100h_plus": {
+  "gto_distance_vs_bb_per_hr": {
+   "rho": -0.208,
+   "p": 0.002,
+   "n": 219
+  },
+  "gto_distance_vs_result_volatility": {
+   "rho": 0.389,
+   "p": 2.49e-09,
+   "n": 219
+  },
+  "gto_distance_vs_style_sd_vpip": {
+   "rho": 0.618,
+   "p": 1.99e-24,
+   "n": 219
+  },
+  "style_consistency_vs_bb_per_hr_shrunk": {
+   "rho": 0.089,
+   "p": 0.188,
+   "n": 219
+  }
+ },
+ "quintiles": {
+  "Q1 most GTO-like": {
+   "players": 99.0,
+   "mean_vpip": 29.207,
+   "mean_pfr": 17.658,
+   "pooled_bb_per_hr": 1.618,
+   "pct_players_winning": 0.586,
+   "median_sd_bb_sqrt_hr": 88.641,
+   "median_style_sd_vpip": 5.438,
+   "win_session_pct": 0.507
+  },
+  "Q2": {
+   "players": 99.0,
+   "mean_vpip": 34.756,
+   "mean_pfr": 16.784,
+   "pooled_bb_per_hr": 2.073,
+   "pct_players_winning": 0.626,
+   "median_sd_bb_sqrt_hr": 102.793,
+   "median_style_sd_vpip": 7.332,
+   "win_session_pct": 0.53
+  },
+  "Q3": {
+   "players": 98.0,
+   "mean_vpip": 39.132,
+   "mean_pfr": 17.985,
+   "pooled_bb_per_hr": 2.972,
+   "pct_players_winning": 0.531,
+   "median_sd_bb_sqrt_hr": 98.951,
+   "median_style_sd_vpip": 8.301,
+   "win_session_pct": 0.499
+  },
+  "Q4": {
+   "players": 99.0,
+   "mean_vpip": 45.226,
+   "mean_pfr": 19.003,
+   "pooled_bb_per_hr": 0.316,
+   "pct_players_winning": 0.465,
+   "median_sd_bb_sqrt_hr": 123.446,
+   "median_style_sd_vpip": 9.027,
+   "win_session_pct": 0.483
+  },
+  "Q5 least": {
+   "players": 99.0,
+   "mean_vpip": 55.306,
+   "mean_pfr": 21.356,
+   "pooled_bb_per_hr": -1.736,
+   "pct_players_winning": 0.444,
+   "median_sd_bb_sqrt_hr": 145.084,
+   "median_style_sd_vpip": 10.723,
+   "win_session_pct": 0.447
+  }
+ }
+}
