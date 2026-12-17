@@ -1,0 +1,10 @@
+solver/target/
+__pycache__/
+*.pyc
+.venv/
+data/raw/hrp/html/
+.DS_Store
+results/solves*.jsonl
+results/solver_run*.log
+data/processed/spots.jsonl
+data/processed/hands.jsonl
