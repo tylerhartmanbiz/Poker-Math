@@ -60,6 +60,11 @@ rows = [
     {"metric": "ls_rho_distance_stylesd_100h", "value": s["spearman_100h_plus"]["gto_distance_vs_style_sd_vpip"]["rho"]},
     {"metric": "ls_rho_distance_winrate_100h", "value": s["spearman_100h_plus"]["gto_distance_vs_bb_per_hr"]["rho"]},
     {"metric": "ls_rho_styleconsistency_winrate_100h", "value": s["spearman_100h_plus"]["style_consistency_vs_bb_per_hr_shrunk"]["rho"]},
+    {"metric": "flop_loss_pct_pot", "value": round(100 * f["by_street"]["flop"]["loss"], 2)},
+    {"metric": "turn_loss_pct_pot", "value": round(100 * f["by_street"]["turn"]["loss"], 2)},
+    {"metric": "river_loss_pct_pot", "value": round(100 * f["by_street"]["river"]["loss"], 2)},
+    {"metric": "flop_mistake_pct", "value": round(100 * f["by_street"]["flop"]["mistakes"], 1)},
+    {"metric": "turn_river_mistake_pct", "value": round(100 * (f["by_street"]["turn"]["mistakes"] * f["by_street"]["turn"]["n"] + f["by_street"]["river"]["mistakes"] * f["by_street"]["river"]["n"]) / (f["by_street"]["turn"]["n"] + f["by_street"]["river"]["n"]), 1)},
 ]
 pd.DataFrame(rows).to_csv(OUT / "headline.csv", index=False)
 print("exported", [p.name for p in OUT.glob("*.csv")])

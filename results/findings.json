@@ -1,77 +1,78 @@
 {
- "graded_hands": 201,
- "graded_decisions": 1041,
+ "graded_hands": 584,
+ "graded_decisions": 2919,
  "pluribus_reference": {
-  "ev_loss_pct_pot": 1.0310930294699963,
-  "mistake_rate": 0.06707317073170732,
+  "ev_loss_pct_pot": 0.7520346246422369,
+  "mistake_rate": 0.04573804573804574,
   "preflop_agreement": 0.830531685251226,
   "bb100": -7.086399999999997,
   "bb100_allin_adj": -1.7505459469697031,
   "bb100_se": 7.935247467861176
  },
- "pros_mean_ev_loss_pct_pot": 0.9269155338526089,
- "pros_mean_mistake_rate": 0.04218928164196123,
+ "pros_mean_ev_loss_pct_pot": 0.9408558400794189,
+ "pros_mean_mistake_rate": 0.04265791632485644,
  "hypotheses_pros": {
   "adherence_vs_bb100_allin_adj": {
-   "rho": 0.445,
-   "p": 0.17,
+   "rho": 0.282,
+   "p": 0.401,
    "n": 11
   },
   "postflop_loss_vs_bb100_allin_adj": {
-   "rho": -0.2,
-   "p": 0.555,
+   "rho": -0.345,
+   "p": 0.298,
    "n": 11
   },
   "adherence_vs_result_volatility": {
-   "rho": 0.009,
-   "p": 0.979,
+   "rho": -0.264,
+   "p": 0.433,
    "n": 11
   },
   "adherence_vs_decision_quality_sd": {
-   "rho": NaN,
+   "rho": -1.0,
    "p": NaN,
    "n": 11
   },
   "proxy_validation_vpip_pfr_distance_vs_postflop_loss": {
-   "rho": 0.727,
-   "p": 0.0112,
+   "rho": 0.036,
+   "p": 0.915,
    "n": 11
   }
  },
  "by_street": {
   "flop": {
-   "loss": 0.0029,
-   "mistakes": 0.006,
-   "n": 496
+   "loss": 0.0032,
+   "mistakes": 0.0075,
+   "n": 1460
   },
   "river": {
-   "loss": 0.0155,
-   "mistakes": 0.0901,
-   "n": 222
+   "loss": 0.0148,
+   "mistakes": 0.0761,
+   "n": 591
   },
   "turn": {
-   "loss": 0.0153,
-   "mistakes": 0.0774,
-   "n": 323
+   "loss": 0.0151,
+   "mistakes": 0.0806,
+   "n": 868
   }
  },
  "facing_bet_vs_not": {
   "false": {
    "loss": 0.0081,
-   "mistakes": 0.04
+   "mistakes": 0.0374
   },
   "true": {
-   "loss": 0.0133,
-   "mistakes": 0.0639
+   "loss": 0.0119,
+   "mistakes": 0.0598
   }
  },
  "biggest_leak_types": {
-  "f_instead_of_c": 10,
-  "b_instead_of_x": 9,
-  "x_instead_of_b": 8,
-  "c_instead_of_f": 3,
-  "x_instead_of_a": 3,
-  "b_instead_of_b": 2,
-  "b_instead_of_a": 2
+  "b_instead_of_x": 25,
+  "f_instead_of_c": 25,
+  "x_instead_of_b": 21,
+  "x_instead_of_a": 11,
+  "c_instead_of_f": 6,
+  "b_instead_of_b": 5,
+  "b_instead_of_a": 5,
+  "r_instead_of_c": 2
  }
 }
