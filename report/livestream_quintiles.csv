@@ -1,0 +1,6 @@
+gto_quintile,players,mean_vpip,mean_pfr,pooled_bb_per_hr,pct_players_winning,median_sd_bb_sqrt_hr,median_style_sd_vpip,win_session_pct
+Q1 most GTO-like,99.0,29.21,17.66,1.62,58.6,88.64,5.44,50.7
+Q2,99.0,34.76,16.78,2.07,62.6,102.79,7.33,53.0
+Q3,98.0,39.13,17.99,2.97,53.1,98.95,8.3,49.9
+Q4,99.0,45.23,19.0,0.32,46.5,123.45,9.03,48.3
+Q5 least,99.0,55.31,21.36,-1.74,44.4,145.08,10.72,44.7

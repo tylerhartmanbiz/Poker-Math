@@ -1,0 +1,253 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .pm { font-family: var(--font-anthropic-sans); color: var(--color-fg); max-width: 1100px; }
+  .pm h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); }
+  .pm h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-xs); }
+  .pm h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .pm .lede { font-size: var(--cds-font-size-body); max-width: 72ch; line-height: 1.5; }
+  .pm .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .pm .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--cds-gap-md); margin: var(--cds-gap-lg) 0; }
+  .pm .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); position: relative; }
+  .pm .big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; display: block; margin: var(--cds-gap-xs) 0; }
+  .pm .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+  .pm .chart { min-height: 260px; position: relative; }
+  .pm .chart.tall { min-height: 420px; }
+  .pm svg text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+  .pm .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; }
+  .pm .tablewrap { overflow: auto; max-height: 520px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .pm table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .pm th, .pm td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pm th:first-child, .pm td:first-child { text-align: left; }
+  .pm th { position: sticky; top: 0; background: var(--color-panel); font-weight: var(--cds-font-weight-medium); }
+  .pm tr.ref td { color: var(--color-fg-muted); font-style: italic; }
+  .pm details { margin: var(--cds-gap-xl) 0; }
+  .pm details p, .pm details li { line-height: 1.5; max-width: 80ch; }
+</style>
+
+<div class="pm" data-read lang="en">
+  <h1 id="title">Do poker pros follow the solver, and does it pay?</h1>
+  <p class="lede" id="takeaway">Following solver (GTO) strategy pays, but slowly. In <b data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_hours" data-fmt=",.0f">—</b> hours of televised cash games, players whose preflop stats sit closest to solver play win more and swing far less, yet luck is so large that it takes about <b data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_hours_skill_equals_luck" data-fmt=",.0f">—</b> hours before a player's results say more about skill than luck. Against the solver hand by hand, elite pros give up only <b data-draw="h" data-source="headline" data-field="value" data-where="metric=pros_ev_loss_pct_pot" data-fmt=".2f">—</b>% of the pot per postflop decision.</p>
+
+  <div class="kpis">
+    <div class="card" id="kpi-luck" data-embeddable>
+      <h3>Hours until skill beats luck</h3>
+      <span class="big" data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_hours_skill_equals_luck" data-fmt=",.0f">—</span>
+      <span class="muted">Skill spread ±<span data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_skill_sd_bb_hr" data-fmt=".1f">—</span> BB/hr vs luck ±<span data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_luck_sd_bb_sqrt_hr" data-fmt=",.0f">—</span> BB/√hr</span>
+    </div>
+    <div class="card" id="kpi-cost" data-embeddable>
+      <h3>Win rate per 10 pts further from GTO preflop</h3>
+      <span class="big"><span data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_bbhr_per_10pp" data-fmt="+.2f">—</span> BB/hr</span>
+      <span class="muted">Livestream players, weighted by hours; p = <span data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_bbhr_per_10pp_p" data-fmt=".2g">—</span></span>
+    </div>
+    <div class="card" id="kpi-loss" data-embeddable>
+      <h3>Pro EV loss per postflop decision</h3>
+      <span class="big"><span data-draw="h" data-source="headline" data-field="value" data-where="metric=pros_ev_loss_pct_pot" data-fmt=".2f">—</span>% of pot</span>
+      <span class="muted">Pluribus AI, same method: <span data-draw="h" data-source="headline" data-field="value" data-where="metric=pluribus_ev_loss_pct_pot" data-fmt=".2f">—</span>% (the measurement floor)</span>
+    </div>
+    <div class="card" id="kpi-mistakes" data-embeddable>
+      <h3>Pro decisions that are clear mistakes</h3>
+      <span class="big"><span data-draw="h" data-source="headline" data-field="value" data-where="metric=pros_mistake_rate_pct" data-fmt=".1f">—</span>%</span>
+      <span class="muted">Losing &gt;5% of the pot vs the solver's best action, over <span data-draw="h" data-source="headline" data-field="value" data-where="metric=graded_decisions" data-fmt=",.0f">—</span> graded decisions</span>
+    </div>
+  </div>
+
+  <h2 id="pros">Elite pros against the solver, hand by hand</h2>
+  <p class="lede">The 2019 Pluribus experiment: 13 pros who had each won over $1M, playing 10,000 six-max hands against Facebook/CMU's superhuman AI. Every heads-up flop in a random sample of <b data-draw="h" data-source="headline" data-field="value" data-where="metric=graded_hands" data-fmt=",.0f">—</b> hands was solved, and each postflop decision scored by the EV it gave up against the solver's best action for that exact hand. Players are pseudonyms in the public logs.</p>
+  <div class="card" id="chart-ev-loss" data-embeddable>
+    <h3>Postflop EV lost per decision, % of pot (lower = closer to GTO), with 95% interval</h3>
+    <div class="chart tall" data-draw="evloss" data-source="pro" role="img" aria-label="EV loss per postflop decision by player with confidence intervals"></div>
+    <p class="muted">Pluribus (dashed line) is a near-equilibrium AI; its score shows how much of any player's loss is measurement noise from the simplified solver tree.</p>
+  </div>
+  <p class="lede" id="pro-corr">Among the 11 pros with 1,300+ hands, the GTO adherence index and luck-adjusted win rate have a rank correlation of <b data-draw="h" data-source="headline" data-field="value" data-where="metric=rho_adherence_vs_winrate" data-fmt="+.2f">—</b> (p = <b data-draw="h" data-source="headline" data-field="value" data-where="metric=p_adherence_vs_winrate" data-fmt=".2f">—</b>). With about 10,000 hands, every pro's win rate carries a ±10–20 bb/100 standard error, so this sample alone cannot settle profitability. Adherence vs session-to-session result volatility: <b data-draw="h" data-source="headline" data-field="value" data-where="metric=rho_adherence_vs_volatility" data-fmt="+.2f">—</b>.</p>
+  <div class="tablewrap" id="table-pros">
+    <table data-source="pro" data-row-key="player">
+      <thead><tr>
+        <th data-field="player">Player</th>
+        <th data-field="gto_adherence_index">GTO adherence index (0–100)</th>
+        <th data-field="preflop_agreement">Preflop agreement %</th>
+        <th data-field="ev_loss_pct_pot">Postflop EV loss % pot</th>
+        <th data-field="mistake_rate">Mistakes %</th>
+        <th data-field="postflop_decisions">Graded decisions</th>
+        <th data-field="hands">Hands</th>
+        <th data-field="bb100_allin_adj">Win rate bb/100 (all-in adj.)</th>
+        <th data-field="bb100_se">± SE</th>
+        <th data-field="result_volatility">Result volatility</th>
+        <th data-field="winning_session_pct">Winning sessions %</th>
+        <th data-field="vpip">VPIP %</th>
+        <th data-field="pfr">PFR %</th>
+      </tr></thead>
+      <tbody data-draw="protable"></tbody>
+    </table>
+  </div>
+  <p class="muted">Preflop agreement: average probability that Pluribus would take the same preflop action with the same hand class in the same spot. Result volatility: standard deviation of session results in bb per √100 hands.</p>
+
+  <h2 id="streams">Livestream cash games, 2011–2026</h2>
+  <p class="lede">Session-level results and preflop stats for <b data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_players" data-fmt=",.0f">—</b> players (25+ hours each; <b data-draw="h" data-source="headline" data-field="value" data-where="metric=ls_sessions" data-fmt=",.0f">—</b> player-sessions) from Hustler Casino Live, Poker at the Lodge, Triton, High Stakes Poker and others. No hand histories exist here, so "GTO-likeness" is the distance of a player's VPIP/PFR from a full-ring solver baseline (25% / 20%). On the Pluribus pros that proxy tracks true solver EV loss (rank correlation <b data-draw="h" data-source="headline" data-field="value" data-where="metric=rho_proxy_validation" data-fmt="+.2f">—</b>, p = <b data-draw="h" data-source="headline" data-field="value" data-where="metric=p_proxy_validation" data-fmt=".2g">—</b>).</p>
+  <div class="grid2">
+    <div class="card" id="chart-quintile-wr" data-embeddable>
+      <h3>Pooled win rate (BB/hr) by GTO-likeness quintile</h3>
+      <div class="chart" data-draw="qwr" data-source="quint" role="img" aria-label="Pooled win rate by quintile of distance from GTO preflop play"></div>
+    </div>
+    <div class="card" id="chart-quintile-vol" data-embeddable>
+      <h3>Result volatility (median BB per √hour) by quintile</h3>
+      <div class="chart" data-draw="qvol" data-source="quint" role="img" aria-label="Median result volatility by quintile"></div>
+    </div>
+  </div>
+  <div class="card" id="chart-scatter" data-embeddable style="margin-top: var(--cds-gap-md)">
+    <h3>Players with 150+ hours: distance from GTO preflop vs skill-adjusted win rate</h3>
+    <div class="chart tall" data-draw="scatter" data-source="ls" role="img" aria-label="Scatter of distance from GTO preflop stats against shrunk win rate, sized by hours"></div>
+    <p class="muted">Win rates are shrunk toward the average in proportion to how much luck their sample hours carry; dot size is hours played.</p>
+  </div>
+  <h3 style="margin-top: var(--cds-gap-lg)" id="ls-table-title">Players with 150+ hours, most GTO-like first</h3>
+  <div class="tablewrap" id="table-ls">
+    <table data-source="ls" data-row-key="player">
+      <thead><tr>
+        <th data-field="player">Player</th>
+        <th data-field="main_show">Main show</th>
+        <th data-field="hours">Hours</th>
+        <th data-field="vpip">VPIP %</th>
+        <th data-field="pfr">PFR %</th>
+        <th data-field="gto_distance_pp">Distance from GTO (pts)</th>
+        <th data-field="bb_per_hr">BB/hr</th>
+        <th data-field="bb_per_hr_shrunk">Skill-adjusted BB/hr</th>
+        <th data-field="net_usd">Net $</th>
+        <th data-field="win_session_pct">Winning sessions %</th>
+        <th data-field="sd_bb_per_sqrt_hr">Volatility (BB/√hr)</th>
+        <th data-field="style_sd_vpip">Style drift (VPIP sd)</th>
+      </tr></thead>
+      <tbody data-draw="lstable"></tbody>
+    </table>
+  </div>
+
+  <details id="method">
+    <summary>Method and caveats</summary>
+    <p><b>Solver.</b> b-inary's open-source postflop-solver (discounted CFR, the same family of algorithms as PioSOLVER and GTO Wizard), solved to about 1.5% of the pot. Each tree holds one standard size per street, all-in raises, and every size actually used in the hand graded, so real actions map exactly. Ranges are empirical: every hole card in the Pluribus logs is known, so each preflop line's range is what players actually held when they took it, smoothed across neighbouring hands.</p>
+    <p><b>Grades.</b> EV loss is the solver's EV of its best action minus the EV of the action taken, for the exact hand, as a share of the pot. Mixed strategies cost nothing, since equally good actions have equal EV. Mistake: loss over 5% of the pot. GTO adherence index: average z-score of preflop agreement, postflop EV loss and mistake rate across pros, scaled 0–100.</p>
+    <p><b>Not covered.</b> Multiway pots (about 10% of flops) and all-in-preflop hands. Preflop is graded against Pluribus's own play, not a preflop solve. Pluribus logs hide the pros' names. Livestream "GTO-likeness" is preflop-only and partly reflects how loose or recreational a player is.</p>
+    <p><b>Luck.</b> Pluribus win rates are all-in-EV adjusted; the original study needed AIVAT variance reduction to show Pluribus won. Livestream skill and luck are separated by comparing each player's alternate sessions (split-half): win rates correlate 0.16–0.24 between halves, styles about 0.95.</p>
+    <p><b>Data.</b> Pluribus hands: uoftcprg/phh-dataset (CC BY 4.0). Livestream sessions: highrollpoker.com tracker, sessions from 2011 on. Code: github.com/tylerhartmanbiz/Poker-Math.</p>
+  </details>
+</div>
+
+<script>
+(function () {
+  const F = (spec, v) => (v == null || v === '' || isNaN(+v)) ? '—' : d3.format(spec)(+v);
+  const ok = (id) => dash.data(id).status === 'ok';
+  const rows = (id) => (ok(id) ? dash.data(id).data : []);
+  const num = (v) => (v == null || v === '' ? NaN : +v);
+
+  // headline numbers: every element with data-draw="h" reads its own metric
+  dash.draw('h', (el) => {
+    const d = dash.data('headline');
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const metric = (el.getAttribute('data-where') || '').split('=')[1];
+    const r = d.data.find((x) => x.metric === metric);
+    el.textContent = r ? F(el.getAttribute('data-fmt') || ',', r.value) : '—';
+  });
+
+  function tipper(el) {
+    const t = document.createElement('div');
+    t.className = 'tip'; t.hidden = true; el.appendChild(t);
+    return {
+      show(html, x, y) { t.replaceChildren(); html.forEach((line, i) => { const s = document.createElement('div'); s.textContent = line; if (i === 0) s.style.fontWeight = '600'; t.appendChild(s); }); t.hidden = false;
+        const w = el.clientWidth; t.style.left = Math.min(Math.max(0, x + 12), w - t.offsetWidth - 4) + 'px'; t.style.top = (y + 12) + 'px'; },
+      hide() { t.hidden = true; },
+    };
+  }
+
+  dash.draw('evloss', (el) => {
+    el.replaceChildren();
+    const d = dash.data('pro');
+    if (d.status === 'error') { el.textContent = 'This chart could not load its data.'; return; }
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const data = d.data.filter((r) => !isNaN(num(r.ev_loss_pct_pot))).sort((a, b) => num(a.ev_loss_pct_pot) - num(b.ev_loss_pct_pot));
+    const W = el.clientWidth || 600, rowH = 26, M = { t: 10, r: 20, b: 30, l: 90 }, H = M.t + M.b + rowH * data.length;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'EV loss by player');
+    const x = d3.scaleLinear().domain([0, d3.max(data, (r) => num(r.ev_loss_pct_pot_ci_hi)) * 1.05 || 1]).range([M.l, W - M.r]).nice();
+    const y = d3.scaleBand().domain(data.map((r) => r.player)).range([M.t, H - M.b]).padding(0.3);
+    svg.append('g').attr('transform', `translate(0,${H - M.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 110))).tickFormat((v) => v + '%')).call((g) => g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${M.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('path').remove());
+    svg.append('g').selectAll('line').data(x.ticks(5)).join('line').attr('x1', x).attr('x2', x).attr('y1', M.t).attr('y2', H - M.b).style('stroke', 'var(--cds-chart-grid)');
+    const plu = data.find((r) => r.kind === 'AI reference');
+    if (plu) svg.append('line').attr('x1', x(num(plu.ev_loss_pct_pot))).attr('x2', x(num(plu.ev_loss_pct_pot))).attr('y1', M.t).attr('y2', H - M.b).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+    const tip = tipper(el);
+    const g = svg.append('g').selectAll('g').data(data).join('g');
+    g.append('line').attr('x1', (r) => x(num(r.ev_loss_pct_pot_ci_lo))).attr('x2', (r) => x(num(r.ev_loss_pct_pot_ci_hi))).attr('y1', (r) => y(r.player) + y.bandwidth() / 2).attr('y2', (r) => y(r.player) + y.bandwidth() / 2).style('stroke', (r) => r.kind === 'Pro' ? dash.colors[0] : 'var(--cds-chart-muted)').style('stroke-width', 2).style('opacity', 0.5);
+    g.append('circle').attr('cx', (r) => x(num(r.ev_loss_pct_pot))).attr('cy', (r) => y(r.player) + y.bandwidth() / 2).attr('r', 6).style('fill', (r) => r.kind === 'Pro' ? dash.colors[0] : 'var(--cds-chart-muted)');
+    g.append('rect').attr('x', M.l).attr('width', W - M.l - M.r).attr('y', (r) => y(r.player)).attr('height', y.bandwidth()).style('fill', 'transparent')
+      .on('mousemove', (ev, r) => { const [px, py] = d3.pointer(ev, el); tip.show([r.player, `EV loss ${F('.2f', r.ev_loss_pct_pot)}% of pot (${F('.2f', r.ev_loss_pct_pot_ci_lo)}–${F('.2f', r.ev_loss_pct_pot_ci_hi)})`, `${F(',', r.postflop_decisions)} decisions · mistakes ${F('.1f', r.mistake_rate)}%`], px, py); })
+      .on('mouseleave', () => tip.hide());
+  });
+
+  dash.draw('protable', (tb) => {
+    tb.replaceChildren();
+    for (const r of rows('pro')) {
+      const tr = document.createElement('tr');
+      if (r.kind !== 'Pro') tr.className = 'ref';
+      const cells = [r.kind === 'Pro' ? r.player : r.player + ' (AI reference)', F('.0f', r.gto_adherence_index), F('.1f', r.preflop_agreement), F('.2f', r.ev_loss_pct_pot), F('.1f', r.mistake_rate), F(',', r.postflop_decisions), F(',', r.hands), F('+.1f', r.bb100_allin_adj), F('.1f', r.bb100_se), F('.0f', r.result_volatility), F('.0f', r.winning_session_pct), F('.1f', r.vpip), F('.1f', r.pfr)];
+      tr.setAttribute('data-key', encodeURIComponent(r.player));
+      cells.forEach((c) => { const td = document.createElement('td'); td.textContent = c; tr.appendChild(td); });
+      tb.appendChild(tr);
+    }
+  });
+
+  function quintBar(el, field, fmt, signColor) {
+    el.replaceChildren();
+    const d = dash.data('quint');
+    if (d.status === 'error') { el.textContent = 'This chart could not load its data.'; return; }
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const data = d.data;
+    const W = el.clientWidth || 400, H = 250, M = { t: 24, r: 10, b: 44, l: 44 };
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H);
+    const x = d3.scaleBand().domain(data.map((r) => r.gto_quintile)).range([M.l, W - M.r]).padding(0.25);
+    const vals = data.map((r) => num(r[field]));
+    const y = d3.scaleLinear().domain([Math.min(0, d3.min(vals)), Math.max(0, d3.max(vals))]).nice().range([H - M.b, M.t]);
+    svg.append('g').attr('transform', `translate(${M.l},0)`).call(d3.axisLeft(y).ticks(5)).call((g) => g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(0,${H - M.b})`).call(d3.axisBottom(x).tickSize(0).tickFormat((v) => v.replace(' most GTO-like', ' (GTO)').replace(' least', ' (far)'))).call((g) => g.select('path').remove()).selectAll('text').attr('dy', '1.2em');
+    svg.append('line').attr('x1', M.l).attr('x2', W - M.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (r) => x(r.gto_quintile)).attr('width', x.bandwidth())
+      .attr('y', (r) => y(Math.max(0, num(r[field])))).attr('height', (r) => Math.abs(y(num(r[field])) - y(0)))
+      .style('fill', (r) => signColor && num(r[field]) < 0 ? 'var(--cds-chart-status-critical)' : dash.colors[0]);
+    svg.append('g').selectAll('text').data(data).join('text').attr('x', (r) => x(r.gto_quintile) + x.bandwidth() / 2)
+      .attr('y', (r) => num(r[field]) >= 0 ? y(num(r[field])) - 5 : y(num(r[field])) + 13).attr('text-anchor', 'middle').text((r) => F(fmt, r[field]));
+  }
+  dash.draw('qwr', (el) => quintBar(el, 'pooled_bb_per_hr', '+.1f', true));
+  dash.draw('qvol', (el) => quintBar(el, 'median_sd_bb_sqrt_hr', '.0f', false));
+
+  dash.draw('scatter', (el) => {
+    el.replaceChildren();
+    const d = dash.data('ls');
+    if (d.status === 'error') { el.textContent = 'This chart could not load its data.'; return; }
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const data = d.data.filter((r) => !isNaN(num(r.gto_distance_pp)) && !isNaN(num(r.bb_per_hr_shrunk)));
+    const W = el.clientWidth || 600, H = 420, M = { t: 14, r: 16, b: 40, l: 48 };
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H);
+    const x = d3.scaleLinear().domain([0, d3.max(data, (r) => num(r.gto_distance_pp))]).nice().range([M.l, W - M.r]);
+    const y = d3.scaleLinear().domain(d3.extent(data, (r) => num(r.bb_per_hr_shrunk))).nice().range([H - M.b, M.t]);
+    const rr = d3.scaleSqrt().domain([0, d3.max(data, (r) => num(r.hours))]).range([0, 14]);
+    svg.append('g').attr('transform', `translate(0,${H - M.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 100)))).call((g) => g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${M.l},0)`).call(d3.axisLeft(y).ticks(6)).call((g) => g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('line').attr('x1', M.l).attr('x2', W - M.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    svg.append('text').attr('x', W - M.r).attr('y', H - 6).attr('text-anchor', 'end').text('Distance from GTO preflop (VPIP/PFR points) →');
+    svg.append('text').attr('x', M.l + 4).attr('y', M.t + 4).attr('dy', '0.7em').text('Skill-adjusted BB/hr');
+    const tip = tipper(el);
+    svg.append('g').selectAll('circle').data(data).join('circle').attr('cx', (r) => x(num(r.gto_distance_pp))).attr('cy', (r) => y(num(r.bb_per_hr_shrunk))).attr('r', (r) => rr(num(r.hours)))
+      .style('fill', dash.colors[0]).style('fill-opacity', 0.45).style('stroke', dash.colors[0])
+      .on('mousemove', (ev, r) => { const [px, py] = d3.pointer(ev, el); tip.show([r.player, `${r.main_show} · ${F(',.0f', r.hours)} h`, `VPIP ${F('.0f', r.vpip)} / PFR ${F('.0f', r.pfr)} · distance ${F('.1f', r.gto_distance_pp)}`, `Raw ${F('+.1f', r.bb_per_hr)} BB/hr · skill-adj. ${F('+.2f', r.bb_per_hr_shrunk)}`], px, py); })
+      .on('mouseleave', () => tip.hide());
+  });
+
+  dash.draw('lstable', (tb) => {
+    tb.replaceChildren();
+    for (const r of rows('ls')) {
+      const tr = document.createElement('tr');
+      tr.setAttribute('data-key', encodeURIComponent(r.player));
+      [r.player, r.main_show, F(',.0f', r.hours), F('.1f', r.vpip), F('.1f', r.pfr), F('.1f', r.gto_distance_pp), F('+.1f', r.bb_per_hr), F('+.2f', r.bb_per_hr_shrunk), F('$,.0f', r.net_usd), F('.0f', r.win_session_pct), F('.0f', r.sd_bb_per_sqrt_hr), F('.1f', r.style_sd_vpip)]
+        .forEach((c) => { const td = document.createElement('td'); td.textContent = c; tr.appendChild(td); });
+      tb.appendChild(tr);
+    }
+  });
+})();
+</script>
