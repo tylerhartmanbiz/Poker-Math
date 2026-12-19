@@ -1,0 +1,49 @@
+{
+ "name": "pilot",
+ "systems": [
+  "ubuntu-24.04-arm",
+  "ubuntu-latest"
+ ],
+ "shards": [
+  {
+   "os": "ubuntu-24.04-arm",
+   "shard": 0,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-24.04-arm",
+   "shard": 1,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-24.04-arm",
+   "shard": 2,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-24.04-arm",
+   "shard": 3,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-latest",
+   "shard": 0,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-latest",
+   "shard": 1,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-latest",
+   "shard": 2,
+   "of": 4
+  },
+  {
+   "os": "ubuntu-latest",
+   "shard": 3,
+   "of": 4
+  }
+ ]
+}

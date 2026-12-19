@@ -1,0 +1,59 @@
+name: Solve hands
+on:
+  push:
+    branches: [solver-jobs]
+    paths: ["batch/**"]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      systems: ${{ steps.read.outputs.systems }}
+      shards: ${{ steps.read.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        run: |
+          echo "systems=$(jq -c .systems batch/config.json)" >> "$GITHUB_OUTPUT"
+          echo "shards=$(jq -c .shards batch/config.json)" >> "$GITHUB_OUTPUT"
+  build:
+    needs: plan
+    strategy:
+      matrix:
+        os: ${{ fromJSON(needs.plan.outputs.systems) }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if [ "$(uname -m)" = x86_64 ]; then export RUSTFLAGS="-C target-cpu=x86-64-v3"; fi
+          cargo build --release --locked --manifest-path solver/Cargo.toml --target-dir target
+      - uses: actions/upload-artifact@v4
+        with:
+          name: solver-${{ matrix.os }}
+          path: target/release/gto-grade
+          retention-days: 5
+  solve:
+    needs: [plan, build]
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.shards) }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: solver-${{ matrix.os }}
+          path: bin
+      - run: |
+          chmod +x bin/gto-grade
+          python3 solve_shard.py ${{ matrix.shard }} ${{ matrix.of }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.os }}-${{ matrix.shard }}
+          path: results/
+          retention-days: 14
