@@ -1,1 +1,1 @@
-{"name": "2026-12-20 18:50", "systems": ["ubuntu-24.04-arm"], "shards": [{"os": "ubuntu-24.04-arm", "shard": 0, "of": 4}, {"os": "ubuntu-24.04-arm", "shard": 1, "of": 4}, {"os": "ubuntu-24.04-arm", "shard": 2, "of": 4}, {"os": "ubuntu-24.04-arm", "shard": 3, "of": 4}]}
+{"name": "2026-12-20 19:38", "systems": ["ubuntu-24.04-arm"], "shards": [{"os": "ubuntu-24.04-arm", "shard": 0, "of": 3}, {"os": "ubuntu-24.04-arm", "shard": 1, "of": 3}, {"os": "ubuntu-24.04-arm", "shard": 2, "of": 3}]}
