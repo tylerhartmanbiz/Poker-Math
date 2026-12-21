@@ -1,1 +1,1 @@
-{"name": "2026-12-20 22:09", "systems": ["ubuntu-24.04-arm"], "shards": [{"os": "ubuntu-24.04-arm", "shard": 0, "of": 1}]}
+{"name": "2026-12-21 00:14", "systems": ["ubuntu-24.04-arm"], "shards": [{"os": "ubuntu-24.04-arm", "shard": 0, "of": 3}, {"os": "ubuntu-24.04-arm", "shard": 1, "of": 3}, {"os": "ubuntu-24.04-arm", "shard": 2, "of": 3}]}
