@@ -14,7 +14,7 @@ Poker solvers compute **GTO** (game-theory-optimal) strategy: a way of playing t
 
 - **Hand by hand:** every postflop decision of 13 elite pros is graded against a solver.
 - **Across hundreds of players:** 15 years of televised cash games show who wins and who is steady.
-- **The top 1,000 tournament earners:** 1,439 hours of tournament livestreams, read by computer vision, grade 13,691 real decisions. **[See the full ranking →](LEADERBOARD.md)**
+- **The top 1,000 tournament earners:** 1,439 hours of tournament livestreams, read by computer vision, grade 13,691 real decisions. **[See the full ranking →](LEADERBOARD.md)** · [▶ 80-second video](docs/findings.mp4)
 
 ## TL;DR
 
@@ -84,6 +84,8 @@ True skill differences are about **±3.8 BB/hour**, while luck swings results by
 ## 4. The top 1,000 tournament earners vs GTO
 
 **[Full ranking of all 1,000 →](LEADERBOARD.md)** ([CSV](results/leaderboard.csv))
+
+<p align="center"><a href="docs/findings.mp4"><img src="docs/img/findings_video.png" width="640" alt="Watch the 80-second video of the findings"></a><br><sub>▶ <a href="docs/findings.mp4">80-second video of the findings</a> (made with <code>scripts/make_video.py</code>)</sub></p>
 
 The 1,000 players with the most live-tournament earnings since 2011, in order of earnings, each graded on every decision of theirs that could be read from a tournament livestream. Sections 1–3 grade 13 pros from a research data set; this one grades the real players in real tournaments.
 
