@@ -1,0 +1,50 @@
+{
+ "hands_total": 110,
+ "hands_verified": 47,
+ "hands_complete": 104,
+ "hands_with_>=2_holes": 107,
+ "cards_unique_rate": 1.0,
+ "equity_checks": {
+  "hands": 53,
+  "snapshots": 222,
+  "snapshots_pass": 221,
+  "snapshot_accuracy": 0.9954954954954955,
+  "snapshots_pass_with_current_board": 155,
+  "hands_pass": 53
+ },
+ "pot_checks": {
+  "hands_checked": 97,
+  "hands_pass": 91,
+  "actions_checked": 252,
+  "actions_failed": 7,
+  "action_pass_rate": 0.9722222222222222
+ },
+ "ocr_vs_template_rank": {
+  "compared": 5364,
+  "agree": 5358,
+  "rate": 0.9988814317673378,
+  "top_disagreements": [
+   [
+    [
+     "2",
+     "9"
+    ],
+    4
+   ],
+   [
+    [
+     "A",
+     "6"
+    ],
+    1
+   ],
+   [
+    [
+     "9",
+     "6"
+    ],
+    1
+   ]
+  ]
+ }
+}

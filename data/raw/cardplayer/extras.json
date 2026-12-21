@@ -1,0 +1,3062 @@
+[
+{
+"id": 330761,
+"slug": "tom-orpaz",
+"name": "Tom Orpaz",
+"location": "",
+"flag": "IL",
+"earnings_alltime": 1494853,
+"source": "eventcheck"
+},
+{
+"id": 462215,
+"slug": "emilien-pitavy",
+"name": "Emilien Pitavy",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 7190802,
+"source": "eventcheck"
+},
+{
+"id": 303338,
+"slug": "ningdan-shi",
+"name": "Ningdan Shi",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 140170,
+"source": "eventcheck"
+},
+{
+"id": 388797,
+"slug": "cheok-leng-cheong",
+"name": "Cheok Leng Cheong",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 683300,
+"source": "eventcheck"
+},
+{
+"id": 522789,
+"slug": "murly-manokharan",
+"name": "Murly Manokharan",
+"location": "",
+"flag": "MY",
+"earnings_alltime": 2154464,
+"source": "eventcheck"
+},
+{
+"id": 1390288,
+"slug": "yoko-sasaki",
+"name": "Yoko Sasaki",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 575371,
+"source": "eventcheck"
+},
+{
+"id": 1418781,
+"slug": "zhi-ye",
+"name": "Zhi Ye",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 461328,
+"source": "eventcheck"
+},
+{
+"id": 499839,
+"slug": "liangyu-li",
+"name": "Liangyu Li",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 203211,
+"source": "eventcheck"
+},
+{
+"id": 518018,
+"slug": "chenhui-xie",
+"name": "Chenhui Xie",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 117409,
+"source": "eventcheck"
+},
+{
+"id": 266883,
+"slug": "tom-mcdonald",
+"name": "Tom McDonald",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 679770,
+"source": "eventcheck"
+},
+{
+"id": 500880,
+"slug": "gerard-labouriaux-dit",
+"name": "Gerard Labouriaux Dit",
+"location": "",
+"flag": "CH",
+"earnings_alltime": 129384,
+"source": "eventcheck"
+},
+{
+"id": 263824,
+"slug": "renan-bruschi",
+"name": "Renan Bruschi",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 4149325,
+"source": "eventcheck"
+},
+{
+"id": 395685,
+"slug": "gregorie-auzoux",
+"name": "Gregorie Auzoux",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 3202765,
+"source": "eventcheck"
+},
+{
+"id": 248059,
+"slug": "luuk-gieles",
+"name": "Luuk Gieles",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 2417034,
+"source": "eventcheck"
+},
+{
+"id": 1431260,
+"slug": "ralfs-blumbergs",
+"name": "Ralfs Blumbergs",
+"location": "",
+"flag": "LV",
+"earnings_alltime": 1227274,
+"source": "eventcheck"
+},
+{
+"id": 368010,
+"slug": "hau-lim-chan",
+"name": "Hau Lim Chan",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 289562,
+"source": "eventcheck"
+},
+{
+"id": 314555,
+"slug": "yerai-iribarren",
+"name": "Yerai Iribarren",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 250556,
+"source": "eventcheck"
+},
+{
+"id": 1411646,
+"slug": "yannick-schumacher",
+"name": "Yannick Schumacher",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1345041,
+"source": "eventcheck"
+},
+{
+"id": 217043,
+"slug": "yan-chen",
+"name": "Yan Chen",
+"location": "",
+"flag": "US",
+"earnings_alltime": 278570,
+"source": "eventcheck"
+},
+{
+"id": 469112,
+"slug": "laszlo-bujitas",
+"name": "Laszlo Bujitas",
+"location": "",
+"flag": "HU",
+"earnings_alltime": 148400,
+"source": "eventcheck"
+},
+{
+"id": 382920,
+"slug": "evan-mathis",
+"name": "Evan Mathis",
+"location": "",
+"flag": "US",
+"earnings_alltime": 334335,
+"source": "eventcheck"
+},
+{
+"id": 232936,
+"slug": "regan-silber",
+"name": "Regan Silber",
+"location": "",
+"flag": "US",
+"earnings_alltime": 299267,
+"source": "eventcheck"
+},
+{
+"id": 1438886,
+"slug": "ignacio-moron",
+"name": "Ignacio Moron",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 5105914,
+"source": "eventcheck"
+},
+{
+"id": 373972,
+"slug": "dara-taherpour",
+"name": "Dara Taherpour",
+"location": "",
+"flag": "US",
+"earnings_alltime": 566038,
+"source": "eventcheck"
+},
+{
+"id": 314258,
+"slug": "matthew-moss",
+"name": "Matthew Moss",
+"location": "",
+"flag": "US",
+"earnings_alltime": 104600,
+"source": "eventcheck"
+},
+{
+"id": 1390269,
+"slug": "long-cao",
+"name": "Long Cao",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 261163,
+"source": "eventcheck"
+},
+{
+"id": 297578,
+"slug": "andrei-streltsou",
+"name": "Andrei Streltsou",
+"location": "",
+"flag": "BY",
+"earnings_alltime": 340959,
+"source": "eventcheck"
+},
+{
+"id": 397977,
+"slug": "franklin-fok",
+"name": "Franklin Fok",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 519970,
+"source": "eventcheck"
+},
+{
+"id": 398703,
+"slug": "cristian-nagaki",
+"name": "Cristian Nagaki",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 402454,
+"source": "eventcheck"
+},
+{
+"id": 1418815,
+"slug": "xuanyi-wang",
+"name": "Xuanyi Wang",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 649851,
+"source": "eventcheck"
+},
+{
+"id": 1427710,
+"slug": "feixiang-ruan",
+"name": "Feixiang Ruan",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 572000,
+"source": "eventcheck"
+},
+{
+"id": 365395,
+"slug": "brynjar-gigja",
+"name": "Brynjar Gigja",
+"location": "",
+"flag": "US",
+"earnings_alltime": 437638,
+"source": "eventcheck"
+},
+{
+"id": 487819,
+"slug": "ilkin-gabrili",
+"name": "Ilkin Gabrili",
+"location": "",
+"flag": "AZ",
+"earnings_alltime": 540000,
+"source": "eventcheck"
+},
+{
+"id": 1394919,
+"slug": "alp-lin",
+"name": "Alp Lin",
+"location": "",
+"flag": "HK",
+"earnings_alltime": 210800,
+"source": "eventcheck"
+},
+{
+"id": 288312,
+"slug": "phanlert-sukonthachartnant",
+"name": "Phanlert Sukonthachartnant",
+"location": "",
+"flag": "TH",
+"earnings_alltime": 1565766,
+"source": "eventcheck"
+},
+{
+"id": 1439318,
+"slug": "gergo-nagy",
+"name": "Gergo Nagy",
+"location": "",
+"flag": "HU",
+"earnings_alltime": 1080426,
+"source": "eventcheck"
+},
+{
+"id": 461629,
+"slug": "theis-hennebjerre",
+"name": "Theis Hennebjerre",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 440000,
+"source": "eventcheck"
+},
+{
+"id": 264478,
+"slug": "sven-reichardt",
+"name": "Sven Reichardt",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 589122,
+"source": "eventcheck"
+},
+{
+"id": 331190,
+"slug": "arnaud-romain",
+"name": "Arnaud Romain",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 3896796,
+"source": "eventcheck"
+},
+{
+"id": 122704,
+"slug": "anonymous-player",
+"name": "Anonymous Player",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 142195,
+"source": "eventcheck"
+},
+{
+"id": 459590,
+"slug": "kazuomi-furuse",
+"name": "Kazuomi Furuse",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 1153123,
+"source": "eventcheck"
+},
+{
+"id": 417554,
+"slug": "gilles-morihain",
+"name": "Gilles Morihain",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 101913,
+"source": "eventcheck"
+},
+{
+"id": 383987,
+"slug": "denis-zhang",
+"name": "Denis Zhang",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 180462,
+"source": "eventcheck"
+},
+{
+"id": 368577,
+"slug": "michael-rosenfeld",
+"name": "Michael Rosenfeld",
+"location": "",
+"flag": "US",
+"earnings_alltime": 183939,
+"source": "eventcheck"
+},
+{
+"id": 139682,
+"slug": "felix-bleiker",
+"name": "Felix  Bleiker",
+"location": "",
+"flag": "CH",
+"earnings_alltime": 1705523,
+"source": "eventcheck"
+},
+{
+"id": 220428,
+"slug": "michael-bonzon",
+"name": "Michael Bonzon",
+"location": "",
+"flag": "CH",
+"earnings_alltime": 212747,
+"source": "eventcheck"
+},
+{
+"id": 482939,
+"slug": "kane-hope",
+"name": "Kane Hope",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 207683,
+"source": "eventcheck"
+},
+{
+"id": 145394,
+"slug": "konstantin-uspenskiy",
+"name": "Konstantin Uspenskiy",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 572973,
+"source": "eventcheck"
+},
+{
+"id": 1391138,
+"slug": "zhang-shao",
+"name": "Zhang Shao",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 220000,
+"source": "eventcheck"
+},
+{
+"id": 494321,
+"slug": "hui-chen",
+"name": "Hui Chen",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 600875,
+"source": "eventcheck"
+},
+{
+"id": 259360,
+"slug": "paul-byrne",
+"name": "Paul Byrne",
+"location": "",
+"flag": "US",
+"earnings_alltime": 222300,
+"source": "eventcheck"
+},
+{
+"id": 498728,
+"slug": "sun-ya-qi",
+"name": "Sun Ya Qi",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 510000,
+"source": "eventcheck"
+},
+{
+"id": 498209,
+"slug": "johnny-du",
+"name": "Johnny Du",
+"location": "",
+"flag": "HK",
+"earnings_alltime": 140000,
+"source": "eventcheck"
+},
+{
+"id": 1435293,
+"slug": "miroslav-atanasov",
+"name": "Miroslav Atanasov",
+"location": "",
+"flag": "BG",
+"earnings_alltime": 1310000,
+"source": "eventcheck"
+},
+{
+"id": 253459,
+"slug": "sergio-fernandez",
+"name": "Sergio Fernandez",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 951105,
+"source": "eventcheck"
+},
+{
+"id": 488395,
+"slug": "iakov-onuchi",
+"name": "Iakov Onuchi",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 101000,
+"source": "eventcheck"
+},
+{
+"id": 250385,
+"slug": "robert-heidorn",
+"name": "Robert Heidorn",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 4930471,
+"source": "eventcheck"
+},
+{
+"id": 377071,
+"slug": "zeng-linglin",
+"name": "Zeng Linglin",
+"location": "",
+"flag": "US",
+"earnings_alltime": 264204,
+"source": "eventcheck"
+},
+{
+"id": 347189,
+"slug": "mathew-steinberg",
+"name": "Mathew Steinberg",
+"location": "",
+"flag": "US",
+"earnings_alltime": 188316,
+"source": "eventcheck"
+},
+{
+"id": 276576,
+"slug": "vasily-kylukin",
+"name": "Vasily Kylukin",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 133371,
+"source": "eventcheck"
+},
+{
+"id": 175811,
+"slug": "pablo-fernandez",
+"name": "Pablo Fernandez",
+"location": "",
+"flag": "PA",
+"earnings_alltime": 843712,
+"source": "eventcheck"
+},
+{
+"id": 328667,
+"slug": "canlin-chen",
+"name": "Canlin Chen",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 432646,
+"source": "eventcheck"
+},
+{
+"id": 520559,
+"slug": "ricky-huang",
+"name": "Ricky Huang",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 398472,
+"source": "eventcheck"
+},
+{
+"id": 487054,
+"slug": "artur-teshaev",
+"name": "Artur Teshaev",
+"location": "",
+"flag": "UZ",
+"earnings_alltime": 200348,
+"source": "eventcheck"
+},
+{
+"id": 30129,
+"slug": "richard-sklar",
+"name": "Richard Sklar",
+"location": "",
+"flag": "US",
+"earnings_alltime": 794449,
+"source": "eventcheck"
+},
+{
+"id": 465589,
+"slug": "aaron-pahlawani",
+"name": "Aaron Pahlawani",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 438916,
+"source": "eventcheck"
+},
+{
+"id": 1390500,
+"slug": "ruogo-wen",
+"name": "Ruogo Wen",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 431000,
+"source": "eventcheck"
+},
+{
+"id": 1390501,
+"slug": "dajie-zhuo",
+"name": "Dajie Zhuo",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 331000,
+"source": "eventcheck"
+},
+{
+"id": 478081,
+"slug": "neng-zhao",
+"name": "Neng Zhao",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 623985,
+"source": "eventcheck"
+},
+{
+"id": 266795,
+"slug": "yoshitaka-okawa",
+"name": "Yoshitaka Okawa",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 175307,
+"source": "eventcheck"
+},
+{
+"id": 321896,
+"slug": "alexander-balynskiy",
+"name": "Alexander Balynskiy",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 128883,
+"source": "eventcheck"
+},
+{
+"id": 449236,
+"slug": "anton-kraous",
+"name": "Anton Kraous",
+"location": "",
+"flag": "BG",
+"earnings_alltime": 413356,
+"source": "eventcheck"
+},
+{
+"id": 486606,
+"slug": "yagen-li",
+"name": "Yagen Li",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 2059405,
+"source": "eventcheck"
+},
+{
+"id": 492907,
+"slug": "laurentiu-gheorghe",
+"name": "Laurentiu Gheorghe",
+"location": "",
+"flag": "RO",
+"earnings_alltime": 161627,
+"source": "eventcheck"
+},
+{
+"id": 399095,
+"slug": "bogdan-runovych",
+"name": "Bogdan Runovych",
+"location": "",
+"flag": "UA",
+"earnings_alltime": 181808,
+"source": "eventcheck"
+},
+{
+"id": 229618,
+"slug": "jared-reinstein",
+"name": "Jared Reinstein",
+"location": "",
+"flag": "US",
+"earnings_alltime": 656419,
+"source": "eventcheck"
+},
+{
+"id": 440929,
+"slug": "thomas-denie",
+"name": "Thomas Denie",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 186476,
+"source": "eventcheck"
+},
+{
+"id": 1437744,
+"slug": "nike-mihao",
+"name": "Nike Mihao",
+"location": "",
+"flag": "BY",
+"earnings_alltime": 2078622,
+"source": "eventcheck"
+},
+{
+"id": 482525,
+"slug": "hongwei-yu",
+"name": "Hongwei Yu",
+"location": "",
+"flag": "US",
+"earnings_alltime": 167340,
+"source": "eventcheck"
+},
+{
+"id": 408430,
+"slug": "shimizu-nozomu",
+"name": "Shimizu Nozomu",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 1955928,
+"source": "eventcheck"
+},
+{
+"id": 356872,
+"slug": "jakob-miegel",
+"name": "Jakob Miegel",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 2143432,
+"source": "eventcheck"
+},
+{
+"id": 215866,
+"slug": "jay-tan",
+"name": "Jay Tan",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 176339,
+"source": "eventcheck"
+},
+{
+"id": 250629,
+"slug": "sam-cohen",
+"name": "Sam Cohen",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 126684,
+"source": "eventcheck"
+},
+{
+"id": 203103,
+"slug": "ping-chan",
+"name": "Ping Chan",
+"location": "",
+"flag": "HK",
+"earnings_alltime": 104470,
+"source": "eventcheck"
+},
+{
+"id": 250630,
+"slug": "damian-baldi",
+"name": "Damian Baldi",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 100291,
+"source": "eventcheck"
+},
+{
+"id": 16828,
+"slug": "paul-lagan",
+"name": "Paul Lagan",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 391068,
+"source": "eventcheck"
+},
+{
+"id": 145750,
+"slug": "chen-lin",
+"name": "Chen Lin",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 862823,
+"source": "eventcheck"
+},
+{
+"id": 429053,
+"slug": "yi-liao",
+"name": "Yi Liao",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 123561,
+"source": "eventcheck"
+},
+{
+"id": 1387097,
+"slug": "tray-jones",
+"name": "Tray Jones",
+"location": "",
+"flag": "US",
+"earnings_alltime": 138000,
+"source": "eventcheck"
+},
+{
+"id": 221054,
+"slug": "eui-woong-kim",
+"name": "EUI WOONG KIM",
+"location": "",
+"flag": "US",
+"earnings_alltime": 381336,
+"source": "eventcheck"
+},
+{
+"id": 224460,
+"slug": "mattias-bergstrom",
+"name": "Mattias Bergstrom",
+"location": "",
+"flag": "SE",
+"earnings_alltime": 239242,
+"source": "eventcheck"
+},
+{
+"id": 1401742,
+"slug": "diones-lopes",
+"name": "Diones Lopes",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 519400,
+"source": "eventcheck"
+},
+{
+"id": 510043,
+"slug": "rodrigo-araujo",
+"name": "Rodrigo Araujo",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 479608,
+"source": "eventcheck"
+},
+{
+"id": 452565,
+"slug": "birger-larsen",
+"name": "Birger Larsen",
+"location": "",
+"flag": "NO",
+"earnings_alltime": 876519,
+"source": "eventcheck"
+},
+{
+"id": 501517,
+"slug": "assyl-tleuzhanov",
+"name": "Assyl Tleuzhanov",
+"location": "",
+"flag": "KZ",
+"earnings_alltime": 108000,
+"source": "eventcheck"
+},
+{
+"id": 307647,
+"slug": "jan-spoddig",
+"name": "Jan Spoddig",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 263796,
+"source": "eventcheck"
+},
+{
+"id": 466283,
+"slug": "sanjarbek-sabyrkulov",
+"name": "Sanjarbek Sabyrkulov",
+"location": "",
+"flag": "KG",
+"earnings_alltime": 154512,
+"source": "eventcheck"
+},
+{
+"id": 1398929,
+"slug": "antonio-guimaraens",
+"name": "Antonio Guimaraens",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 513575,
+"source": "eventcheck"
+},
+{
+"id": 229714,
+"slug": "angelo-recchia",
+"name": "Angelo Recchia",
+"location": "",
+"flag": "IT",
+"earnings_alltime": 331710,
+"source": "eventcheck"
+},
+{
+"id": 178110,
+"slug": "zachary-milchman",
+"name": "Zachary Milchman",
+"location": "",
+"flag": "US",
+"earnings_alltime": 806900,
+"source": "eventcheck"
+},
+{
+"id": 103500,
+"slug": "andrew-hinrichsen",
+"name": "Andrew Hinrichsen",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 2197661,
+"source": "eventcheck"
+},
+{
+"id": 383988,
+"slug": "clinton-taylor",
+"name": "Clinton Taylor",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 385148,
+"source": "eventcheck"
+},
+{
+"id": 446503,
+"slug": "mario-quilez",
+"name": "Mario Quilez",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1071847,
+"source": "eventcheck"
+},
+{
+"id": 1392687,
+"slug": "marco-agustin-perez",
+"name": "Marco Agustin Perez",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1392066,
+"source": "eventcheck"
+},
+{
+"id": 1392688,
+"slug": "zengxiang-chen",
+"name": "Zengxiang Chen",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 946309,
+"source": "eventcheck"
+},
+{
+"id": 193254,
+"slug": "mads-wissing",
+"name": "Mads Wissing",
+"location": "",
+"flag": "DK",
+"earnings_alltime": 331285,
+"source": "eventcheck"
+},
+{
+"id": 447230,
+"slug": "alex-peffly",
+"name": "Alex Peffly",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 647296,
+"source": "eventcheck"
+},
+{
+"id": 435699,
+"slug": "yaoyu-he",
+"name": "Yaoyu He",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 276778,
+"source": "eventcheck"
+},
+{
+"id": 167591,
+"slug": "torsten-brinkmann",
+"name": "Torsten Brinkmann",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1588893,
+"source": "eventcheck"
+},
+{
+"id": 263645,
+"slug": "yingui-li",
+"name": "Yingui Li",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 1253205,
+"source": "eventcheck"
+},
+{
+"id": 440260,
+"slug": "dylan-destafano",
+"name": "Dylan Destafano",
+"location": "",
+"flag": "US",
+"earnings_alltime": 118707,
+"source": "eventcheck"
+},
+{
+"id": 102186,
+"slug": "randy-pisane",
+"name": "Randy Pisane",
+"location": "",
+"flag": "US",
+"earnings_alltime": 334474,
+"source": "eventcheck"
+},
+{
+"id": 386814,
+"slug": "enrico-rudelitz",
+"name": "Enrico Rudelitz",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 701646,
+"source": "eventcheck"
+},
+{
+"id": 276565,
+"slug": "sebastian-bredthauer",
+"name": "Sebastian Bredthauer",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 178184,
+"source": "eventcheck"
+},
+{
+"id": 399053,
+"slug": "daniel-braude",
+"name": "Daniel Braude",
+"location": "",
+"flag": "IL",
+"earnings_alltime": 313496,
+"source": "eventcheck"
+},
+{
+"id": 422250,
+"slug": "shuang-luo",
+"name": "Shuang Luo",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 304911,
+"source": "eventcheck"
+},
+{
+"id": 305182,
+"slug": "marcin-dziubdziela",
+"name": "Marcin Dziubdziela",
+"location": "",
+"flag": "PL",
+"earnings_alltime": 651626,
+"source": "eventcheck"
+},
+{
+"id": 233490,
+"slug": "yi-liu",
+"name": "Yi Liu",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 216544,
+"source": "eventcheck"
+},
+{
+"id": 243430,
+"slug": "sinel-anton",
+"name": "Sinel Anton",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 242600,
+"source": "eventcheck"
+},
+{
+"id": 429142,
+"slug": "alfonso-timoteo",
+"name": "Alfonso Timoteo",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 298739,
+"source": "eventcheck"
+},
+{
+"id": 305820,
+"slug": "denys-shafikov",
+"name": "Denys Shafikov",
+"location": "",
+"flag": "UA",
+"earnings_alltime": 1610034,
+"source": "eventcheck"
+},
+{
+"id": 305818,
+"slug": "victor-bogdanov",
+"name": "Victor Bogdanov",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 155524,
+"source": "eventcheck"
+},
+{
+"id": 290479,
+"slug": "lyudmil-ivanov",
+"name": "Lyudmil Ivanov",
+"location": "",
+"flag": "BG",
+"earnings_alltime": 1202869,
+"source": "eventcheck"
+},
+{
+"id": 1395603,
+"slug": "siegfried-friedl",
+"name": "Siegfried Friedl",
+"location": "",
+"flag": "AT",
+"earnings_alltime": 520073,
+"source": "eventcheck"
+},
+{
+"id": 459485,
+"slug": "ilia-arkhipov",
+"name": "Ilia Arkhipov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 624557,
+"source": "eventcheck"
+},
+{
+"id": 266263,
+"slug": "richard-mullen",
+"name": "Richard Mullen",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 962750,
+"source": "eventcheck"
+},
+{
+"id": 230625,
+"slug": "janis-lesinskis",
+"name": "Janis Lesinskis",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 114586,
+"source": "eventcheck"
+},
+{
+"id": 72482,
+"slug": "huu-vinh",
+"name": "Huu Vinh",
+"location": "",
+"flag": "US",
+"earnings_alltime": 145991,
+"source": "eventcheck"
+},
+{
+"id": 452168,
+"slug": "gansukh-sandagsuren",
+"name": "Gansukh Sandagsuren",
+"location": "",
+"flag": "US",
+"earnings_alltime": 171712,
+"source": "eventcheck"
+},
+{
+"id": 211063,
+"slug": "ali-fazeli",
+"name": "Ali Fazeli",
+"location": "",
+"flag": "US",
+"earnings_alltime": 2223222,
+"source": "eventcheck"
+},
+{
+"id": 183996,
+"slug": "myro-garcia",
+"name": "Myro Garcia",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 288142,
+"source": "eventcheck"
+},
+{
+"id": 389446,
+"slug": "gerard-carbo",
+"name": "Gerard Carbo",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 1413359,
+"source": "eventcheck"
+},
+{
+"id": 1431822,
+"slug": "barbara-akemi",
+"name": "Barbara Akemi",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 113332,
+"source": "eventcheck"
+},
+{
+"id": 1383428,
+"slug": "skyler-dennis",
+"name": "Skyler Dennis",
+"location": "",
+"flag": "US",
+"earnings_alltime": 195561,
+"source": "eventcheck"
+},
+{
+"id": 300606,
+"slug": "ali-abduljabbar",
+"name": "Ali Abduljabbar",
+"location": "",
+"flag": "US",
+"earnings_alltime": 287201,
+"source": "eventcheck"
+},
+{
+"id": 371255,
+"slug": "kwang-lee",
+"name": "Kwang Lee",
+"location": "",
+"flag": "US",
+"earnings_alltime": 120660,
+"source": "eventcheck"
+},
+{
+"id": 1438792,
+"slug": "dmitrii-kukhtarev",
+"name": "Dmitrii Kukhtarev",
+"location": "",
+"flag": "US",
+"earnings_alltime": 418731,
+"source": "eventcheck"
+},
+{
+"id": 1441675,
+"slug": "igor-provkin",
+"name": "Igor Provkin",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 261484,
+"source": "eventcheck"
+},
+{
+"id": 381975,
+"slug": "luis-rodriguez-cruz",
+"name": "Luis Rodriguez Cruz",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 711282,
+"source": "eventcheck"
+},
+{
+"id": 269242,
+"slug": "oleg-titov",
+"name": "Oleg Titov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 610727,
+"source": "eventcheck"
+},
+{
+"id": 179738,
+"slug": "ognjen-sekularac",
+"name": "Ognjen Sekularac",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1730600,
+"source": "eventcheck"
+},
+{
+"id": 146263,
+"slug": "mark-aridgides",
+"name": "Mark Aridgides",
+"location": "",
+"flag": "US",
+"earnings_alltime": 210179,
+"source": "eventcheck"
+},
+{
+"id": 369743,
+"slug": "lewe-thiessen",
+"name": "Lewe Thiessen",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 750413,
+"source": "eventcheck"
+},
+{
+"id": 1416548,
+"slug": "jake-greenbaum",
+"name": "Jake Greenbaum",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 467954,
+"source": "eventcheck"
+},
+{
+"id": 1445330,
+"slug": "yung-seow",
+"name": "Yung Seow",
+"location": "",
+"flag": "MY",
+"earnings_alltime": 184250,
+"source": "eventcheck"
+},
+{
+"id": 459716,
+"slug": "artem-metaldi",
+"name": "Artem Metaldi",
+"location": "",
+"flag": "US",
+"earnings_alltime": 204173,
+"source": "eventcheck"
+},
+{
+"id": 255518,
+"slug": "joachim-haraldstad",
+"name": "Joachim Haraldstad",
+"location": "",
+"flag": "NO",
+"earnings_alltime": 1886714,
+"source": "eventcheck"
+},
+{
+"id": 1402832,
+"slug": "juan-bologna",
+"name": "Juan Bologna",
+"location": "",
+"flag": "AR",
+"earnings_alltime": 758421,
+"source": "eventcheck"
+},
+{
+"id": 459508,
+"slug": "joao-hayashi",
+"name": "Joao Hayashi",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 228902,
+"source": "eventcheck"
+},
+{
+"id": 201614,
+"slug": "anthony-ghamrawi",
+"name": "Anthony Ghamrawi",
+"location": "",
+"flag": "AT",
+"earnings_alltime": 699597,
+"source": "eventcheck"
+},
+{
+"id": 262876,
+"slug": "rumen-namev",
+"name": "Rumen Namev",
+"location": "",
+"flag": "BG",
+"earnings_alltime": 106793,
+"source": "eventcheck"
+},
+{
+"id": 470658,
+"slug": "gary-lin",
+"name": "Gary Lin",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 334907,
+"source": "eventcheck"
+},
+{
+"id": 29530,
+"slug": "kevin-nathan",
+"name": "Kevin Nathan",
+"location": "",
+"flag": "US",
+"earnings_alltime": 656417,
+"source": "eventcheck"
+},
+{
+"id": 340205,
+"slug": "terry-tianyuan-tang",
+"name": "Terry Tianyuan Tang",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 363144,
+"source": "eventcheck"
+},
+{
+"id": 340206,
+"slug": "avraham-oziel",
+"name": "Avraham Oziel",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 166400,
+"source": "eventcheck"
+},
+{
+"id": 485760,
+"slug": "battulga-byambaa",
+"name": "Battulga Byambaa",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 365718,
+"source": "eventcheck"
+},
+{
+"id": 1414976,
+"slug": "einars-muhajevs",
+"name": "Einars Muhajevs",
+"location": "",
+"flag": "LV",
+"earnings_alltime": 207654,
+"source": "eventcheck"
+},
+{
+"id": 482869,
+"slug": "yin-tao",
+"name": "Yin Tao",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 427167,
+"source": "eventcheck"
+},
+{
+"id": 509130,
+"slug": "zhuoqun-zhang",
+"name": "Zhuoqun Zhang",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 1439582,
+"source": "eventcheck"
+},
+{
+"id": 1390307,
+"slug": "yiwen-yuan",
+"name": "Yiwen Yuan",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 473300,
+"source": "eventcheck"
+},
+{
+"id": 515650,
+"slug": "thore-boedefeld",
+"name": "Thore Boedefeld",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 360495,
+"source": "eventcheck"
+},
+{
+"id": 78453,
+"slug": "manuel-martinez",
+"name": "Manuel Martinez",
+"location": "",
+"flag": "US",
+"earnings_alltime": 216371,
+"source": "eventcheck"
+},
+{
+"id": 402477,
+"slug": "nuri-hadioglu",
+"name": "Nuri Hadioglu",
+"location": "",
+"flag": "TR",
+"earnings_alltime": 414036,
+"source": "eventcheck"
+},
+{
+"id": 452436,
+"slug": "quang-do",
+"name": "Quang Do",
+"location": "",
+"flag": "VN",
+"earnings_alltime": 928261,
+"source": "eventcheck"
+},
+{
+"id": 298445,
+"slug": "kinam-kim",
+"name": "Kinam Kim",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 512714,
+"source": "eventcheck"
+},
+{
+"id": 524823,
+"slug": "daisuke-abiko",
+"name": "Daisuke Abiko",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 319235,
+"source": "eventcheck"
+},
+{
+"id": 444931,
+"slug": "raul-cifuentes",
+"name": "Raul Cifuentes",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 157457,
+"source": "eventcheck"
+},
+{
+"id": 209685,
+"slug": "vadzim-kursevich",
+"name": "Vadzim Kursevich",
+"location": "",
+"flag": "BY",
+"earnings_alltime": 1946576,
+"source": "eventcheck"
+},
+{
+"id": 83209,
+"slug": "max-steinberg",
+"name": "Max Steinberg",
+"location": "",
+"flag": "US",
+"earnings_alltime": 4668187,
+"source": "eventcheck"
+},
+{
+"id": 444402,
+"slug": "adrian-cazacu",
+"name": "Adrian Cazacu",
+"location": "",
+"flag": "RO",
+"earnings_alltime": 785535,
+"source": "eventcheck"
+},
+{
+"id": 344678,
+"slug": "chris-backhouse",
+"name": "Chris Backhouse",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 210311,
+"source": "eventcheck"
+},
+{
+"id": 254728,
+"slug": "koichi-nozaki",
+"name": "Koichi Nozaki",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 360626,
+"source": "eventcheck"
+},
+{
+"id": 190457,
+"slug": "matthew-cooper",
+"name": "Matthew Cooper",
+"location": "",
+"flag": "US",
+"earnings_alltime": 134535,
+"source": "eventcheck"
+},
+{
+"id": 492950,
+"slug": "jiaming-zhao",
+"name": "Jiaming Zhao",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 261798,
+"source": "eventcheck"
+},
+{
+"id": 319966,
+"slug": "nien-chi-chen",
+"name": "Nien Chi Chen",
+"location": "",
+"flag": "TW",
+"earnings_alltime": 142287,
+"source": "eventcheck"
+},
+{
+"id": 360520,
+"slug": "malte-henniges",
+"name": "Malte Henniges",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 511046,
+"source": "eventcheck"
+},
+{
+"id": 469346,
+"slug": "jose-espina",
+"name": "Jose Espina",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 371547,
+"source": "eventcheck"
+},
+{
+"id": 1393557,
+"slug": "quang-dinh-do",
+"name": "Quang Dinh Do",
+"location": "",
+"flag": "VN",
+"earnings_alltime": 155760,
+"source": "eventcheck"
+},
+{
+"id": 215265,
+"slug": "randy-kritzer",
+"name": "Randy  Kritzer",
+"location": "",
+"flag": "US",
+"earnings_alltime": 185472,
+"source": "eventcheck"
+},
+{
+"id": 372366,
+"slug": "kovoor-jayaram",
+"name": "Kovoor Jayaram",
+"location": "",
+"flag": "US",
+"earnings_alltime": 208388,
+"source": "eventcheck"
+},
+{
+"id": 245609,
+"slug": "stephane-girault",
+"name": "Stephane Girault",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 142029,
+"source": "eventcheck"
+},
+{
+"id": 289158,
+"slug": "semsettin-aydin",
+"name": "Semsettin Aydin",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 114500,
+"source": "eventcheck"
+},
+{
+"id": 375649,
+"slug": "ihor-yerofieiev",
+"name": "Ihor Yerofieiev",
+"location": "",
+"flag": "UA",
+"earnings_alltime": 182937,
+"source": "eventcheck"
+},
+{
+"id": 379942,
+"slug": "bulcsu-lukacs",
+"name": "Bulcsu Lukacs",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 158147,
+"source": "eventcheck"
+},
+{
+"id": 316859,
+"slug": "jingjun-xia",
+"name": "Jingjun Xia",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 117082,
+"source": "eventcheck"
+},
+{
+"id": 229837,
+"slug": "david-bernstein",
+"name": "David Bernstein",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 292319,
+"source": "eventcheck"
+},
+{
+"id": 95286,
+"slug": "lee-goldman",
+"name": "Lee Goldman",
+"location": "",
+"flag": "US",
+"earnings_alltime": 101709,
+"source": "eventcheck"
+},
+{
+"id": 25161,
+"slug": "chris-sandrock",
+"name": "Chris Sandrock",
+"location": "",
+"flag": "US",
+"earnings_alltime": 535444,
+"source": "eventcheck"
+},
+{
+"id": 370966,
+"slug": "patrick-barba",
+"name": "Patrick Barba",
+"location": "",
+"flag": "AT",
+"earnings_alltime": 360111,
+"source": "eventcheck"
+},
+{
+"id": 1420188,
+"slug": "kanaan-youkhanna",
+"name": "Kanaan Youkhanna",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 152460,
+"source": "eventcheck"
+},
+{
+"id": 480698,
+"slug": "tomas-queiroz",
+"name": "Tomas Queiroz",
+"location": "",
+"flag": "PT",
+"earnings_alltime": 151300,
+"source": "eventcheck"
+},
+{
+"id": 346032,
+"slug": "johann-ibanez",
+"name": "Johann Ibanez",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 713861,
+"source": "eventcheck"
+},
+{
+"id": 1389607,
+"slug": "sergio-carro",
+"name": "Sergio Carro",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 119516,
+"source": "eventcheck"
+},
+{
+"id": 84340,
+"slug": "eric-garma",
+"name": "Eric Garma",
+"location": "",
+"flag": "US",
+"earnings_alltime": 242493,
+"source": "eventcheck"
+},
+{
+"id": 1402751,
+"slug": "luuk-van-den-belt",
+"name": "Luuk van den Belt",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 159678,
+"source": "eventcheck"
+},
+{
+"id": 166528,
+"slug": "victor-romero",
+"name": "Victor Romero",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 199285,
+"source": "eventcheck"
+},
+{
+"id": 414375,
+"slug": "brian-delaney",
+"name": "Brian Delaney",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 507020,
+"source": "eventcheck"
+},
+{
+"id": 103659,
+"slug": "henri-kasper",
+"name": "Henri Kasper",
+"location": "",
+"flag": "EE",
+"earnings_alltime": 1347577,
+"source": "eventcheck"
+},
+{
+"id": 334528,
+"slug": "rasmus-glaesel",
+"name": "Rasmus Gl\u00e6sel",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 103780,
+"source": "eventcheck"
+},
+{
+"id": 1403731,
+"slug": "thomas-bazin",
+"name": "Thomas Bazin",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 110156,
+"source": "eventcheck"
+},
+{
+"id": 248458,
+"slug": "clyde-terlaan",
+"name": "Clyde Terlaan",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 164350,
+"source": "eventcheck"
+},
+{
+"id": 491483,
+"slug": "junio-guelpa",
+"name": "Junio Guelpa",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 200000,
+"source": "eventcheck"
+},
+{
+"id": 416017,
+"slug": "henrique-lessa",
+"name": "Henrique Lessa",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 885717,
+"source": "eventcheck"
+},
+{
+"id": 177412,
+"slug": "francesco-de-vivo",
+"name": "Francesco De Vivo",
+"location": "",
+"flag": "IT",
+"earnings_alltime": 368367,
+"source": "eventcheck"
+},
+{
+"id": 1405660,
+"slug": "mehmet-biskin",
+"name": "Mehmet Biskin",
+"location": "",
+"flag": "TR",
+"earnings_alltime": 661400,
+"source": "eventcheck"
+},
+{
+"id": 378604,
+"slug": "timo-vogt",
+"name": "Timo Vogt",
+"location": "",
+"flag": "AT",
+"earnings_alltime": 278670,
+"source": "eventcheck"
+},
+{
+"id": 304919,
+"slug": "kirill-solovev",
+"name": "Kirill Solovev",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 145852,
+"source": "eventcheck"
+},
+{
+"id": 198955,
+"slug": "phillipe-plouffe",
+"name": "Phillipe Plouffe",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 202000,
+"source": "eventcheck"
+},
+{
+"id": 103656,
+"slug": "dimitry-stelmak",
+"name": "Dimitry Stelmak",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 869930,
+"source": "eventcheck"
+},
+{
+"id": 418405,
+"slug": "majid-kamarei",
+"name": "Majid Kamarei",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 136205,
+"source": "eventcheck"
+},
+{
+"id": 1408098,
+"slug": "nicholas-ralph",
+"name": "Nicholas Ralph",
+"location": "",
+"flag": "US",
+"earnings_alltime": 212596,
+"source": "eventcheck"
+},
+{
+"id": 219758,
+"slug": "alejandro-dearruabarrena",
+"name": "Alejandro Dearruabarrena",
+"location": "",
+"flag": "UY",
+"earnings_alltime": 177199,
+"source": "eventcheck"
+},
+{
+"id": 453672,
+"slug": "victor-li",
+"name": "Victor Li",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 750239,
+"source": "eventcheck"
+},
+{
+"id": 181271,
+"slug": "vladislav-varlashin",
+"name": "Vladislav Varlashin",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 368155,
+"source": "eventcheck"
+},
+{
+"id": 277415,
+"slug": "yunye-lu",
+"name": "Yunye Lu",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 1167880,
+"source": "eventcheck"
+},
+{
+"id": 1440733,
+"slug": "iulian-blebea",
+"name": "Iulian Blebea",
+"location": "",
+"flag": "RO",
+"earnings_alltime": 246923,
+"source": "eventcheck"
+},
+{
+"id": 1401110,
+"slug": "atsushi-yokoyama",
+"name": "Atsushi Yokoyama",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 438417,
+"source": "eventcheck"
+},
+{
+"id": 521846,
+"slug": "peng-du",
+"name": "Peng Du",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 128000,
+"source": "eventcheck"
+},
+{
+"id": 333272,
+"slug": "tue-hansen",
+"name": "Tue Hansen",
+"location": "",
+"flag": "DK",
+"earnings_alltime": 184676,
+"source": "eventcheck"
+},
+{
+"id": 356494,
+"slug": "wenwu-xue",
+"name": "Wenwu Xue",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 226150,
+"source": "eventcheck"
+},
+{
+"id": 275219,
+"slug": "jonathan-kamhazi",
+"name": "Jonathan Kamhazi",
+"location": "",
+"flag": "US",
+"earnings_alltime": 192525,
+"source": "eventcheck"
+},
+{
+"id": 377979,
+"slug": "mandzjuk-oleg",
+"name": "Mandzjuk Oleg",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 366257,
+"source": "eventcheck"
+},
+{
+"id": 312516,
+"slug": "aaron-sacks",
+"name": "Aaron Sacks",
+"location": "",
+"flag": "US",
+"earnings_alltime": 491761,
+"source": "eventcheck"
+},
+{
+"id": 250889,
+"slug": "noel-gaens",
+"name": "Noel Gaens",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 120897,
+"source": "eventcheck"
+},
+{
+"id": 382103,
+"slug": "evgeny-galakhov",
+"name": "Evgeny Galakhov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 339659,
+"source": "eventcheck"
+},
+{
+"id": 207837,
+"slug": "felix-schulze",
+"name": "Felix Schulze",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 880831,
+"source": "eventcheck"
+},
+{
+"id": 156618,
+"slug": "abdelhakim-zoufri",
+"name": "Abdelhakim Zoufri",
+"location": "",
+"flag": "BE",
+"earnings_alltime": 962123,
+"source": "eventcheck"
+},
+{
+"id": 94418,
+"slug": "william-tonking",
+"name": "William Tonking",
+"location": "",
+"flag": "US",
+"earnings_alltime": 3077469,
+"source": "eventcheck"
+},
+{
+"id": 367352,
+"slug": "chen-guangcheng",
+"name": "Chen Guangcheng",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 350752,
+"source": "eventcheck"
+},
+{
+"id": 82548,
+"slug": "gionni-demers",
+"name": "Gionni Demers",
+"location": "",
+"flag": "US",
+"earnings_alltime": 720143,
+"source": "eventcheck"
+},
+{
+"id": 1427743,
+"slug": "defeng-chen",
+"name": "Defeng Chen",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 542778,
+"source": "eventcheck"
+},
+{
+"id": 1403329,
+"slug": "jose-malpelli",
+"name": "Jose Malpelli",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 275931,
+"source": "eventcheck"
+},
+{
+"id": 259621,
+"slug": "joseph-mcguire",
+"name": "Joseph McGuire",
+"location": "",
+"flag": "US",
+"earnings_alltime": 200533,
+"source": "eventcheck"
+},
+{
+"id": 487017,
+"slug": "david-d-alessandro",
+"name": "David D'Alessandro",
+"location": "",
+"flag": "US",
+"earnings_alltime": 207727,
+"source": "eventcheck"
+},
+{
+"id": 248443,
+"slug": "pierre-nadim",
+"name": "Pierre Nadim",
+"location": "",
+"flag": "CZ",
+"earnings_alltime": 147885,
+"source": "eventcheck"
+},
+{
+"id": 34044,
+"slug": "greg-back",
+"name": "Greg Back",
+"location": "",
+"flag": "US",
+"earnings_alltime": 290188,
+"source": "eventcheck"
+},
+{
+"id": 408805,
+"slug": "mehdi-roqai",
+"name": "Mehdi Roqai",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 340438,
+"source": "eventcheck"
+},
+{
+"id": 512863,
+"slug": "ilia-kuteinikov",
+"name": "Ilia Kuteinikov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 122298,
+"source": "eventcheck"
+},
+{
+"id": 262105,
+"slug": "anton-johansson",
+"name": "Anton Johansson",
+"location": "",
+"flag": "SE",
+"earnings_alltime": 211823,
+"source": "eventcheck"
+},
+{
+"id": 333616,
+"slug": "lanny-vaysman",
+"name": "Lanny Vaysman",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 409241,
+"source": "eventcheck"
+},
+{
+"id": 189318,
+"slug": "marcello-miniucchi",
+"name": "Marcello Miniucchi",
+"location": "",
+"flag": "IT",
+"earnings_alltime": 1216032,
+"source": "eventcheck"
+},
+{
+"id": 284836,
+"slug": "bram-haenraets",
+"name": "Bram Haenraets",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 192196,
+"source": "eventcheck"
+},
+{
+"id": 1382947,
+"slug": "fabian-riebauschmithals",
+"name": "Fabian Riebauschmithals",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 208067,
+"source": "eventcheck"
+},
+{
+"id": 202236,
+"slug": "pierre-milan",
+"name": "Pierre Milan",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 1049288,
+"source": "eventcheck"
+},
+{
+"id": 344419,
+"slug": "gor-musinyan",
+"name": "Gor Musinyan",
+"location": "",
+"flag": "AM",
+"earnings_alltime": 273418,
+"source": "eventcheck"
+},
+{
+"id": 97387,
+"slug": "franck-makaci",
+"name": "Franck Makaci",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 863985,
+"source": "eventcheck"
+},
+{
+"id": 472274,
+"slug": "danil-rafikov",
+"name": "Danil Rafikov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 169973,
+"source": "eventcheck"
+},
+{
+"id": 80232,
+"slug": "scott-kim",
+"name": "Scott Kim",
+"location": "",
+"flag": "US",
+"earnings_alltime": 128113,
+"source": "eventcheck"
+},
+{
+"id": 179904,
+"slug": "david-vamplew",
+"name": "David Vamplew",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 3774110,
+"source": "eventcheck"
+},
+{
+"id": 177472,
+"slug": "william-o-neil",
+"name": "William O'Neil",
+"location": "",
+"flag": "US",
+"earnings_alltime": 607572,
+"source": "eventcheck"
+},
+{
+"id": 454861,
+"slug": "rafael-aslanli",
+"name": "Rafael Aslanli",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1321811,
+"source": "eventcheck"
+},
+{
+"id": 511520,
+"slug": "oleg-ivanchenko",
+"name": "Oleg Ivanchenko",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 156111,
+"source": "eventcheck"
+},
+{
+"id": 481978,
+"slug": "andy-dinh",
+"name": "Andy Dinh",
+"location": "",
+"flag": "US",
+"earnings_alltime": 359600,
+"source": "eventcheck"
+},
+{
+"id": 438455,
+"slug": "lewie-thiesen",
+"name": "Lewie Thiesen",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 204201,
+"source": "eventcheck"
+},
+{
+"id": 36460,
+"slug": "kenneth-smaron",
+"name": "Kenneth Smaron",
+"location": "",
+"flag": "US",
+"earnings_alltime": 1838524,
+"source": "eventcheck"
+},
+{
+"id": 399843,
+"slug": "ye-yi",
+"name": "Ye Yi",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 290003,
+"source": "eventcheck"
+},
+{
+"id": 1413896,
+"slug": "song-chenghui",
+"name": "Song Chenghui",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 105000,
+"source": "eventcheck"
+},
+{
+"id": 256877,
+"slug": "andre-busato-de-oliveira",
+"name": "Andre Busato De Oliveira",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 172735,
+"source": "eventcheck"
+},
+{
+"id": 229681,
+"slug": "valentino-konakchiev",
+"name": "Valentino Konakchiev",
+"location": "",
+"flag": "BG",
+"earnings_alltime": 1439616,
+"source": "eventcheck"
+},
+{
+"id": 331781,
+"slug": "jian-zhong-song",
+"name": "Jian Zhong Song",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 131844,
+"source": "eventcheck"
+},
+{
+"id": 277597,
+"slug": "yunsheng-sun",
+"name": "Yunsheng Sun",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 1561717,
+"source": "eventcheck"
+},
+{
+"id": 365663,
+"slug": "igor-picone",
+"name": "Igor Picone",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 1586803,
+"source": "eventcheck"
+},
+{
+"id": 295197,
+"slug": "netanel-amedi",
+"name": "Netanel Amedi",
+"location": "",
+"flag": "IL",
+"earnings_alltime": 466551,
+"source": "eventcheck"
+},
+{
+"id": 326524,
+"slug": "luis-faria",
+"name": "Luis Faria",
+"location": "",
+"flag": "PT",
+"earnings_alltime": 1486609,
+"source": "eventcheck"
+},
+{
+"id": 295578,
+"slug": "luigi-knoppers",
+"name": "Luigi Knoppers",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 425383,
+"source": "eventcheck"
+},
+{
+"id": 432567,
+"slug": "chin-wei-chien",
+"name": "Chin-Wei Chien",
+"location": "",
+"flag": "TW",
+"earnings_alltime": 365193,
+"source": "eventcheck"
+},
+{
+"id": 287305,
+"slug": "angie-italiano",
+"name": "Angie italiano",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 104050,
+"source": "eventcheck"
+},
+{
+"id": 145242,
+"slug": "mikal-blomlie",
+"name": "Mikal Blomlie",
+"location": "",
+"flag": "NO",
+"earnings_alltime": 571547,
+"source": "eventcheck"
+},
+{
+"id": 432483,
+"slug": "christodoulos-christodoulou",
+"name": "Christodoulos Christodoulou",
+"location": "",
+"flag": "CY",
+"earnings_alltime": 232963,
+"source": "eventcheck"
+},
+{
+"id": 139727,
+"slug": "quentin-kruger",
+"name": "Quentin Kruger",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 107967,
+"source": "eventcheck"
+},
+{
+"id": 227483,
+"slug": "mantas-visockis",
+"name": "Mantas Visockis",
+"location": "",
+"flag": "LT",
+"earnings_alltime": 652481,
+"source": "eventcheck"
+},
+{
+"id": 234943,
+"slug": "olof-haglund",
+"name": "Olof Haglund",
+"location": "",
+"flag": "SE",
+"earnings_alltime": 685800,
+"source": "eventcheck"
+},
+{
+"id": 403649,
+"slug": "garik-tamanian",
+"name": "Garik Tamanian",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 135000,
+"source": "eventcheck"
+},
+{
+"id": 310189,
+"slug": "maria-marques",
+"name": "Maria Marques",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 114086,
+"source": "eventcheck"
+},
+{
+"id": 93551,
+"slug": "jonathan-cohen",
+"name": "Jonathan Cohen",
+"location": "",
+"flag": "US",
+"earnings_alltime": 624312,
+"source": "eventcheck"
+},
+{
+"id": 259775,
+"slug": "james-alexander",
+"name": "James Alexander",
+"location": "",
+"flag": "US",
+"earnings_alltime": 641817,
+"source": "eventcheck"
+},
+{
+"id": 271042,
+"slug": "andrew-phaedonos",
+"name": "Andrew Phaedonos",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 223875,
+"source": "eventcheck"
+},
+{
+"id": 271043,
+"slug": "denny-lewis",
+"name": "Denny Lewis",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 175966,
+"source": "eventcheck"
+},
+{
+"id": 333355,
+"slug": "audrius-stakelis",
+"name": "Audrius Stakelis",
+"location": "",
+"flag": "LT",
+"earnings_alltime": 941193,
+"source": "eventcheck"
+},
+{
+"id": 261957,
+"slug": "griffin-arnold",
+"name": "Griffin Arnold",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 174525,
+"source": "eventcheck"
+},
+{
+"id": 126869,
+"slug": "robert-bickley",
+"name": "Robert Bickley",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 406574,
+"source": "eventcheck"
+},
+{
+"id": 333345,
+"slug": "seyed-ghavam",
+"name": "Seyed Ghavam",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 298588,
+"source": "eventcheck"
+},
+{
+"id": 344847,
+"slug": "timur-bubnov",
+"name": "Timur Bubnov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 125341,
+"source": "eventcheck"
+},
+{
+"id": 247140,
+"slug": "daniel-tordjman",
+"name": "Daniel Tordjman",
+"location": "",
+"flag": "FR",
+"earnings_alltime": 674107,
+"source": "eventcheck"
+},
+{
+"id": 195219,
+"slug": "aslan-daurov",
+"name": "Aslan Daurov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 299840,
+"source": "eventcheck"
+},
+{
+"id": 88090,
+"slug": "hani-mio",
+"name": "Hani Mio",
+"location": "",
+"flag": "US",
+"earnings_alltime": 535279,
+"source": "eventcheck"
+},
+{
+"id": 348223,
+"slug": "murat-tolek",
+"name": "Murat Tolek",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 105705,
+"source": "eventcheck"
+},
+{
+"id": 492533,
+"slug": "hanlin-tsien",
+"name": "Hanlin Tsien",
+"location": "",
+"flag": "TW",
+"earnings_alltime": 114708,
+"source": "eventcheck"
+},
+{
+"id": 464244,
+"slug": "espen-oeye",
+"name": "Espen Oeye",
+"location": "",
+"flag": "NO",
+"earnings_alltime": 272712,
+"source": "eventcheck"
+},
+{
+"id": 376072,
+"slug": "haoxiang-wang",
+"name": "Haoxiang Wang",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 1259860,
+"source": "eventcheck"
+},
+{
+"id": 250998,
+"slug": "matthias-tikerpe",
+"name": "Matthias Tikerpe",
+"location": "",
+"flag": "EE",
+"earnings_alltime": 490234,
+"source": "eventcheck"
+},
+{
+"id": 1404493,
+"slug": "kai-yang",
+"name": "Kai Yang",
+"location": "",
+"flag": "TW",
+"earnings_alltime": 383804,
+"source": "eventcheck"
+},
+{
+"id": 529150,
+"slug": "issey-maeda",
+"name": "Issey Maeda",
+"location": "",
+"flag": "US",
+"earnings_alltime": 279688,
+"source": "eventcheck"
+},
+{
+"id": 1406631,
+"slug": "eguchi-takumi",
+"name": "Eguchi Takumi",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 229070,
+"source": "eventcheck"
+},
+{
+"id": 426619,
+"slug": "tsai-ting",
+"name": "Tsai Ting",
+"location": "",
+"flag": "TW",
+"earnings_alltime": 463631,
+"source": "eventcheck"
+},
+{
+"id": 479501,
+"slug": "raul-yunusov",
+"name": "Raul Yunusov",
+"location": "",
+"flag": "US",
+"earnings_alltime": 136202,
+"source": "eventcheck"
+},
+{
+"id": 140350,
+"slug": "alessandro-de-michele",
+"name": "Alessandro De Michele",
+"location": "",
+"flag": "IT",
+"earnings_alltime": 723736,
+"source": "eventcheck"
+},
+{
+"id": 252084,
+"slug": "steve-behm",
+"name": "Steve Behm",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 124460,
+"source": "eventcheck"
+},
+{
+"id": 505421,
+"slug": "gilmar-araujo",
+"name": "Gilmar Araujo",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 293346,
+"source": "eventcheck"
+},
+{
+"id": 362418,
+"slug": "radoslaw-wesierski",
+"name": "Radoslaw Wesierski",
+"location": "",
+"flag": "PL",
+"earnings_alltime": 248000,
+"source": "eventcheck"
+},
+{
+"id": 268990,
+"slug": "barak-oz",
+"name": "Barak Oz",
+"location": "",
+"flag": "IL",
+"earnings_alltime": 537301,
+"source": "eventcheck"
+},
+{
+"id": 517224,
+"slug": "chi-chu",
+"name": "Chi Chu",
+"location": "",
+"flag": "TW",
+"earnings_alltime": 196981,
+"source": "eventcheck"
+},
+{
+"id": 1389542,
+"slug": "murilo-garcia",
+"name": "Murilo Garcia",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 650226,
+"source": "eventcheck"
+},
+{
+"id": 270880,
+"slug": "carlo-de-benedittis",
+"name": "Carlo De Benedittis",
+"location": "",
+"flag": "IT",
+"earnings_alltime": 127181,
+"source": "eventcheck"
+},
+{
+"id": 243421,
+"slug": "stanislav-labutkin",
+"name": "Stanislav Labutkin",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 129467,
+"source": "eventcheck"
+},
+{
+"id": 304719,
+"slug": "larry-moccia",
+"name": "Larry Moccia",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 220000,
+"source": "eventcheck"
+},
+{
+"id": 248464,
+"slug": "peter-ockenden",
+"name": "Peter Ockenden",
+"location": "",
+"flag": "GB",
+"earnings_alltime": 133737,
+"source": "eventcheck"
+},
+{
+"id": 417511,
+"slug": "milad-langar",
+"name": "Milad Langar",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 294172,
+"source": "eventcheck"
+},
+{
+"id": 399367,
+"slug": "aleksei-gortikov",
+"name": "Aleksei Gortikov",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 322736,
+"source": "eventcheck"
+},
+{
+"id": 256024,
+"slug": "ryan-schmidt",
+"name": "Ryan Schmidt",
+"location": "",
+"flag": "US",
+"earnings_alltime": 155519,
+"source": "eventcheck"
+},
+{
+"id": 399377,
+"slug": "arturo-vidal",
+"name": "Arturo Vidal",
+"location": "",
+"flag": "CL",
+"earnings_alltime": 149251,
+"source": "eventcheck"
+},
+{
+"id": 511423,
+"slug": "brevin-andreadis",
+"name": "Brevin Andreadis",
+"location": "",
+"flag": "US",
+"earnings_alltime": 988718,
+"source": "eventcheck"
+},
+{
+"id": 1399547,
+"slug": "fendy-kosasih",
+"name": "Fendy Kosasih",
+"location": "",
+"flag": "ID",
+"earnings_alltime": 436198,
+"source": "eventcheck"
+},
+{
+"id": 352542,
+"slug": "brandon-kessous",
+"name": "Brandon Kessous",
+"location": "",
+"flag": "US",
+"earnings_alltime": 365653,
+"source": "eventcheck"
+},
+{
+"id": 207471,
+"slug": "joao-santos",
+"name": "Joao Santos",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 998381,
+"source": "eventcheck"
+},
+{
+"id": 52022,
+"slug": "michael-russo",
+"name": "Michael Russo",
+"location": "",
+"flag": "US",
+"earnings_alltime": 171686,
+"source": "eventcheck"
+},
+{
+"id": 376077,
+"slug": "panagiotis-sotiriadis",
+"name": "Panagiotis Sotiriadis",
+"location": "",
+"flag": "GR",
+"earnings_alltime": 116216,
+"source": "eventcheck"
+},
+{
+"id": 220415,
+"slug": "tomeu-gomila",
+"name": "Tomeu Gomila",
+"location": "",
+"flag": "ES",
+"earnings_alltime": 388918,
+"source": "eventcheck"
+},
+{
+"id": 188406,
+"slug": "wing-chong",
+"name": "Wing Chong",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 106112,
+"source": "eventcheck"
+},
+{
+"id": 414388,
+"slug": "rafael-correa",
+"name": "Rafael Correa",
+"location": "",
+"flag": "BR",
+"earnings_alltime": 339485,
+"source": "eventcheck"
+},
+{
+"id": 312434,
+"slug": "jer-el-salsero",
+"name": "Jer El Salsero",
+"location": "",
+"flag": "NL",
+"earnings_alltime": 104457,
+"source": "eventcheck"
+},
+{
+"id": 418096,
+"slug": "timur-vardanian",
+"name": "Timur Vardanian",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 599458,
+"source": "eventcheck"
+},
+{
+"id": 248152,
+"slug": "sergey-kuzminskiy",
+"name": "Sergey Kuzminskiy",
+"location": "",
+"flag": "RU",
+"earnings_alltime": 213111,
+"source": "eventcheck"
+},
+{
+"id": 9743,
+"slug": "greg-debora",
+"name": "Greg DeBora",
+"location": "",
+"flag": "CA",
+"earnings_alltime": 576886,
+"source": "eventcheck"
+},
+{
+"id": 284785,
+"slug": "david-hochheim",
+"name": "David Hochheim",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 402734,
+"source": "eventcheck"
+},
+{
+"id": 414235,
+"slug": "joshua-gebissa",
+"name": "Joshua Gebissa",
+"location": "",
+"flag": "DE",
+"earnings_alltime": 2281306,
+"source": "eventcheck"
+},
+{
+"id": 4501,
+"slug": "maxwell-troy",
+"name": "Maxwell Troy",
+"location": "",
+"flag": "US",
+"earnings_alltime": 515189,
+"source": "eventcheck"
+},
+{
+"id": 472342,
+"slug": "joe-sandaev",
+"name": "Joe Sandaev",
+"location": "",
+"flag": "AU",
+"earnings_alltime": 155593,
+"source": "eventcheck"
+},
+{
+"id": 170274,
+"slug": "grzegorz-cichocki",
+"name": "Grzegorz Cichocki",
+"location": "",
+"flag": "IE",
+"earnings_alltime": 318247,
+"source": "eventcheck"
+},
+{
+"id": 173869,
+"slug": "raigo-aasmaa",
+"name": "Raigo Aasmaa",
+"location": "",
+"flag": "EE",
+"earnings_alltime": 408016,
+"source": "eventcheck"
+},
+{
+"id": 139043,
+"slug": "steven-wolansky",
+"name": "Steven Wolansky",
+"location": "",
+"flag": "US",
+"earnings_alltime": 1910332,
+"source": "eventcheck"
+},
+{
+"id": 422330,
+"slug": "jian-zhu",
+"name": "Jian Zhu",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 200368,
+"source": "eventcheck"
+},
+{
+"id": 212620,
+"slug": "yarron-bendor",
+"name": "Yarron Bendor",
+"location": "",
+"flag": "US",
+"earnings_alltime": 464340,
+"source": "eventcheck"
+},
+{
+"id": 316750,
+"slug": "tong-zhou",
+"name": "Tong Zhou",
+"location": "",
+"flag": "CN",
+"earnings_alltime": 126725,
+"source": "eventcheck"
+},
+{
+"id": 404411,
+"slug": "jun-obura",
+"name": "Jun Obura",
+"location": "",
+"flag": "JP",
+"earnings_alltime": 113264,
+"source": "eventcheck"
+},
+{
+"id": 295097,
+"slug": "bao-qiang-ho",
+"name": "Bao Qiang Ho",
+"location": "",
+"flag": "SG",
+"earnings_alltime": 1583127,
+"source": "eventcheck"
+},
+{
+"id": 356608,
+"slug": "daniel-holzner",
+"name": "Daniel Holzner",
+"location": "",
+"flag": "IT",
+"earnings_alltime": 907856,
+"source": "eventcheck"
+},
+{
+"id": 364115,
+"slug": "weijie-zheng",
+"name": "Weijie Zheng",
+"location": "",
+"flag": "IE",
+"earnings_alltime": 610587,
+"source": "eventcheck"
+},
+{
+"id": 466698,
+"slug": "istvan-pilhofer",
+"name": "Istvan Pilhofer",
+"location": "",
+"flag": "HU",
+"earnings_alltime": 668345,
+"source": "eventcheck"
+},
+{
+"id": 328341,
+"slug": "guy-shushan",
+"name": "Guy Shushan",
+"location": "",
+"flag": "US",
+"earnings_alltime": 341245,
+"source": "eventcheck"
+}
+]

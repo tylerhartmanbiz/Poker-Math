@@ -12,6 +12,9 @@ use serde::{Deserialize, Serialize};
 use std::io::{self, BufRead, Write};
 use std::time::Instant;
 
+#[global_allocator]
+static ALLOC: mimalloc::MiMalloc = mimalloc::MiMalloc;
+
 #[derive(Deserialize)]
 struct Sizes {
     bet: String,
@@ -53,7 +56,10 @@ struct Job {
     max_mem_gb: f64,
     #[serde(default = "default_secs")]
     max_secs: f64,
+    #[serde(default = "default_true")]
+    compress: bool,
 }
+fn default_true() -> bool { true }
 fn default_secs() -> f64 { 60.0 }
 fn default_target() -> f32 { 0.015 }
 fn default_iter() -> u32 { 300 }
@@ -145,23 +151,37 @@ fn run(job: &Job) -> Result<Out, String> {
     if mem_gb > job.max_mem_gb {
         return Err(format!("tree too large: {mem_gb:.2} GB compressed"));
     }
-    game.allocate_memory(true);
+    game.allocate_memory(job.compress);
 
     let t0 = Instant::now();
+    // "12@24,6@60,2": 12 groups up to iteration 24, 6 up to 60, then 2
+    let plan: Vec<(usize, u32)> = std::env::var("GROUPS").unwrap_or("12@24,4@60,2".into()).split(',').map(|x| {
+        let (g, t) = x.split_once('@').unwrap_or((x, "4000000000"));
+        (g.parse().unwrap(), t.parse().unwrap())
+    }).collect();
+    let check: u32 = std::env::var("CHECK").ok().and_then(|x| x.parse().ok()).unwrap_or(6);
     let target = job.pot as f32 * job.target;
     let mut expl = f32::MAX;
     let mut iters = 0;
+    let mut next_check: u32 = std::env::var("FIRST").ok().and_then(|x| x.parse().ok()).unwrap_or(48);
+    let mut checked = 0;
     for i in 0..job.max_iter {
+        let groups = plan.iter().find(|p| i < p.1).unwrap_or(plan.last().unwrap()).0;
+        postflop_solver::RIVER_GROUPS.store(groups, std::sync::atomic::Ordering::Relaxed);
         solve_step(&game, i);
         iters = i + 1;
-        if iters % 5 == 0 {
+        if iters >= next_check {
             expl = compute_exploitability(&game);
+            checked = iters;
+            // far from the target: look again later (a check costs as much as a full pass)
+            next_check = iters + if expl > 4.0 * target { 3 * check } else if expl > 1.6 * target { 2 * check } else { check };
+            if std::env::var("TRACE").is_ok() { eprint!("{:.1}s:{:.2} ", t0.elapsed().as_secs_f64(), 100.0 * expl / job.pot as f32); }
             if expl <= target || t0.elapsed().as_secs_f64() > job.max_secs {
                 break;
             }
         }
     }
-    if iters % 5 != 0 {
+    if checked != iters {
         expl = compute_exploitability(&game);
     }
     finalize(&mut game);

@@ -1,0 +1,1001 @@
+rank,name,earnings,hands,decisions,gto_pct,low,high,avg_loss_pct_pot,preflop_allin,flop,turn,river,confidence
+1,Bryn Kenney,91345920,15,30,95.6,89.8,99.5,0.67,100.0,95.7,99.4,83.9,early
+2,Stephen Chidwick,83461938,47,106,96.6,94.1,98.7,0.55,100.0,95.1,98.2,96.8,solid
+3,Jason Koon,77247815,25,61,92.6,87.1,97.6,2.79,83.7,98.3,86.6,90.0,solid
+4,Mikita Badziakouski,75292058,68,167,94.3,91.4,96.9,1.22,77.7,98.0,96.5,84.9,solid
+5,Adrian Mateos,74137984,151,386,95.9,94.3,97.3,0.84,80.7,99.0,96.1,89.3,solid
+6,Isaac Haxton,68610552,6,14,98.3,95.3,100.0,0.44,,100.0,95.8,96.6,early
+7,Justin Bonomo,66943595,2,7,95.7,94.0,100.0,0.63,,100.0,85.1,100.0,too few
+8,Alex Foxen,66182181,0,0,,,,,,,,,no graded hands yet
+9,Dan Smith,63961678,2,6,96.5,94.7,100.0,0.49,,100.0,100.0,89.4,too few
+10,Daniel Dvoress,61712112,16,36,94.1,87.6,98.2,1.18,100.0,97.7,87.2,92.3,early
+11,David Peters,54138268,0,0,,,,,,,,,no graded hands yet
+12,Christoph Vogelsang,53987664,22,47,98.2,96.1,99.8,0.3,100.0,99.7,99.3,88.3,early
+13,Fedor Holz,53424062,0,0,,,,,,,,,no graded hands yet
+14,Seth Davies,51438488,34,89,95.9,91.9,99.0,0.57,100.0,98.4,93.4,93.4,solid
+15,Steve O'Dwyer,48543138,33,81,93.1,88.0,96.4,0.91,,94.8,88.7,95.5,solid
+16,Daniel Negreanu,48131401,0,0,,,,,,,,,no graded hands yet
+17,Nick Petrangelo,47975712,6,20,91.4,85.5,98.3,1.05,,97.2,87.3,78.3,early
+18,Aleksejs Ponakovs,47719257,85,206,94.3,91.3,96.5,0.81,80.0,95.9,92.9,94.3,solid
+19,Danny Tang,46698675,0,0,,,,,,,,,no graded hands yet
+20,Artur Martirosian,44094833,137,325,95.3,93.0,97.2,0.91,97.4,96.6,95.8,90.4,solid
+21,Phil Ivey,43957784,0,0,,,,,,,,,no graded hands yet
+22,Punnat Punsri,43678603,0,0,,,,,,,,,no graded hands yet
+23,Cary Katz,43073036,0,0,,,,,,,,,no graded hands yet
+24,Sean Winter,42579429,23,56,93.0,87.6,97.6,1.0,100.0,93.0,98.3,85.0,solid
+25,Sam Greenwood,42506111,19,52,93.5,88.6,97.4,1.08,,94.8,96.3,81.5,solid
+26,Timothy Adams,42155315,19,47,91.7,85.3,97.4,1.1,100.0,100.0,87.0,73.8,early
+27,Benjamin Tollerene,41912448,8,21,92.7,83.1,99.2,2.12,,100.0,80.1,91.4,early
+28,Matthias Eibinger,40589456,2,4,95.0,90.0,100.0,0.7,,100.0,80.0,,too few
+29,Erik Seidel,40224583,65,155,96.8,94.5,98.7,0.68,100.0,97.8,96.5,93.5,solid
+30,Ben Heath,39904373,59,152,98.0,96.3,99.4,0.49,100.0,99.2,96.2,97.7,solid
+31,Michael Watson,39715111,92,216,96.2,94.0,98.3,1.03,50.0,97.3,96.6,94.4,solid
+32,Paul Phua,39417236,0,0,,,,,,,,,no graded hands yet
+33,Jake Schindler,38240128,0,0,,,,,,,,,no graded hands yet
+34,Elton Tsang,35614502,0,0,,,,,,,,,no graded hands yet
+35,Jesse Lonis,35439033,44,99,88.8,83.5,93.4,1.7,66.7,95.0,80.5,86.8,solid
+36,Sam Soverel,35368506,0,0,,,,,,,,,no graded hands yet
+37,Patrik Antonius,32374377,73,162,96.4,93.8,98.3,0.67,93.4,97.4,95.2,96.7,solid
+38,Joao Simao,31812982,0,0,,,,,,,,,no graded hands yet
+39,Sergio Aido,31636381,28,70,91.1,84.4,96.7,2.27,100.0,95.8,84.9,85.5,solid
+40,Biao Ding,31635508,10,27,95.6,85.7,100.0,0.87,,93.0,100.0,100.0,early
+41,Chris Brewer,31456200,0,0,,,,,,,,,no graded hands yet
+42,Jeremy Ausmus,31290440,0,0,,,,,,,,,no graded hands yet
+43,Jean Noel Thorel,30605689,7,12,93.9,81.1,99.9,0.8,100.0,88.3,98.7,100.0,early
+44,Kiat Lee,30333294,0,0,,,,,,,,,no graded hands yet
+45,Michael Addamo,29925894,0,0,,,,,,,,,no graded hands yet
+46,Eelis Parssinen,29578963,0,0,,,,,,,,,no graded hands yet
+47,Jose Barbero,29574896,10,25,95.6,89.8,99.3,0.74,,96.2,94.2,95.8,early
+48,Brian Rast,28694482,0,0,,,,,,,,,no graded hands yet
+49,Daniel Colman,28684779,0,0,,,,,,,,,no graded hands yet
+50,Nick Schulman,27707020,31,73,94.8,90.7,98.2,0.69,,98.4,94.2,87.5,solid
+51,Ole Schemion,25850483,44,118,95.9,93.1,98.4,1.0,,97.7,96.3,91.1,solid
+52,Scott Seiver,25735192,0,0,,,,,,,,,no graded hands yet
+53,Joao Vieira,25508716,9,26,98.1,94.8,100.0,0.27,,100.0,100.0,87.8,early
+54,Orpen Kisacikoglu,25499830,14,33,93.6,86.5,98.6,1.2,100.0,93.8,90.5,96.9,early
+55,Santhosh Suvarna,25393451,15,28,86.1,72.4,96.4,2.92,50.0,87.3,100.0,84.5,early
+56,Andrew Lichtenberger,24787826,0,0,,,,,,,,,no graded hands yet
+57,Jonathan Jaffe,24729247,0,0,,,,,,,,,no graded hands yet
+58,Kayhan Mokri,24382505,78,184,94.9,92.1,97.2,0.74,74.0,95.0,97.3,93.7,solid
+59,Alex Kulev,23816653,41,91,94.3,89.7,98.2,1.48,100.0,98.1,88.8,91.0,solid
+60,Rainer Kempe,23729841,0,0,,,,,,,,,no graded hands yet
+61,Koray Aldemir,23524937,6,17,100.0,100.0,100.0,0.14,,100.0,100.0,100.0,early
+62,Joe McKeehen,23360343,0,0,,,,,,,,,no graded hands yet
+63,Thomas Boivin,23327808,55,93,95.6,92.0,98.3,0.88,100.0,95.6,97.1,91.9,solid
+64,Christopher Hunichen,23236742,0,0,,,,,,,,,no graded hands yet
+65,Byron Kaverman,23092084,42,115,92.5,88.5,96.3,1.27,65.2,97.9,83.7,94.1,solid
+66,Antonio Esfandiari,23034326,0,0,,,,,,,,,no graded hands yet
+67,David Coleman,22618665,45,107,93.5,90.0,96.6,0.87,100.0,95.2,90.4,93.1,solid
+68,Ren Lin,22569581,1,1,100.0,100.0,100.0,0.52,,100.0,,,too few
+69,Chance Kornuth,22282313,4,12,94.8,88.4,99.3,0.75,,95.6,100.0,89.5,early
+70,Aaron Zang,21896250,0,0,,,,,,,,,no graded hands yet
+71,Kristen Foxen,21776245,0,0,,,,,,,,,no graded hands yet
+72,Ali Imsirovic,21113885,0,0,,,,,,,,,no graded hands yet
+73,Michael Soyza,20939352,0,0,,,,,,,,,no graded hands yet
+74,Dominik Nitsche,20932438,0,0,,,,,,,,,no graded hands yet
+75,Brandon Wilson,20740440,0,0,,,,,,,,,no graded hands yet
+76,Espen Jorstad,20650322,0,0,,,,,,,,,no graded hands yet
+77,Talal Shakerchi,20544649,0,0,,,,,,,,,no graded hands yet
+78,Sam Trickett,20297370,0,0,,,,,,,,,no graded hands yet
+79,Shaun Deeb,20148374,0,0,,,,,,,,,no graded hands yet
+80,Ben Lamb,19638498,0,0,,,,,,,,,no graded hands yet
+81,Michael Mizrachi,19581745,0,0,,,,,,,,,no graded hands yet
+82,Mustapha Kanit,19303878,9,23,96.7,92.1,99.7,0.53,,98.3,99.6,87.6,early
+83,Martin Kabrhel,19133112,0,0,,,,,,,,,no graded hands yet
+84,Ramin Hajiyev,19011491,4,10,80.0,50.0,100.0,3.96,,80.0,75.0,100.0,early
+85,Daniel Cates,18981192,0,0,,,,,,,,,no graded hands yet
+86,Igor Kurganov,18950593,0,0,,,,,,,,,no graded hands yet
+87,Quan Zhou,18907084,0,0,,,,,,,,,no graded hands yet
+88,Klemens Roiter,18748306,11,25,92.9,82.9,99.5,1.06,100.0,99.5,75.5,95.2,early
+89,Richard Yong,18730212,0,0,,,,,,,,,no graded hands yet
+90,Daniel Rezaei,18693118,0,0,,,,,,,,,no graded hands yet
+91,Dario Sammartino,18498703,20,54,90.3,84.8,94.9,1.38,100.0,98.8,89.6,74.0,solid
+92,Christopher Nguyen,18426119,23,59,98.2,96.4,99.7,0.41,100.0,99.3,96.7,97.3,solid
+93,Juan Pardo,18148145,67,158,94.2,91.3,96.7,1.11,100.0,97.9,90.7,87.7,solid
+94,Alejandro Lococo,17933726,9,24,87.4,72.8,99.0,2.26,,100.0,79.5,63.9,early
+95,Ryan Riess,17851076,0,0,,,,,,,,,no graded hands yet
+96,Mario,17696040,0,0,,,,,,,,,no graded hands yet
+97,Bernhard Binder,17622448,45,112,94.8,91.0,97.9,0.93,,97.6,91.6,92.8,solid
+98,Mikalai Vaskaboinikau,17595278,42,95,91.7,87.0,95.4,1.09,94.4,98.0,88.0,78.1,solid
+99,Joseph Cheong,17579542,0,0,,,,,,,,,no graded hands yet
+100,Phil Hellmuth,17564983,0,0,,,,,,,,,no graded hands yet
+101,Wai Leong Chan,17455767,0,0,,,,,,,,,no graded hands yet
+102,Martin Jacobson,17251535,22,53,94.6,89.8,98.7,0.76,100.0,98.3,93.2,86.3,solid
+103,Webster Lim,17216885,3,5,78.5,50.0,100.0,2.65,,73.2,100.0,,too few
+104,Jason Mercier,16943482,0,0,,,,,,,,,no graded hands yet
+105,Yuri Dzivielevski,16904962,0,0,,,,,,,,,no graded hands yet
+106,Tom Marchese,16847383,0,0,,,,,,,,,no graded hands yet
+107,Dylan Linde,16411950,0,0,,,,,,,,,no graded hands yet
+108,Kahle Burns,16386775,0,0,,,,,,,,,no graded hands yet
+109,Roman Hrabec,16345777,71,177,92.6,89.7,95.2,1.5,100.0,96.7,90.9,85.9,solid
+110,Laszlo Bujtas,16265637,3,8,93.8,89.8,100.0,0.98,100.0,100.0,100.0,75.0,too few
+111,Samuel Mullur,16187769,3,5,80.8,3.8,100.0,2.07,3.8,100.0,,,too few
+112,Daniel Weinman,16185000,0,0,,,,,,,,,no graded hands yet
+113,Chino Rheem,16174533,30,69,95.4,91.7,98.2,0.68,,96.4,94.9,93.5,solid
+114,Darren Elias,15992203,0,0,,,,,,,,,no graded hands yet
+115,Igor Yaroshevskyy,15988286,12,29,95.2,85.1,100.0,1.36,,99.6,95.5,85.7,early
+116,Leon Sturm,15853719,14,36,98.5,96.0,100.0,0.25,,100.0,98.9,89.7,early
+117,Wiktor Malinowski,15794569,9,24,93.1,85.1,100.0,1.42,100.0,100.0,88.7,84.0,early
+118,Brock Wilson,15698771,11,24,98.7,96.9,100.0,0.21,100.0,98.7,97.4,100.0,early
+119,Winfred Yu,15630454,0,0,,,,,,,,,no graded hands yet
+120,Hossein Ensan,15600963,2,5,95.5,92.6,100.0,0.6,,100.0,77.7,100.0,too few
+121,Alexandros Theologis,15359228,0,0,,,,,,,,,no graded hands yet
+122,Sam Grafton,15345864,20,49,96.8,91.6,99.9,0.51,100.0,99.3,93.3,96.2,early
+123,John Juanda,15140890,29,76,93.3,88.4,97.1,1.2,,91.6,95.8,94.9,solid
+124,Shannon Shorr,15006120,14,36,91.0,83.2,99.0,3.05,100.0,93.8,100.0,72.1,early
+125,Andras Nemeth,14879709,15,34,96.5,91.6,99.8,0.55,100.0,99.5,98.2,81.4,early
+126,Joni Jouhkimainen,14776828,1,4,100.0,100.0,100.0,0.17,,100.0,100.0,,too few
+127,Henrik Hecklen,14171449,7,19,97.9,91.1,100.0,0.38,100.0,95.0,100.0,100.0,early
+128,Fahredin Mustafov,14114498,12,29,94.8,89.0,99.5,1.44,,97.0,100.0,83.3,early
+129,Matthew Wantman,14109629,6,15,94.5,79.3,100.0,0.67,100.0,98.6,87.6,100.0,early
+130,Teun Mulder,13915249,44,107,93.9,90.2,97.2,0.87,81.7,97.2,91.5,89.7,solid
+131,Thomas Muehloecker,13893341,2,6,83.3,66.7,100.0,1.86,,100.0,50.0,100.0,too few
+132,Wai Kin Yong,13833727,0,0,,,,,,,,,no graded hands yet
+133,Steffen Sontheimer,13763904,0,0,,,,,,,,,no graded hands yet
+134,Connor Drinan,13723725,0,0,,,,,,,,,no graded hands yet
+135,Ye Wang,13715324,0,0,,,,,,,,,no graded hands yet
+136,Linus Loeliger,13652360,0,0,,,,,,,,,no graded hands yet
+137,Chad Eveslage,13386051,0,0,,,,,,,,,no graded hands yet
+138,Tan Xuan,13365281,0,0,,,,,,,,,no graded hands yet
+139,Dan Shak,13364582,0,0,,,,,,,,,no graded hands yet
+140,Benny Glaser,13285625,0,0,,,,,,,,,no graded hands yet
+141,Dimitar Danchev,13271815,34,89,91.7,84.5,97.5,1.32,,95.5,92.7,81.2,solid
+142,Lautaro Guerra,13182893,0,0,,,,,,,,,no graded hands yet
+143,Anthony Zinno,13136075,1,3,100.0,100.0,100.0,0.05,,100.0,100.0,100.0,too few
+144,Ivan Leow,13008367,0,0,,,,,,,,,no graded hands yet
+145,Benjamin Pollak,12993094,13,34,81.8,69.9,91.7,2.47,0.0,97.1,70.7,75.3,early
+146,Brian Kim,12979175,0,0,,,,,,,,,no graded hands yet
+147,Chris Moorman,12916911,0,0,,,,,,,,,no graded hands yet
+148,Justin Saliba,12839867,0,0,,,,,,,,,no graded hands yet
+149,Jim Collopy,12714557,0,0,,,,,,,,,no graded hands yet
+150,Manig Loeser,12691190,11,27,85.4,77.4,92.3,1.89,,90.1,85.4,68.9,early
+151,Philip Sternheimer,12673424,0,0,,,,,,,,,no graded hands yet
+152,Sergi Reixach,12387681,22,55,97.0,94.0,99.1,0.57,,100.0,95.6,92.4,solid
+153,Elio Fox,12356124,0,0,,,,,,,,,no graded hands yet
+154,Jonathan Tamayo,12184453,0,0,,,,,,,,,no graded hands yet
+155,Stephen Song,11802645,74,178,95.8,93.1,98.1,0.78,100.0,96.4,94.8,95.4,solid
+156,Greg Merson,11769000,0,0,,,,,,,,,no graded hands yet
+157,Josh Arieh,11651388,0,0,,,,,,,,,no graded hands yet
+158,Philipp Gruissem,11623091,0,0,,,,,,,,,no graded hands yet
+159,Niklas Astedt,11539125,52,118,92.9,89.5,96.0,0.93,100.0,94.4,96.7,83.7,solid
+160,Richard Gryko,11499190,0,0,,,,,,,,,no graded hands yet
+161,Anthony Gregg,11421452,0,0,,,,,,,,,no graded hands yet
+162,Stefan Schillhabel,11314813,6,19,100.0,100.0,100.0,0.11,,100.0,100.0,100.0,early
+163,Aliaksei Boika,11282926,33,89,93.3,88.5,97.3,0.94,,97.6,89.2,90.1,solid
+164,Joey Weissman,11281998,0,0,,,,,,,,,no graded hands yet
+165,Anatoly Filatov,11237992,0,0,,,,,,,,,no graded hands yet
+166,Paul Volpe,11226653,0,0,,,,,,,,,no graded hands yet
+167,Adam Hendrix,11159219,1,2,100.0,100.0,100.0,0.0,,100.0,,,too few
+168,Sorel Mizzi,11006439,0,0,,,,,,,,,no graded hands yet
+169,James Chen,10987402,0,0,,,,,,,,,no graded hands yet
+170,Ari Engel,10844752,5,10,87.8,71.0,100.0,2.83,,100.0,75.6,,early
+171,Pieter Aerts,10836824,0,0,,,,,,,,,no graded hands yet
+172,Dominykas Mikolaitis,10828310,1,2,100.0,100.0,100.0,0.34,,100.0,,,too few
+173,Albert Daher,10810457,20,52,91.5,84.1,97.6,1.17,100.0,98.3,89.3,78.1,solid
+174,Danilo Velasevic,10783259,19,38,93.7,87.3,99.4,0.87,100.0,99.2,87.8,87.4,early
+175,Davidi Kitai,10768571,8,12,83.8,70.6,96.3,1.79,77.3,93.4,53.5,100.0,early
+176,Farid Jattin,10749095,18,49,94.4,89.4,98.4,0.74,81.3,99.9,98.8,81.8,early
+177,Michael Wang,10693472,3,6,99.0,98.1,100.0,0.44,,100.0,94.2,100.0,too few
+178,Mike McDonald,10690897,0,0,,,,,,,,,no graded hands yet
+179,Daniel Sepiol,10679556,0,0,,,,,,,,,no graded hands yet
+180,Pavel Plesuv,10627568,0,0,,,,,,,,,no graded hands yet
+181,Bryce Yockey,10564339,0,0,,,,,,,,,no graded hands yet
+182,Doug Polk,10535912,0,0,,,,,,,,,no graded hands yet
+183,John Cynn,10438813,0,0,,,,,,,,,no graded hands yet
+184,Ben Yu,10392436,0,0,,,,,,,,,no graded hands yet
+185,Alexandre Reard,10389731,20,48,95.4,88.7,99.5,0.81,80.0,96.7,96.3,100.0,early
+186,Masashi Oya,10329181,0,0,,,,,,,,,no graded hands yet
+187,Alexander Livingston,10316899,0,0,,,,,,,,,no graded hands yet
+188,Leonard Maue,10307770,62,150,93.4,90.0,96.4,1.2,,99.7,82.2,92.9,solid
+189,Charlie Carrel,10223185,0,0,,,,,,,,,no graded hands yet
+190,Lucas Jumalon,10193815,0,0,,,,,,,,,no graded hands yet
+191,Bin Weng,10124074,0,0,,,,,,,,,no graded hands yet
+192,Paulius Plausinaitis,10091743,0,0,,,,,,,,,no graded hands yet
+193,Wang Yang,9987400,0,0,,,,,,,,,no graded hands yet
+194,Jack Salter,9986585,11,27,91.0,74.8,99.3,2.16,100.0,92.2,84.3,100.0,early
+195,Chris Klodnicki,9975020,0,0,,,,,,,,,no graded hands yet
+196,Toby Lewis,9784851,0,0,,,,,,,,,no graded hands yet
+197,Martin Zamani,9772410,2,2,100.0,100.0,100.0,0.0,100.0,100.0,,,too few
+198,Dylan Weisman,9760193,0,0,,,,,,,,,no graded hands yet
+199,Jared Bleznick,9707529,0,0,,,,,,,,,no graded hands yet
+200,Brian Altman,9670876,0,0,,,,,,,,,no graded hands yet
+201,Rick Salomon,9647442,0,0,,,,,,,,,no graded hands yet
+202,Eric Wasserson,9592233,0,0,,,,,,,,,no graded hands yet
+203,Aram Zobian,9590293,4,11,92.2,78.4,100.0,0.83,,100.0,100.0,71.3,early
+204,Robert Cowen,9583864,0,0,,,,,,,,,no graded hands yet
+205,Rui Cao,9523454,0,0,,,,,,,,,no graded hands yet
+206,Georgios Sotiropoulos,9486470,0,0,,,,,,,,,no graded hands yet
+207,Maher Nouira,9452431,1,3,100.0,100.0,100.0,0.0,,100.0,100.0,,too few
+208,Viktor Blom,9450734,0,0,,,,,,,,,no graded hands yet
+209,Michael Duek,9415056,0,0,,,,,,,,,no graded hands yet
+210,Calvin Anderson,9366681,0,0,,,,,,,,,no graded hands yet
+211,Anatoly Zlotnikov,9353237,0,0,,,,,,,,,no graded hands yet
+212,Daniel Smiljkovic,9327067,0,0,,,,,,,,,no graded hands yet
+213,Michael Moncek,9326466,0,0,,,,,,,,,no graded hands yet
+214,Aram Oganyan,9306581,0,0,,,,,,,,,no graded hands yet
+215,Jans Arends,9239619,11,25,93.2,84.3,99.2,1.16,,91.9,91.9,100.0,early
+216,Manuel Fritz,9208524,0,0,,,,,,,,,no graded hands yet
+217,Taylor von Kriegenbergh,9176154,0,0,,,,,,,,,no graded hands yet
+218,Dejan Kaladjurdjevic,9143190,9,22,98.4,95.6,100.0,0.36,,100.0,99.8,82.5,early
+219,Matas Cimbolas,9137621,5,16,97.9,94.7,100.0,0.27,,100.0,100.0,91.4,early
+220,Selahaddin Bedir,9130784,5,14,89.1,70.5,99.4,1.32,,87.4,100.0,84.6,early
+221,Kenny Hallaert,9082201,38,77,95.2,91.3,98.8,1.87,91.7,97.1,91.7,99.1,solid
+222,Nikita Kuznetsov,9062966,25,50,94.0,89.1,98.4,0.92,99.2,94.7,98.0,83.9,solid
+223,Pedro Padilha,9061650,0,0,,,,,,,,,no graded hands yet
+224,Clemen Deng,9053449,0,0,,,,,,,,,no graded hands yet
+225,Bertrand Grospellier,9052353,0,0,,,,,,,,,no graded hands yet
+226,Tobias Reinkemeier,9023591,0,0,,,,,,,,,no graded hands yet
+227,Johannes Straver,8996306,0,0,,,,,,,,,no graded hands yet
+228,Pius Heinz,8989425,0,0,,,,,,,,,no graded hands yet
+229,Jun Obara,8978595,16,42,91.9,87.2,96.4,1.23,,94.8,86.1,92.1,early
+230,Dzmitry Urbanovich,8968728,0,0,,,,,,,,,no graded hands yet
+231,Jonathan Duhamel,8919401,0,0,,,,,,,,,no graded hands yet
+232,Martin Finger,8910098,0,0,,,,,,,,,no graded hands yet
+233,Pascal LeFrancois,8906684,0,0,,,,,,,,,no graded hands yet
+234,Scott Blumstein,8864357,0,0,,,,,,,,,no graded hands yet
+235,Timofey Kuznetsov,8796636,0,0,,,,,,,,,no graded hands yet
+236,Gabriel Andrade,8786846,0,0,,,,,,,,,no graded hands yet
+237,Justin Liberto,8710407,0,0,,,,,,,,,no graded hands yet
+238,Mike Leah,8692954,0,0,,,,,,,,,no graded hands yet
+239,Galen Hall,8684281,0,0,,,,,,,,,no graded hands yet
+240,Mehdi Chaoui,8651327,30,76,95.0,90.4,98.6,1.68,50.0,94.3,98.6,96.6,solid
+241,Sean Rafael,8649272,0,0,,,,,,,,,no graded hands yet
+242,Fabian Quoss,8607482,2,6,94.1,88.2,100.0,0.94,,97.7,100.0,84.6,too few
+243,Lucas Greenwood,8537038,0,0,,,,,,,,,no graded hands yet
+244,Liang Xu,8536695,0,0,,,,,,,,,no graded hands yet
+245,Sylvain Loosli,8449855,14,38,92.9,85.2,98.4,3.57,34.4,100.0,84.4,100.0,early
+246,Justin Zaki,8359694,0,0,,,,,,,,,no graded hands yet
+247,Ognyan Dimov,8287879,23,59,92.6,85.8,98.1,1.05,,98.6,90.7,77.5,solid
+248,Viacheslav Buldygin,8280560,0,0,,,,,,,,,no graded hands yet
+249,Damian Salas,8228610,0,0,,,,,,,,,no graded hands yet
+250,Faraz Jaka,8206427,0,0,,,,,,,,,no graded hands yet
+251,Qui Nguyen,8189491,0,0,,,,,,,,,no graded hands yet
+252,John Riordan,8182554,9,20,90.0,73.7,100.0,2.82,100.0,90.9,100.0,75.0,early
+253,Joe Kuether,8144525,0,0,,,,,,,,,no graded hands yet
+254,Christopher Frank,8067735,5,9,78.3,60.4,95.8,2.91,,89.8,83.0,0.0,too few
+255,Vladimir Korzinin,8064300,0,0,,,,,,,,,no graded hands yet
+256,Tom Fuchs,8031064,0,0,,,,,,,,,no graded hands yet
+257,Lauri Saaskilahti,8018494,4,9,96.3,93.8,100.0,0.61,,100.0,97.8,86.5,too few
+258,Barry Hutter,8008105,0,0,,,,,,,,,no graded hands yet
+259,David Baker,7991967,1,3,80.8,80.8,80.8,2.06,,100.0,71.2,,too few
+260,Stanley Choi,7990452,0,0,,,,,,,,,no graded hands yet
+261,David Sands,7986051,0,0,,,,,,,,,no graded hands yet
+262,Nicholas Pupillo,7957607,0,0,,,,,,,,,no graded hands yet
+263,Ottomar Ladva,7877039,0,0,,,,,,,,,no graded hands yet
+264,Jamil Wakil,7849258,55,140,91.4,87.7,94.6,1.19,,97.7,90.6,74.1,solid
+265,Jesse Sylvia,7824729,0,0,,,,,,,,,no graded hands yet
+266,Ivan Luca,7818788,0,0,,,,,,,,,no graded hands yet
+267,Boris Kolev,7796741,0,0,,,,,,,,,no graded hands yet
+268,James Carroll,7759594,0,0,,,,,,,,,no graded hands yet
+269,Michael Rocco,7755531,4,11,96.3,89.8,100.0,0.52,,100.0,100.0,79.6,early
+270,Brian Yoon,7747124,0,0,,,,,,,,,no graded hands yet
+271,Cliff Josephy,7712679,0,0,,,,,,,,,no graded hands yet
+272,Peter Jetten,7707716,0,0,,,,,,,,,no graded hands yet
+273,Felipe Boianovsky,7689435,7,20,87.9,73.3,98.1,3.59,,88.5,100.0,73.9,early
+274,Thomas Eychenne,7638387,107,240,94.1,91.0,96.8,1.05,100.0,96.4,90.1,93.4,solid
+275,Vladimir Troyanovsky,7615784,0,0,,,,,,,,,no graded hands yet
+276,Thomas Santerne,7605784,13,34,93.2,84.6,98.9,0.91,,94.6,92.6,88.8,early
+277,Steven Jones,7579283,0,0,,,,,,,,,no graded hands yet
+278,Aleksa Pavicevic,7540105,0,0,,,,,,,,,no graded hands yet
+279,Juha Helppi,7513412,0,0,,,,,,,,,no graded hands yet
+280,Johan Guilbert,7477096,11,28,97.0,91.1,99.8,0.45,,94.3,100.0,100.0,early
+281,Yinan Zhou,7448563,0,0,,,,,,,,,no graded hands yet
+282,Gabe Patgorski,7447849,0,0,,,,,,,,,no graded hands yet
+283,Andjelko Andrejevic,7423025,0,0,,,,,,,,,no graded hands yet
+284,Niall Farrell,7376164,7,14,97.3,92.5,100.0,0.49,,98.9,100.0,86.2,early
+285,Maurice Hawkins,7362685,0,0,,,,,,,,,no graded hands yet
+286,Joshua Reichard,7337459,0,0,,,,,,,,,no graded hands yet
+287,Wenjie Huang,7329023,0,0,,,,,,,,,no graded hands yet
+288,David Einhorn,7274248,0,0,,,,,,,,,no graded hands yet
+289,Calvin Lee,7274168,0,0,,,,,,,,,no graded hands yet
+290,Joseph Serock,7237565,0,0,,,,,,,,,no graded hands yet
+291,Jan Eric Schwippert,7209377,4,11,84.6,71.0,96.7,2.71,,92.7,83.3,60.0,early
+292,Adrian Attenborough,7205015,0,0,,,,,,,,,no graded hands yet
+293,Stoyan Madanzhiev,7190879,0,0,,,,,,,,,no graded hands yet
+294,Emilien Pitavy,7190802,0,0,,,,,,,,,no graded hands yet
+295,Bill Klein,7185767,0,0,,,,,,,,,no graded hands yet
+296,Vanessa Selbst,7170390,0,0,,,,,,,,,no graded hands yet
+297,Olivier Busquet,7146950,0,0,,,,,,,,,no graded hands yet
+298,Ka Kwan Lau,7139484,4,12,100.0,100.0,100.0,0.11,,100.0,100.0,100.0,early
+299,Sean Perry,7132958,0,0,,,,,,,,,no graded hands yet
+300,Tom Vogelsang,7132503,2,7,85.7,66.7,100.0,3.0,,100.0,100.0,0.0,too few
+301,Marvin Rettenmaier,7126954,0,0,,,,,,,,,no graded hands yet
+302,Maxx Coleman,7047544,0,0,,,,,,,,,no graded hands yet
+303,Jorryt van Hoof,7042604,0,0,,,,,,,,,no graded hands yet
+304,Rui Ferreira,7032478,13,35,92.1,85.5,97.3,0.95,,100.0,91.2,64.2,early
+305,Andrew Ostapchenko,7028921,0,0,,,,,,,,,no graded hands yet
+306,Joris Ruijs,6993322,33,81,94.0,89.8,97.4,0.89,100.0,98.0,90.6,89.6,solid
+307,Andrew Moreno,6993106,0,0,,,,,,,,,no graded hands yet
+308,Jared Jaffee,6957559,6,11,76.8,40.0,100.0,4.94,,85.7,48.1,100.0,early
+309,Ankush Mandavia,6953424,0,0,,,,,,,,,no graded hands yet
+310,Daniel Neilson,6908476,0,0,,,,,,,,,no graded hands yet
+311,Antanas Guoga,6905954,0,0,,,,,,,,,no graded hands yet
+312,Benjamin Rolle,6858278,0,0,,,,,,,,,no graded hands yet
+313,Marius Gierse,6845188,20,42,93.0,88.0,98.2,1.11,100.0,99.0,86.3,77.9,early
+314,Rodrigo Selouan,6841264,14,32,92.5,85.1,98.9,2.49,,99.2,89.1,78.6,early
+315,Brek Schutten,6831419,0,0,,,,,,,,,no graded hands yet
+316,Paul Newey,6790671,13,31,95.6,89.3,99.7,0.63,,98.9,98.5,66.7,early
+317,John Hennigan,6785345,0,0,,,,,,,,,no graded hands yet
+318,Aaron Massey,6756284,12,32,88.6,78.8,96.7,2.51,,97.6,97.6,61.6,early
+319,Isaac Baron,6754221,0,0,,,,,,,,,no graded hands yet
+320,Keith Tilston,6741085,0,0,,,,,,,,,no graded hands yet
+321,John Racener,6732981,0,0,,,,,,,,,no graded hands yet
+322,Aliaksandr Shylko,6732356,3,9,99.5,99.1,100.0,0.43,,100.0,98.5,100.0,too few
+323,James Romero,6713921,0,0,,,,,,,,,no graded hands yet
+324,Antoine Saout,6711059,58,124,92.6,88.6,96.2,1.25,49.8,93.1,91.9,94.4,solid
+325,Matthew Glantz,6679677,0,0,,,,,,,,,no graded hands yet
+326,Mohsin Charania,6665391,0,0,,,,,,,,,no graded hands yet
+327,Brandon Steven,6654749,0,0,,,,,,,,,no graded hands yet
+328,Eric Baldwin,6649227,0,0,,,,,,,,,no graded hands yet
+329,Patrick Leonard,6621271,0,0,,,,,,,,,no graded hands yet
+330,Mukul Pahuja,6598264,0,0,,,,,,,,,no graded hands yet
+331,Ian O'Hara,6591824,0,0,,,,,,,,,no graded hands yet
+332,Ramon Colillas,6585370,70,171,94.4,91.7,96.8,1.03,100.0,96.9,94.3,88.2,solid
+333,Michael Zhang,6583718,0,0,,,,,,,,,no graded hands yet
+334,Jerry Wong,6551213,0,0,,,,,,,,,no graded hands yet
+335,Scott Baumstein,6537708,0,0,,,,,,,,,no graded hands yet
+336,John Wasnock,6525758,0,0,,,,,,,,,no graded hands yet
+337,Bruno Volkmann,6489231,0,0,,,,,,,,,no graded hands yet
+338,Devan Tang,6483472,0,0,,,,,,,,,no graded hands yet
+339,Kelvin Kerber,6466088,6,11,91.8,82.8,98.6,1.2,,91.9,96.0,79.0,early
+340,Arsenii Karmatckii,6465122,0,0,,,,,,,,,no graded hands yet
+341,Giorgiy Skhulukhiya,6459732,0,0,,,,,,,,,no graded hands yet
+342,Anatoly Gurtovoy,6451652,0,0,,,,,,,,,no graded hands yet
+343,Joseph Cada,6446650,0,0,,,,,,,,,no graded hands yet
+344,Taylor Paur,6443722,19,48,89.7,81.9,96.1,1.83,,92.7,92.3,75.6,early
+345,Pratyush Buddiga,6421408,0,0,,,,,,,,,no graded hands yet
+346,Elias Talvitie,6420928,0,0,,,,,,,,,no graded hands yet
+347,Michael Gathy,6411570,0,0,,,,,,,,,no graded hands yet
+348,Pedro Marques,6391153,98,241,93.7,91.1,96.1,1.28,0.0,97.1,90.3,92.8,solid
+349,Jeffrey Rossiter,6390758,0,0,,,,,,,,,no graded hands yet
+350,Boris Angelov,6372147,170,366,95.2,93.6,96.7,0.74,100.0,97.8,92.9,90.8,solid
+351,Jason Wheeler,6317064,28,58,91.1,84.6,96.7,1.31,100.0,89.8,89.0,97.4,solid
+352,Martin Staszko,6310864,0,0,,,,,,,,,no graded hands yet
+353,Isaac Kempton,6300743,0,0,,,,,,,,,no graded hands yet
+354,Ryan Tosoc,6292862,0,0,,,,,,,,,no graded hands yet
+355,Gordon Vayo,6285988,0,0,,,,,,,,,no graded hands yet
+356,Kannapong Thanarattrakul,6283612,0,0,,,,,,,,,no graded hands yet
+357,Eric Afriat,6280061,17,50,96.0,91.0,99.7,0.93,,97.6,97.9,90.1,solid
+358,Christian Harder,6278046,0,0,,,,,,,,,no graded hands yet
+359,Brian Hastings,6268161,0,0,,,,,,,,,no graded hands yet
+360,Dylan Smith,6263820,0,0,,,,,,,,,no graded hands yet
+361,Scott Stewart,6237446,0,0,,,,,,,,,no graded hands yet
+362,Nguyen Le,6234121,0,0,,,,,,,,,no graded hands yet
+363,Amir Lehavot,6210625,0,0,,,,,,,,,no graded hands yet
+364,Jon Ander Vallinas,6203339,5,15,100.0,100.0,100.0,0.06,,100.0,100.0,100.0,early
+365,Simon Mattsson,6194336,12,32,92.2,84.2,99.5,0.98,,96.4,100.0,69.8,early
+366,Oliver Weis,6186848,89,178,94.4,91.7,96.8,0.97,,97.7,91.0,88.5,solid
+367,Jordan Griff,6176523,0,0,,,,,,,,,no graded hands yet
+368,Norbert Szecsi,6166085,0,0,,,,,,,,,no graded hands yet
+369,Taylor Black,6141413,0,0,,,,,,,,,no graded hands yet
+370,Sinan Unlu,6135578,0,0,,,,,,,,,no graded hands yet
+371,Cesar Garcia,6127721,27,63,97.4,95.5,99.0,0.52,100.0,98.6,96.2,94.8,solid
+372,Daniel Strelitz,6059111,0,0,,,,,,,,,no graded hands yet
+373,Darryll Fish,6056967,0,0,,,,,,,,,no graded hands yet
+374,Ryuta Nakai,6032984,0,0,,,,,,,,,no graded hands yet
+375,Noah Schwartz,6018653,0,0,,,,,,,,,no graded hands yet
+376,Tobias Schwecht,6017788,0,0,,,,,,,,,no graded hands yet
+377,Robert Mizrachi,6016460,0,0,,,,,,,,,no graded hands yet
+378,Aaron Mermelstein,6001956,0,0,,,,,,,,,no graded hands yet
+379,Jack Sinclair,5996031,129,294,92.4,89.8,95.0,1.33,88.0,95.3,90.3,88.1,solid
+380,Sosia Jiang,5987897,0,0,,,,,,,,,no graded hands yet
+381,Christian Rudolph,5976830,13,33,96.1,92.5,99.9,0.54,,99.9,93.7,78.3,early
+382,Julien Sitbon,5975913,9,25,96.0,88.5,99.8,0.63,,99.5,88.2,100.0,early
+383,Adam Walton,5963204,0,0,,,,,,,,,no graded hands yet
+384,Braxton Dunaway,5962887,0,0,,,,,,,,,no graded hands yet
+385,Alexander Zubov,5934005,0,0,,,,,,,,,no graded hands yet
+386,Keven Stammen,5923520,0,0,,,,,,,,,no graded hands yet
+387,Lun Loon,5914407,0,0,,,,,,,,,no graded hands yet
+388,David Jackson,5894711,0,0,,,,,,,,,no graded hands yet
+389,Darren Rabinowitz,5889266,1,1,100.0,100.0,100.0,0.0,100.0,,,,too few
+390,Sam Laskowitz,5863167,23,56,91.5,86.2,96.2,1.35,100.0,94.2,91.0,83.8,solid
+391,Cherish Andrews,5861956,0,0,,,,,,,,,no graded hands yet
+392,Timothy Miles,5861710,0,0,,,,,,,,,no graded hands yet
+393,Julien Martini,5859159,6,18,88.8,78.7,97.1,1.25,,81.7,100.0,100.0,early
+394,Alisson Piekazewicz,5819333,0,0,,,,,,,,,no graded hands yet
+395,J.C. Tran,5739869,0,0,,,,,,,,,no graded hands yet
+396,Scott Margereson,5707646,18,49,93.3,87.4,97.9,1.68,,97.2,89.0,90.4,early
+397,Samuli Sipila,5702735,0,0,,,,,,,,,no graded hands yet
+398,Jay Farber,5681836,0,0,,,,,,,,,no graded hands yet
+399,Will Failla,5678804,0,0,,,,,,,,,no graded hands yet
+400,Eugene Katchalov,5676439,0,0,,,,,,,,,no graded hands yet
+401,Tony Miles,5673966,0,0,,,,,,,,,no graded hands yet
+402,Michael Rossitto,5661487,0,0,,,,,,,,,no graded hands yet
+403,Felix Stephensen,5656514,0,0,,,,,,,,,no graded hands yet
+404,Hannes Jeschka,5634350,2,6,100.0,100.0,100.0,0.28,,100.0,100.0,,too few
+405,Tom-Aksel Bedell,5622130,36,109,93.1,87.9,96.9,1.18,100.0,97.1,89.5,89.8,solid
+406,Jeremy Becker,5605320,0,0,,,,,,,,,no graded hands yet
+407,Andrey Pateychuk,5594971,0,0,,,,,,,,,no graded hands yet
+408,Kevin Eyster,5588314,0,0,,,,,,,,,no graded hands yet
+409,Mike Gorodinsky,5575837,0,0,,,,,,,,,no graded hands yet
+410,Bryan Piccioli,5575615,0,0,,,,,,,,,no graded hands yet
+411,Jonathan Little,5573421,12,31,95.2,88.1,99.5,0.61,,92.5,95.9,100.0,early
+412,James Calderaro,5571966,0,0,,,,,,,,,no graded hands yet
+413,Sergio Martinez Gonzalez,5563703,0,0,,,,,,,,,no graded hands yet
+414,Chris Moneymaker,5562834,0,0,,,,,,,,,no graded hands yet
+415,Artsiom Lasouski,5562052,16,40,91.7,85.3,97.7,1.27,100.0,90.3,98.5,85.2,early
+416,Keith Lehr,5557073,3,7,98.5,92.0,100.0,0.46,,97.3,100.0,98.8,too few
+417,Xixiang Luo,5507502,0,0,,,,,,,,,no graded hands yet
+418,Ray Qartomy,5498627,0,0,,,,,,,,,no graded hands yet
+419,Nicholas Seward,5489366,0,0,,,,,,,,,no graded hands yet
+420,Michael Sklenicka,5474708,0,0,,,,,,,,,no graded hands yet
+421,Max Altergott,5466393,0,0,,,,,,,,,no graded hands yet
+422,Aren Bezhanyan,5455419,0,0,,,,,,,,,no graded hands yet
+423,Bill Perkins,5450015,0,0,,,,,,,,,no graded hands yet
+424,Greg Mueller,5445647,0,0,,,,,,,,,no graded hands yet
+425,Belarmino De Souza,5435196,0,0,,,,,,,,,no graded hands yet
+426,Frank Funaro,5421719,0,0,,,,,,,,,no graded hands yet
+427,Joshua Beckley,5386318,0,0,,,,,,,,,no graded hands yet
+428,Felix Rabas,5380301,0,0,,,,,,,,,no graded hands yet
+429,Uri Reichenstein,5378471,0,0,,,,,,,,,no graded hands yet
+430,Michael Gagliano,5360129,0,0,,,,,,,,,no graded hands yet
+431,Soheb Porbandarwala,5348913,0,0,,,,,,,,,no graded hands yet
+432,Arthur Morris,5347751,0,0,,,,,,,,,no graded hands yet
+433,Leon Tsoukernik,5342103,0,0,,,,,,,,,no graded hands yet
+434,Nicholas Palma,5318038,0,0,,,,,,,,,no graded hands yet
+435,Renji Mao,5306359,0,0,,,,,,,,,no graded hands yet
+436,Dan Heimiller,5297030,0,0,,,,,,,,,no graded hands yet
+437,Martin Dam,5296975,0,0,,,,,,,,,no graded hands yet
+438,Vladas Tamasauskas,5286910,0,0,,,,,,,,,no graded hands yet
+439,Jamie Dwan,5268399,0,0,,,,,,,,,no graded hands yet
+440,Wayne Heung,5263112,0,0,,,,,,,,,no graded hands yet
+441,Tom Dwan,5242404,0,0,,,,,,,,,no graded hands yet
+442,Daniel Zack,5227690,0,0,,,,,,,,,no graded hands yet
+443,Phillip Hui,5215475,0,0,,,,,,,,,no graded hands yet
+444,Viet Vo,5195388,0,0,,,,,,,,,no graded hands yet
+445,Jake Schwartz,5193933,0,0,,,,,,,,,no graded hands yet
+446,Asher Conniff,5193531,0,0,,,,,,,,,no graded hands yet
+447,Ethan Yau,5190601,0,0,,,,,,,,,no graded hands yet
+448,Niko Koop,5190299,0,0,,,,,,,,,no graded hands yet
+449,Anthony Spinella,5168519,0,0,,,,,,,,,no graded hands yet
+450,Alex Keating,5152714,22,45,92.4,85.2,98.5,1.14,,95.6,98.1,60.9,early
+451,Eric Tsai,5133469,0,0,,,,,,,,,no graded hands yet
+452,Fabiano Kovalski,5126859,68,155,91.9,87.8,95.3,1.47,66.9,95.9,92.2,83.6,solid
+453,Gianluca Speranza,5121243,8,19,92.1,83.9,97.4,1.04,,91.5,97.2,86.1,early
+454,Eliot Hudon,5118942,15,40,98.6,96.6,99.9,0.32,100.0,98.8,97.3,99.8,early
+455,Michael Dyer,5116610,0,0,,,,,,,,,no graded hands yet
+456,Ignacio Moron,5105914,0,0,,,,,,,,,no graded hands yet
+457,Lei Yu,5105138,0,0,,,,,,,,,no graded hands yet
+458,Allan Le,5087262,0,0,,,,,,,,,no graded hands yet
+459,Tony Dunst,5080075,0,0,,,,,,,,,no graded hands yet
+460,Jacob Balsiger,5074320,0,0,,,,,,,,,no graded hands yet
+461,Marton Czuczor,5057893,4,4,100.0,100.0,100.0,0.23,,100.0,,,too few
+462,Ihar Soika,5053376,0,0,,,,,,,,,no graded hands yet
+463,Imad Derwiche,5052752,0,0,,,,,,,,,no graded hands yet
+464,James Obst,5048800,0,0,,,,,,,,,no graded hands yet
+465,Alexandru Papazian,5031590,0,0,,,,,,,,,no graded hands yet
+466,Lewis Spencer,5017670,6,14,85.7,68.8,100.0,5.33,100.0,83.3,66.7,100.0,early
+467,Ossi Ketola,5013000,0,0,,,,,,,,,no graded hands yet
+468,Arthur Conan,4996406,19,45,95.7,88.7,99.9,0.59,,92.6,100.0,99.9,early
+469,AP Louis Garza,4996287,0,0,,,,,,,,,no graded hands yet
+470,Mark Radoja,4992842,0,0,,,,,,,,,no graded hands yet
+471,Brandon Adams,4970345,0,0,,,,,,,,,no graded hands yet
+472,Dominik Panka,4969687,14,40,90.1,81.5,97.1,1.74,,94.6,79.8,91.9,early
+473,Jesse Yaginuma,4959506,0,0,,,,,,,,,no graded hands yet
+474,Justin Young,4942881,0,0,,,,,,,,,no graded hands yet
+475,Adam Owen,4941630,0,0,,,,,,,,,no graded hands yet
+476,Robert Heidorn,4930471,9,28,97.0,91.5,100.0,0.5,,95.3,98.4,100.0,early
+477,Marco Johnson,4927058,0,0,,,,,,,,,no graded hands yet
+478,Marcelo Aziz,4924788,0,0,,,,,,,,,no graded hands yet
+479,Vlad Darie,4921967,0,0,,,,,,,,,no graded hands yet
+480,Samuel Panzica,4915854,0,0,,,,,,,,,no graded hands yet
+481,Armin Rezaei,4911205,0,0,,,,,,,,,no graded hands yet
+482,Jan Peter Jachtmann,4906712,0,0,,,,,,,,,no graded hands yet
+483,Ami Barer,4895874,30,83,91.1,86.3,95.6,2.65,,97.3,85.1,87.6,solid
+484,Kevin Rabichow,4894120,0,0,,,,,,,,,no graded hands yet
+485,Antoine Labat,4890062,16,35,93.2,87.6,98.5,0.93,,96.9,84.0,100.0,early
+486,Aaron Van Blarcum,4888920,0,0,,,,,,,,,no graded hands yet
+487,Sirzat Hissou,4887009,0,0,,,,,,,,,no graded hands yet
+488,Pete Chen,4881220,0,0,,,,,,,,,no graded hands yet
+489,Ioannis Angelou-Konstas,4875625,0,0,,,,,,,,,no graded hands yet
+490,Alex Lynskey,4868677,0,0,,,,,,,,,no graded hands yet
+491,Tony Sinishtaj,4858116,0,0,,,,,,,,,no graded hands yet
+492,Moritz Dietrich,4844735,0,0,,,,,,,,,no graded hands yet
+493,Frank Lagodich,4830305,0,0,,,,,,,,,no graded hands yet
+494,Alexey Lozuyk,4816000,0,0,,,,,,,,,no graded hands yet
+495,Daniel Ott,4808340,0,0,,,,,,,,,no graded hands yet
+496,Upeshka De Silva,4801536,0,0,,,,,,,,,no graded hands yet
+497,Jacob Bazeley,4792515,0,0,,,,,,,,,no graded hands yet
+498,Yang Wang,4790306,0,0,,,,,,,,,no graded hands yet
+499,Qing Liu,4784264,0,0,,,,,,,,,no graded hands yet
+500,Roland Israelashvili,4768447,0,0,,,,,,,,,no graded hands yet
+501,Yiannis Liperis,4753816,6,14,90.2,77.5,100.0,2.16,,94.7,100.0,66.7,early
+502,George Wolff,4732434,0,0,,,,,,,,,no graded hands yet
+503,Mathew Frankland,4722280,0,0,,,,,,,,,no graded hands yet
+504,Weiran Pu,4694498,0,0,,,,,,,,,no graded hands yet
+505,Spencer Champlin,4693263,0,0,,,,,,,,,no graded hands yet
+506,Yuliyan Nikolaev Kolev,4668968,0,0,,,,,,,,,no graded hands yet
+507,Ryan Leng,4660743,11,29,95.1,88.5,100.0,0.97,,97.8,98.1,87.5,early
+508,James Mendoza,4656038,0,0,,,,,,,,,no graded hands yet
+509,Max Silver,4645189,0,0,,,,,,,,,no graded hands yet
+510,Liv Boeree,4627559,0,0,,,,,,,,,no graded hands yet
+511,David Benyamine,4620348,0,0,,,,,,,,,no graded hands yet
+512,Johannes Becker,4615757,0,0,,,,,,,,,no graded hands yet
+513,Andrew Robl,4613025,0,0,,,,,,,,,no graded hands yet
+514,Adam Friedman,4608860,0,0,,,,,,,,,no graded hands yet
+515,William Givens,4603467,0,0,,,,,,,,,no graded hands yet
+516,Blaz Zerjav,4600626,16,37,98.2,96.3,99.8,0.35,100.0,98.2,97.1,100.0,early
+517,Charles Hook,4592744,0,0,,,,,,,,,no graded hands yet
+518,Landon Tice,4588644,0,0,,,,,,,,,no graded hands yet
+519,Ludovic Geilich,4588369,3,7,92.3,83.9,100.0,1.15,,93.6,78.4,100.0,too few
+520,Francis Anderson,4584409,0,0,,,,,,,,,no graded hands yet
+521,Andreas Eiler,4555972,0,0,,,,,,,,,no graded hands yet
+522,Andrew Hulme,4548281,56,124,94.2,91.3,97.0,0.82,100.0,94.8,94.6,91.3,solid
+523,Niklas Heinecker,4546619,0,0,,,,,,,,,no graded hands yet
+524,Romain Lewis,4541923,16,37,96.4,91.4,100.0,0.45,100.0,99.3,92.5,94.4,early
+525,Dmitry Yurasov,4518062,0,0,,,,,,,,,no graded hands yet
+526,Matt Berkey,4513367,0,0,,,,,,,,,no graded hands yet
+527,Fabian Gumz,4503834,0,0,,,,,,,,,no graded hands yet
+528,Xuan Liu,4503580,1,4,100.0,100.0,100.0,0.0,,100.0,100.0,100.0,too few
+529,Santiago Plante,4502645,10,25,91.5,80.4,98.4,1.2,,95.8,85.5,100.0,early
+530,Jeff Madsen,4496738,40,86,94.4,90.9,97.7,0.83,100.0,95.7,94.3,89.1,solid
+531,Danny Wong,4489550,0,0,,,,,,,,,no graded hands yet
+532,Blair Hinkle,4487748,0,0,,,,,,,,,no graded hands yet
+533,Yevgeniy Timoshenko,4486100,0,0,,,,,,,,,no graded hands yet
+534,Loni Hui,4476703,0,0,,,,,,,,,no graded hands yet
+535,Jonas Kronwitter,4474294,0,0,,,,,,,,,no graded hands yet
+536,Han Feng,4470013,0,0,,,,,,,,,no graded hands yet
+537,Javid Ismayilov,4459000,0,0,,,,,,,,,no graded hands yet
+538,Brian Green,4453334,0,0,,,,,,,,,no graded hands yet
+539,Kenneth Kee,4450547,0,0,,,,,,,,,no graded hands yet
+540,Michael Liang,4444886,0,0,,,,,,,,,no graded hands yet
+541,Sam Stein,4430581,0,0,,,,,,,,,no graded hands yet
+542,Shawn Buchanan,4427878,0,0,,,,,,,,,no graded hands yet
+543,Felipe Ramos,4424057,0,0,,,,,,,,,no graded hands yet
+544,Francisco Benitez,4419503,0,0,,,,,,,,,no graded hands yet
+545,Sergey Lebedev,4419363,0,0,,,,,,,,,no graded hands yet
+546,Artem Metalidi,4418381,0,0,,,,,,,,,no graded hands yet
+547,Matt Giannetti,4418161,0,0,,,,,,,,,no graded hands yet
+548,Veselin Karakitukov,4409767,2,5,100.0,100.0,100.0,0.0,100.0,100.0,100.0,,too few
+549,Krasimir Yankov,4402780,0,0,,,,,,,,,no graded hands yet
+550,Pedro Neves,4380228,30,75,90.6,85.2,95.1,1.42,,95.0,82.0,92.5,solid
+551,Andrew Kelsall,4378357,0,0,,,,,,,,,no graded hands yet
+552,Anton Wigg,4372463,60,149,91.7,87.8,94.8,1.33,20.7,96.8,90.9,81.2,solid
+553,Samuel Ju,4371511,0,0,,,,,,,,,no graded hands yet
+554,Andrew Chen,4370710,6,12,97.8,93.8,100.0,0.43,92.7,97.1,100.0,100.0,early
+555,Christian Christner,4363164,0,0,,,,,,,,,no graded hands yet
+556,George Holmes,4352841,0,0,,,,,,,,,no graded hands yet
+557,Schuyler Thornton,4350904,0,0,,,,,,,,,no graded hands yet
+558,Zhu Guan Fai,4349610,0,0,,,,,,,,,no graded hands yet
+559,Yang Zhang,4341836,0,0,,,,,,,,,no graded hands yet
+560,Vojtech Ruzicka,4341374,0,0,,,,,,,,,no graded hands yet
+561,John Eames,4333432,0,0,,,,,,,,,no graded hands yet
+562,Matthew Salsberg,4329657,0,0,,,,,,,,,no graded hands yet
+563,Maria Ho,4321676,0,0,,,,,,,,,no graded hands yet
+564,Scott Clements,4310952,0,0,,,,,,,,,no graded hands yet
+565,Ryan Laplante,4304030,0,0,,,,,,,,,no graded hands yet
+566,Dylan Wilkerson,4296092,0,0,,,,,,,,,no graded hands yet
+567,Roger Teska,4291912,0,0,,,,,,,,,no graded hands yet
+568,Kuljinder Sidhu,4284404,7,21,91.8,80.6,99.6,1.01,,90.3,87.9,99.9,early
+569,Ravi Raghavan,4283495,0,0,,,,,,,,,no graded hands yet
+570,Kevin MacPhee,4279400,0,0,,,,,,,,,no graded hands yet
+571,David Benefield,4278589,0,0,,,,,,,,,no graded hands yet
+572,Jon Turner,4277956,0,0,,,,,,,,,no graded hands yet
+573,Viktor Ustimov,4269223,4,9,99.9,99.3,100.0,0.2,,99.8,100.0,,too few
+574,Tobias Duthweiler,4268245,0,0,,,,,,,,,no graded hands yet
+575,Dong Chen,4264925,0,0,,,,,,,,,no graded hands yet
+576,Roland Rokita,4253613,8,20,97.4,92.2,100.0,0.49,,100.0,89.4,100.0,early
+577,Cong Pham,4249210,0,0,,,,,,,,,no graded hands yet
+578,Kyle Julius,4247551,0,0,,,,,,,,,no graded hands yet
+579,Roberto Romanello,4243584,3,7,79.0,63.8,95.7,2.47,,82.5,61.2,100.0,too few
+580,Pablo Brito Silva,4235680,1,1,100.0,100.0,100.0,0.39,,100.0,,,too few
+581,Ian Matakis,4228141,16,45,94.2,90.8,97.1,0.82,,99.6,92.1,81.1,early
+582,Paul Tedeschi,4219076,0,0,,,,,,,,,no graded hands yet
+583,Blake Bohn,4214921,0,0,,,,,,,,,no graded hands yet
+584,Shyngis Satubayev,4206456,4,6,77.6,33.8,98.8,3.19,,77.6,,,too few
+585,Benjamin Palmer,4202112,0,0,,,,,,,,,no graded hands yet
+586,Barak Wisbrod,4202016,0,0,,,,,,,,,no graded hands yet
+587,Youness Barakat,4201967,0,0,,,,,,,,,no graded hands yet
+588,Yuval Bronshtein,4177039,0,0,,,,,,,,,no graded hands yet
+589,Toby Joyce,4167791,6,14,93.1,87.5,98.4,1.03,100.0,96.4,100.0,74.8,early
+590,Shawn Daniels,4164850,0,0,,,,,,,,,no graded hands yet
+591,Benjamin Zamani,4161539,0,0,,,,,,,,,no graded hands yet
+592,Chang Lee,4159783,0,0,,,,,,,,,no graded hands yet
+593,Max Steinberg,4156353,0,0,,,,,,,,,no graded hands yet
+594,Felipe Ketzer,4153399,0,0,,,,,,,,,no graded hands yet
+595,Matt Stout,4153103,0,0,,,,,,,,,no graded hands yet
+596,Renan Bruschi,4149325,0,0,,,,,,,,,no graded hands yet
+597,Yulian Bogdanov,4141700,0,0,,,,,,,,,no graded hands yet
+598,Sonny Franco,4132959,0,0,,,,,,,,,no graded hands yet
+599,Garrett Greer,4130841,0,0,,,,,,,,,no graded hands yet
+600,Carl Shaw,4124787,30,71,90.8,85.3,95.8,1.68,,93.9,94.3,76.2,solid
+601,Brandon Shack-Harris,4106569,0,0,,,,,,,,,no graded hands yet
+602,Craig Mason,4105433,0,0,,,,,,,,,no graded hands yet
+603,Terrance Reid,4104148,0,0,,,,,,,,,no graded hands yet
+604,Zhen Cai,4093617,0,0,,,,,,,,,no graded hands yet
+605,Daniel Lowery,4093468,0,0,,,,,,,,,no graded hands yet
+606,Rene Van Krevelen,4087358,0,0,,,,,,,,,no graded hands yet
+607,Karl Chappe-Gatien,4083000,0,0,,,,,,,,,no graded hands yet
+608,Maxwell Young,4081195,0,0,,,,,,,,,no graded hands yet
+609,Barny Boatman,4076722,59,136,89.9,86.1,93.5,1.5,100.0,94.9,87.9,77.8,solid
+610,Matthew Higgins,4075483,0,0,,,,,,,,,no graded hands yet
+611,Claas Eyke Segebrecht,4071450,1,5,100.0,100.0,100.0,0.04,,100.0,100.0,100.0,too few
+612,Ebony Kenney,4065956,0,0,,,,,,,,,no graded hands yet
+613,Masato Yokosawa,4062520,27,66,91.9,85.1,96.7,1.36,85.2,93.7,93.5,79.5,solid
+614,Frank Brannan,4059778,0,0,,,,,,,,,no graded hands yet
+615,Esti Wang,4052000,0,0,,,,,,,,,no graded hands yet
+616,Andrew Pantling,4051887,0,0,,,,,,,,,no graded hands yet
+617,Mike Takayama,4046840,0,0,,,,,,,,,no graded hands yet
+618,Naoya Kihara,4045145,0,0,,,,,,,,,no graded hands yet
+619,Khoa Anh Ngo,4025240,0,0,,,,,,,,,no graded hands yet
+620,David Eldridge,4020286,0,0,,,,,,,,,no graded hands yet
+621,Yu Zhang,4012328,0,0,,,,,,,,,no graded hands yet
+622,Eric Blair,4009567,0,0,,,,,,,,,no graded hands yet
+623,Marc Rivera,4008657,0,0,,,,,,,,,no graded hands yet
+624,Diogo Coelho,4004144,17,48,92.5,85.7,98.6,1.13,,96.1,91.9,80.0,early
+625,Nicolas Chouity,4000992,34,91,93.6,89.1,97.2,1.09,100.0,99.2,84.0,92.9,solid
+626,Javier Zarco,3993722,0,0,,,,,,,,,no graded hands yet
+627,Ankit Ahuja,3980087,19,48,94.0,87.6,98.6,1.31,100.0,95.5,87.8,97.8,early
+628,Jimmy Guerrero,3979126,45,92,95.8,92.7,98.5,0.76,100.0,97.9,93.9,91.8,solid
+629,James Anderson,3974071,0,0,,,,,,,,,no graded hands yet
+630,Erick Lindgren,3965750,0,0,,,,,,,,,no graded hands yet
+631,Alex Anton,3952378,0,0,,,,,,,,,no graded hands yet
+632,Richard Alsup,3950162,0,0,,,,,,,,,no graded hands yet
+633,Neil Blumenfield,3941755,0,0,,,,,,,,,no graded hands yet
+634,Cord Garcia,3941418,0,0,,,,,,,,,no graded hands yet
+635,Carlos Chadha-Villamarin,3941308,0,0,,,,,,,,,no graded hands yet
+636,Tyler Patterson,3937855,0,0,,,,,,,,,no graded hands yet
+637,Raoul Kanme,3935261,0,0,,,,,,,,,no graded hands yet
+638,Matthew Waxman,3933123,0,0,,,,,,,,,no graded hands yet
+639,Florian Duta,3925902,8,20,96.4,92.3,99.6,0.54,,98.6,91.3,98.5,early
+640,Samuel Vousden,3921622,0,0,,,,,,,,,no graded hands yet
+641,Tobias Peters,3914174,8,20,98.1,93.6,100.0,0.37,,100.0,94.4,100.0,early
+642,Vincent Huang,3912810,0,0,,,,,,,,,no graded hands yet
+643,Michael Ruane,3907123,0,0,,,,,,,,,no graded hands yet
+644,Raminder Singh,3904409,0,0,,,,,,,,,no graded hands yet
+645,Elior Sion,3904176,0,0,,,,,,,,,no graded hands yet
+646,Malcolm Trayner,3901767,0,0,,,,,,,,,no graded hands yet
+647,Seth Gottlieb,3900799,0,0,,,,,,,,,no graded hands yet
+648,Arnaud Romain,3896796,0,0,,,,,,,,,no graded hands yet
+649,Morten Klein,3891417,7,18,89.9,78.5,99.4,1.58,100.0,92.5,95.1,80.0,early
+650,Eli Elezra,3879262,0,0,,,,,,,,,no graded hands yet
+651,Gerald Karlic,3878207,0,0,,,,,,,,,no graded hands yet
+652,Fabrice Soulier,3872866,0,0,,,,,,,,,no graded hands yet
+653,Tom Middleton,3864871,16,40,88.0,80.3,94.9,3.62,100.0,92.9,88.5,74.9,early
+654,Pierre Neuville,3848225,0,0,,,,,,,,,no graded hands yet
+655,Zheng Tang,3846898,0,0,,,,,,,,,no graded hands yet
+656,Timur Margolin,3837197,0,0,,,,,,,,,no graded hands yet
+657,Noel Rodriguez,3833690,0,0,,,,,,,,,no graded hands yet
+658,Maria Lampropulos,3833603,26,63,95.1,90.7,98.5,0.66,100.0,96.9,92.5,93.4,solid
+659,Vitalijs Zavorotnijs,3830432,0,0,,,,,,,,,no graded hands yet
+660,Dennis Weiss,3829684,0,0,,,,,,,,,no graded hands yet
+661,Jason Sagle,3827864,0,0,,,,,,,,,no graded hands yet
+662,Vineet Pahuja,3826775,0,0,,,,,,,,,no graded hands yet
+663,Francois Billard,3825458,0,0,,,,,,,,,no graded hands yet
+664,Daisuke Ogita,3818143,56,108,90.7,85.7,95.4,1.58,88.9,94.4,94.2,72.6,solid
+665,Nicholas Marchington,3816292,42,84,95.0,90.8,98.5,0.84,100.0,97.3,87.5,100.0,solid
+666,Scott Bohlman,3812833,0,0,,,,,,,,,no graded hands yet
+667,Daniel Buzgon,3807261,0,0,,,,,,,,,no graded hands yet
+668,Matt Affleck,3802279,6,13,89.5,80.6,98.1,3.14,,96.8,72.3,100.0,early
+669,John Monnette,3800089,0,0,,,,,,,,,no graded hands yet
+670,Russell Thomas,3796137,0,0,,,,,,,,,no graded hands yet
+671,Matthew Lambrecht,3795480,0,0,,,,,,,,,no graded hands yet
+672,Thomas Hall,3791817,0,0,,,,,,,,,no graded hands yet
+673,Luka Bojovic,3786689,4,10,89.5,72.7,100.0,2.22,,100.0,97.4,50.0,early
+674,Frederic Normand,3784335,0,0,,,,,,,,,no graded hands yet
+675,Patrik Jaros,3783999,56,143,93.9,90.4,97.0,0.95,100.0,96.3,95.6,84.2,solid
+676,Jon Kyte,3782617,101,196,92.5,89.7,95.1,1.13,,97.6,88.1,81.9,solid
+677,Ramiro Petrone,3779298,1,1,100.0,100.0,100.0,0.0,,100.0,,,too few
+678,Gytis Lazauninkas,3775007,0,0,,,,,,,,,no graded hands yet
+679,Tyler Brown,3765733,0,0,,,,,,,,,no graded hands yet
+680,Jean-Robert Bellande,3761116,0,0,,,,,,,,,no graded hands yet
+681,Jovan Kenjic,3749811,37,93,93.6,89.2,97.3,0.88,85.7,97.0,92.6,90.6,solid
+682,Jordan Cristos,3748547,0,0,,,,,,,,,no graded hands yet
+683,Aaron Johnson,3744163,0,0,,,,,,,,,no graded hands yet
+684,Haralabos Voulgaris,3732742,0,0,,,,,,,,,no graded hands yet
+685,Anthony Hu,3725659,0,0,,,,,,,,,no graded hands yet
+686,Arkadiy Tsinis,3723070,0,0,,,,,,,,,no graded hands yet
+687,Bart Lybaert,3721372,10,31,100.0,100.0,100.0,0.03,,100.0,100.0,100.0,early
+688,Nipun Java,3718936,0,0,,,,,,,,,no graded hands yet
+689,Joshua Remitio,3718310,0,0,,,,,,,,,no graded hands yet
+690,Maxim Lykov,3717411,0,0,,,,,,,,,no graded hands yet
+691,Alexander Tkatschew,3700920,6,15,99.4,98.6,100.0,0.12,,100.0,97.2,100.0,early
+692,Sean Troha,3682712,0,0,,,,,,,,,no graded hands yet
+693,Yueqi Zhu,3680138,0,0,,,,,,,,,no graded hands yet
+694,Tommy Le,3671795,0,0,,,,,,,,,no graded hands yet
+695,Ismael Bojang,3671441,0,0,,,,,,,,,no graded hands yet
+696,David Mzareulov,3670229,0,0,,,,,,,,,no graded hands yet
+697,Nick Guagenti,3668300,0,0,,,,,,,,,no graded hands yet
+698,Tyler Cornell,3665543,0,0,,,,,,,,,no graded hands yet
+699,Natasha Mercier,3664586,0,0,,,,,,,,,no graded hands yet
+700,Evan Sandberg,3658341,0,0,,,,,,,,,no graded hands yet
+701,Kitty Kuo,3656620,0,0,,,,,,,,,no graded hands yet
+702,Robert Flink,3655704,0,0,,,,,,,,,no graded hands yet
+703,Griffin Benger,3655615,4,10,100.0,100.0,100.0,0.16,,100.0,100.0,100.0,early
+704,Daniel Colpoys,3645543,0,0,,,,,,,,,no graded hands yet
+705,Michael Berk,3634548,3,7,97.5,94.1,100.0,0.47,100.0,100.0,100.0,91.1,too few
+706,Simone Andrian,3624486,2,3,100.0,100.0,100.0,0.0,,100.0,,,too few
+707,Roger Sippl,3624476,0,0,,,,,,,,,no graded hands yet
+708,Shankar Pillai,3611144,0,0,,,,,,,,,no graded hands yet
+709,Colin Robinson,3609188,0,0,,,,,,,,,no graded hands yet
+710,Matthew Ashton,3605059,0,0,,,,,,,,,no graded hands yet
+711,Bert Stevens,3587217,0,0,,,,,,,,,no graded hands yet
+712,Eli Berg,3585901,0,0,,,,,,,,,no graded hands yet
+713,Martin Kozlov,3584714,0,0,,,,,,,,,no graded hands yet
+714,Tsugunari Toma,3582333,3,7,98.7,98.2,100.0,0.45,,100.0,97.1,,too few
+715,Brett Murray,3579260,0,0,,,,,,,,,no graded hands yet
+716,Asi Moshe,3577388,0,0,,,,,,,,,no graded hands yet
+717,Rob Wazwaz,3576948,0,0,,,,,,,,,no graded hands yet
+718,Rok Gostisa,3576276,0,0,,,,,,,,,no graded hands yet
+719,David Pham,3568003,0,0,,,,,,,,,no graded hands yet
+720,Alexander Rocha,3562729,0,0,,,,,,,,,no graded hands yet
+721,Mitch Garshofsky,3551405,12,28,86.9,75.5,95.4,3.02,100.0,91.8,72.7,96.1,early
+722,Joseph Couden,3547000,0,0,,,,,,,,,no graded hands yet
+723,Ronald Keijzer,3545338,0,0,,,,,,,,,no graded hands yet
+724,Christopher Vitch,3545198,0,0,,,,,,,,,no graded hands yet
+725,Govert Metaal,3543903,36,80,85.1,77.9,91.7,3.34,75.0,90.0,75.1,81.5,solid
+726,Taylor Wilson,3542557,0,0,,,,,,,,,no graded hands yet
+727,Andre Akkari,3526634,25,67,92.0,86.2,96.5,2.13,,92.0,93.0,89.7,solid
+728,Edward Pak,3520224,20,56,92.2,86.3,97.4,1.04,,97.4,83.0,94.0,solid
+729,John Dolan,3518522,0,0,,,,,,,,,no graded hands yet
+730,Kyle Cartwright,3511996,0,0,,,,,,,,,no graded hands yet
+731,James Gilbert,3510892,0,0,,,,,,,,,no graded hands yet
+732,Thai Ha,3509502,0,0,,,,,,,,,no graded hands yet
+733,Brandon Wittmeyer,3508461,0,0,,,,,,,,,no graded hands yet
+734,Conor Beresford,3504654,19,51,99.1,98.0,99.9,0.22,,98.5,100.0,99.5,solid
+735,Garry Gates,3503161,0,0,,,,,,,,,no graded hands yet
+736,Lander Lijo Bereciartua,3499237,16,36,99.7,98.9,100.0,0.12,100.0,100.0,98.8,100.0,early
+737,Max Neugebauer,3486474,15,32,96.9,89.7,100.0,0.97,,95.0,100.0,100.0,early
+738,Oleksii Khoroshenin,3482765,0,0,,,,,,,,,no graded hands yet
+739,Dean Hutchison,3473656,0,0,,,,,,,,,no graded hands yet
+740,Rodrigo Seiji Sirichuk,3471669,0,0,,,,,,,,,no graded hands yet
+741,Marc MacDonnell,3465280,0,0,,,,,,,,,no graded hands yet
+742,Konstantin Maslak,3464151,0,0,,,,,,,,,no graded hands yet
+743,Massoud Eskandari,3462558,0,0,,,,,,,,,no graded hands yet
+744,Mike Matusow,3451403,0,0,,,,,,,,,no graded hands yet
+745,Jeff Hakim,3449454,0,0,,,,,,,,,no graded hands yet
+746,Caleb Furth,3448230,0,0,,,,,,,,,no graded hands yet
+747,Brett Apter,3444542,0,0,,,,,,,,,no graded hands yet
+748,Espen Myrmo,3436498,6,13,98.7,97.2,100.0,0.4,,99.8,100.0,92.5,early
+749,Milos Skrbic,3431253,0,0,,,,,,,,,no graded hands yet
+750,Markkos Ladev,3431213,8,19,83.1,69.6,97.8,3.35,,81.6,96.6,66.6,early
+751,Nazar Buhaiov,3429708,51,134,94.5,91.3,97.3,0.96,,95.0,92.9,95.6,solid
+752,Jonathan Karamalikis,3427873,0,0,,,,,,,,,no graded hands yet
+753,Endrit Geci,3427347,17,46,93.4,84.6,99.9,1.86,,92.0,99.7,87.5,early
+754,Tony Ruberto,3416702,0,0,,,,,,,,,no graded hands yet
+755,Evgenii Akimov,3415433,0,0,,,,,,,,,no graded hands yet
+756,Jeff Gross,3406867,0,0,,,,,,,,,no graded hands yet
+757,James Mackey,3402050,0,0,,,,,,,,,no graded hands yet
+758,Nick Maimone,3396483,0,0,,,,,,,,,no graded hands yet
+759,Jared Griener,3386146,0,0,,,,,,,,,no graded hands yet
+760,Victoria Livschitz,3379293,0,0,,,,,,,,,no graded hands yet
+761,Zdenek Zizka,3378520,0,0,,,,,,,,,no graded hands yet
+762,John Andress,3375554,3,6,85.3,11.8,100.0,1.49,55.9,100.0,100.0,,too few
+763,Matheus Machado,3366806,0,0,,,,,,,,,no graded hands yet
+764,Sebastian Gaehl,3363086,0,0,,,,,,,,,no graded hands yet
+765,Christian Roberts,3348185,0,0,,,,,,,,,no graded hands yet
+766,Diego Ventura,3331963,0,0,,,,,,,,,no graded hands yet
+767,Jonathan Depa,3331319,0,0,,,,,,,,,no graded hands yet
+768,Michael Tureniec,3326159,0,0,,,,,,,,,no graded hands yet
+769,Dash Dudley,3321552,0,0,,,,,,,,,no graded hands yet
+770,Mitchell Halverson,3321275,10,22,83.7,75.2,91.4,6.27,,98.5,60.1,75.0,early
+771,Jeffrey Trudeau,3320603,0,0,,,,,,,,,no graded hands yet
+772,Wenling Gao,3319356,0,0,,,,,,,,,no graded hands yet
+773,Qinghai Pan,3318747,0,0,,,,,,,,,no graded hands yet
+774,Leonid Bilokur,3317208,0,0,,,,,,,,,no graded hands yet
+775,Jacob Daniels,3315454,0,0,,,,,,,,,no graded hands yet
+776,Nino Pansier,3304816,0,0,,,,,,,,,no graded hands yet
+777,Nicholas Wong,3302649,0,0,,,,,,,,,no graded hands yet
+778,Jason Somerville,3301917,0,0,,,,,,,,,no graded hands yet
+779,Andres Korn,3299578,0,0,,,,,,,,,no graded hands yet
+780,Tim West,3298919,0,0,,,,,,,,,no graded hands yet
+781,John Holley III,3297424,0,0,,,,,,,,,no graded hands yet
+782,Harrison Gimbel,3290813,0,0,,,,,,,,,no graded hands yet
+783,Bradley Ruben,3285171,0,0,,,,,,,,,no graded hands yet
+784,Philip Shing,3284774,2,4,100.0,100.0,100.0,0.33,,100.0,100.0,100.0,too few
+785,Aleksei Vandyshev,3281676,0,0,,,,,,,,,no graded hands yet
+786,Gediminas Uselis,3277898,6,15,88.7,73.5,98.9,1.9,,99.0,75.0,84.1,early
+787,Kevin Paque,3275501,18,51,98.2,95.5,99.8,0.41,100.0,97.2,99.1,99.3,solid
+788,Michael Jozoff,3270055,0,0,,,,,,,,,no graded hands yet
+789,Brandon Sheils,3265865,0,0,,,,,,,,,no graded hands yet
+790,Nevan Chang,3255154,0,0,,,,,,,,,no graded hands yet
+791,Esther Taylor,3254309,0,0,,,,,,,,,no graded hands yet
+792,Lukas Zaskodny,3248127,0,0,,,,,,,,,no graded hands yet
+793,Kharlin Sued,3239645,0,0,,,,,,,,,no graded hands yet
+794,Pedro Garagnani,3238349,0,0,,,,,,,,,no graded hands yet
+795,Anson Tsang,3237599,0,0,,,,,,,,,no graded hands yet
+796,Austin Srur,3234343,0,0,,,,,,,,,no graded hands yet
+797,Aku Joentausta,3234064,0,0,,,,,,,,,no graded hands yet
+798,Salman Behbehani,3229159,0,0,,,,,,,,,no graded hands yet
+799,Mark Dube,3217848,0,0,,,,,,,,,no graded hands yet
+800,Mike Del Vecchio,3216826,0,0,,,,,,,,,no graded hands yet
+801,Jack Oliver,3214647,0,0,,,,,,,,,no graded hands yet
+802,Gregorie Auzoux,3202580,0,0,,,,,,,,,no graded hands yet
+803,Jack Duong,3198054,0,0,,,,,,,,,no graded hands yet
+804,Hamid Izadi,3197234,0,0,,,,,,,,,no graded hands yet
+805,Andres Gonzalez,3194559,0,0,,,,,,,,,no graded hands yet
+806,Andrey Lyubovetskiy,3192562,10,23,98.0,95.8,100.0,0.33,,100.0,95.0,100.0,early
+807,Joseph Liberta,3189747,0,0,,,,,,,,,no graded hands yet
+808,Ivan Deyra,3187827,0,0,,,,,,,,,no graded hands yet
+809,Adam Adler,3184967,0,0,,,,,,,,,no graded hands yet
+810,Sean H. Yu,3170925,0,0,,,,,,,,,no graded hands yet
+811,Franco Spitale,3166092,0,0,,,,,,,,,no graded hands yet
+812,Thomas Cannuli,3163152,0,0,,,,,,,,,no graded hands yet
+813,Alfred Decarolis,3162162,0,0,,,,,,,,,no graded hands yet
+814,Josh Mccully,3158103,0,0,,,,,,,,,no graded hands yet
+815,Edward Sabat,3155922,0,0,,,,,,,,,no graded hands yet
+816,Dennys Ramos,3151500,0,0,,,,,,,,,no graded hands yet
+817,Alex Condon,3150945,1,1,100.0,100.0,100.0,0.0,100.0,,,,too few
+818,Manuel Stojanovic,3150296,0,0,,,,,,,,,no graded hands yet
+819,Tyler Stafman,3149700,0,0,,,,,,,,,no graded hands yet
+820,Craig Varnell,3148215,0,0,,,,,,,,,no graded hands yet
+821,Ryan D'Angelo,3143963,0,0,,,,,,,,,no graded hands yet
+822,Dao Minh Phu,3137952,0,0,,,,,,,,,no graded hands yet
+823,Rafael Moraes,3137347,2,7,97.4,95.4,100.0,0.53,,100.0,98.8,91.9,too few
+824,Mike Vanier,3136415,8,26,88.1,80.8,96.0,1.72,,99.7,90.7,66.8,early
+825,Alan Sternberg,3128222,0,0,,,,,,,,,no graded hands yet
+826,Jakub Michalak,3126828,0,0,,,,,,,,,no graded hands yet
+827,Yita Choong,3125877,0,0,,,,,,,,,no graded hands yet
+828,Toby Boas,3122827,0,0,,,,,,,,,no graded hands yet
+829,Dejuante Alexander,3111844,0,0,,,,,,,,,no graded hands yet
+830,Jake Cody,3111794,0,0,,,,,,,,,no graded hands yet
+831,Harry Lodge,3110937,44,120,92.7,88.4,96.6,1.41,,99.1,88.1,82.5,solid
+832,Guillaume Nolet,3108061,14,23,92.9,84.1,100.0,1.36,100.0,93.3,79.5,100.0,early
+833,Thomas Ward,3105659,0,0,,,,,,,,,no graded hands yet
+834,Stephen Graner,3099030,0,0,,,,,,,,,no graded hands yet
+835,Adam Geyer,3092775,0,0,,,,,,,,,no graded hands yet
+836,Timothy Reilly,3092074,0,0,,,,,,,,,no graded hands yet
+837,David Miscikowski,3085737,0,0,,,,,,,,,no graded hands yet
+838,Gus Hansen,3085591,0,0,,,,,,,,,no graded hands yet
+839,Stanislav Zegal,3083711,0,0,,,,,,,,,no graded hands yet
+840,Alexander Queen,3080177,0,0,,,,,,,,,no graded hands yet
+841,Chad Lipton,3071670,0,0,,,,,,,,,no graded hands yet
+842,Kou Vang,3067837,0,0,,,,,,,,,no graded hands yet
+843,Simon Brandstrom,3066483,15,41,94.5,90.3,98.4,0.69,100.0,100.0,93.6,75.6,early
+844,Gruffudd Pugh Jones,3063519,0,0,,,,,,,,,no graded hands yet
+845,Omar Lakhdari,3062662,3,7,98.9,96.0,100.0,0.31,,100.0,97.3,100.0,too few
+846,Maksim Vaskresenski,3053300,0,0,,,,,,,,,no graded hands yet
+847,Clayton Maguire,3051396,0,0,,,,,,,,,no graded hands yet
+848,William Tonking,3048747,0,0,,,,,,,,,no graded hands yet
+849,Daniyal Gheba,3045593,0,0,,,,,,,,,no graded hands yet
+850,Anton Suarez,3042544,28,63,94.2,90.0,98.2,1.87,,96.7,97.7,82.2,solid
+851,Sebastian Malec,3042040,32,82,94.8,91.1,97.7,0.86,,97.0,95.6,85.0,solid
+852,Jordan Spurlin,3041145,0,0,,,,,,,,,no graded hands yet
+853,Andrey Zaichenko,3039558,0,0,,,,,,,,,no graded hands yet
+854,Gal Yifrach,3033175,54,98,91.5,87.8,95.2,1.54,,97.3,87.7,73.5,solid
+855,Allen Kessler,3024460,0,0,,,,,,,,,no graded hands yet
+856,Preston McEwen,3011248,0,0,,,,,,,,,no graded hands yet
+857,Leonor Margets,3008470,11,29,91.3,79.1,100.0,0.93,100.0,100.0,91.4,67.1,early
+858,David Prociak,3000992,0,0,,,,,,,,,no graded hands yet
+859,Alex Farahi,2996099,0,0,,,,,,,,,no graded hands yet
+860,Stanley Lee,2993615,1,1,100.0,100.0,100.0,0.67,,100.0,,,too few
+861,Martin Stausholm,2986660,0,0,,,,,,,,,no graded hands yet
+862,Tommy Nguyen,2983753,0,0,,,,,,,,,no graded hands yet
+863,Simeon Naydenov,2983249,2,7,91.9,81.2,100.0,0.87,,100.0,100.0,43.5,too few
+864,Donovan Dean,2983172,0,0,,,,,,,,,no graded hands yet
+865,Vikenty Shegal,2982150,0,0,,,,,,,,,no graded hands yet
+866,Marshall White,2980114,0,0,,,,,,,,,no graded hands yet
+867,Dale Roesel,2977478,0,0,,,,,,,,,no graded hands yet
+868,Vincent Moscati,2974562,0,0,,,,,,,,,no graded hands yet
+869,Daniel Pidun,2973613,0,0,,,,,,,,,no graded hands yet
+870,David Baker,2969171,0,0,,,,,,,,,no graded hands yet
+871,Peter Hengsakul,2964235,0,0,,,,,,,,,no graded hands yet
+872,Sean Ooi,2963478,0,0,,,,,,,,,no graded hands yet
+873,David Stefanski,2959340,0,0,,,,,,,,,no graded hands yet
+874,David Wang,2958401,0,0,,,,,,,,,no graded hands yet
+875,Robert Yong,2957207,0,0,,,,,,,,,no graded hands yet
+876,Jessica Teusl,2953074,15,31,95.0,89.9,98.8,0.63,100.0,97.1,91.7,87.9,early
+877,Benjamin Spindler,2951980,0,0,,,,,,,,,no graded hands yet
+878,Philipe Pizzari,2951301,0,0,,,,,,,,,no graded hands yet
+879,Dani Stern,2949717,0,0,,,,,,,,,no graded hands yet
+880,David Stamm,2943037,0,0,,,,,,,,,no graded hands yet
+881,Hye Park,2939338,0,0,,,,,,,,,no graded hands yet
+882,Max Menzel,2939186,0,0,,,,,,,,,no graded hands yet
+883,Maksim Pisarenko,2938483,0,0,,,,,,,,,no graded hands yet
+884,JC Alvarado,2929011,0,0,,,,,,,,,no graded hands yet
+885,Josh Kay,2927443,0,0,,,,,,,,,no graded hands yet
+886,Jack Hardcastle,2927079,0,0,,,,,,,,,no graded hands yet
+887,Ping Liu,2925771,0,0,,,,,,,,,no graded hands yet
+888,Loren Klein,2923700,0,0,,,,,,,,,no graded hands yet
+889,Jan Bendik,2922659,0,0,,,,,,,,,no graded hands yet
+890,Ian Bradley,2920558,4,6,87.8,80.2,100.0,1.58,,93.4,100.0,53.0,too few
+891,Lachezar Petkov,2917806,0,0,,,,,,,,,no graded hands yet
+892,Jesus Cortes,2910198,0,0,,,,,,,,,no graded hands yet
+893,Brett Shaffer,2907345,0,0,,,,,,,,,no graded hands yet
+894,Daniel Perkusic,2905243,0,0,,,,,,,,,no graded hands yet
+895,Steven Karp,2903780,0,0,,,,,,,,,no graded hands yet
+896,Markus Gonsalves,2903403,0,0,,,,,,,,,no graded hands yet
+897,Ranno Sootla,2901221,0,0,,,,,,,,,no graded hands yet
+898,Andrey Shatilov,2900267,0,0,,,,,,,,,no graded hands yet
+899,Brandon Eisen,2899013,0,0,,,,,,,,,no graded hands yet
+900,Vladimir Minko,2894752,0,0,,,,,,,,,no graded hands yet
+901,Jonathan Borenstein,2893964,18,30,88.6,78.6,96.6,1.53,100.0,83.5,94.9,100.0,early
+902,Andreas Christoforou,2893919,0,0,,,,,,,,,no graded hands yet
+903,Eoghan O'Dea,2886981,0,0,,,,,,,,,no graded hands yet
+904,Steve Sung,2886748,0,0,,,,,,,,,no graded hands yet
+905,Mohammad Abedi Arani,2883227,0,0,,,,,,,,,no graded hands yet
+906,Ryan Eriquezzo,2881276,0,0,,,,,,,,,no graded hands yet
+907,David Chen,2878326,0,0,,,,,,,,,no graded hands yet
+908,Filipp Khavin,2876181,0,0,,,,,,,,,no graded hands yet
+909,Roman Korenev,2873069,0,0,,,,,,,,,no graded hands yet
+910,Erwann Pecheux,2869176,0,0,,,,,,,,,no graded hands yet
+911,Nicolas Manion,2865347,0,0,,,,,,,,,no graded hands yet
+912,Greg Himmelbrand,2863053,0,0,,,,,,,,,no graded hands yet
+913,Steven Silverman,2854676,0,0,,,,,,,,,no graded hands yet
+914,Georgios Tsouloftas,2854314,18,45,91.6,86.5,97.3,1.57,100.0,95.6,95.9,76.0,early
+915,Julian Thomas,2851732,0,0,,,,,,,,,no graded hands yet
+916,Myles Mullaly,2850798,0,0,,,,,,,,,no graded hands yet
+917,Andrew Wilson,2846708,0,0,,,,,,,,,no graded hands yet
+918,Athanasios Polychronopoulos,2846375,0,0,,,,,,,,,no graded hands yet
+919,Benjamin Keeline,2834272,0,0,,,,,,,,,no graded hands yet
+920,Brian Luo,2833183,0,0,,,,,,,,,no graded hands yet
+921,Claudio Di Giacomo,2827201,1,1,100.0,100.0,100.0,0.34,,100.0,,,too few
+922,Zhuang Ruan,2826760,0,0,,,,,,,,,no graded hands yet
+923,Matthias Lipp,2823179,8,16,100.0,100.0,100.0,0.12,,100.0,100.0,100.0,early
+924,Alexander Ivarsson,2821451,4,5,96.2,85.9,100.0,1.02,,96.2,,,too few
+925,Tomas Jozonis,2819552,20,47,95.2,89.7,100.0,1.33,,100.0,89.1,92.2,early
+926,Pauli Ayras,2816544,0,0,,,,,,,,,no graded hands yet
+927,Gabi Livshitz,2814708,8,17,94.2,87.1,100.0,0.67,100.0,100.0,100.0,67.1,early
+928,Andrea Dato,2812942,28,66,90.4,85.3,96.0,1.38,,96.4,88.2,71.7,solid
+929,Aaron Kupin,2808321,0,0,,,,,,,,,no graded hands yet
+930,Oshri Lahmani,2804596,26,63,95.4,91.1,98.6,0.65,100.0,99.8,90.0,91.8,solid
+931,Michel Molenaar,2801048,0,0,,,,,,,,,no graded hands yet
+932,Ryan Fee,2799912,0,0,,,,,,,,,no graded hands yet
+933,Brunno Botteon De Albuquerque,2799063,0,0,,,,,,,,,no graded hands yet
+934,Michel Dattani,2797055,42,91,93.8,89.4,97.6,1.08,,93.2,95.9,92.2,solid
+935,Christopher Staats,2793317,0,0,,,,,,,,,no graded hands yet
+936,Gab Kim,2791697,4,9,100.0,100.0,100.0,0.01,,100.0,100.0,100.0,too few
+937,Simon Deadman,2791231,0,0,,,,,,,,,no graded hands yet
+938,Mike Sexton,2786498,0,0,,,,,,,,,no graded hands yet
+939,Matthew Mcewan,2780636,0,0,,,,,,,,,no graded hands yet
+940,Eddie Blumenthal,2775682,0,0,,,,,,,,,no graded hands yet
+941,Zachary Donovan,2774943,0,0,,,,,,,,,no graded hands yet
+942,Sung Joo Hyun,2773145,0,0,,,,,,,,,no graded hands yet
+943,Dirk Gerritse,2770740,0,0,,,,,,,,,no graded hands yet
+944,Roberto Perez,2769617,0,0,,,,,,,,,no graded hands yet
+945,Ali Eslami,2768964,0,0,,,,,,,,,no graded hands yet
+946,John Dibella,2768299,0,0,,,,,,,,,no graded hands yet
+947,Zachary Gruneberg,2767875,0,0,,,,,,,,,no graded hands yet
+948,Victor Chong,2759341,0,0,,,,,,,,,no graded hands yet
+949,Mikhail Zavoloka,2758695,0,0,,,,,,,,,no graded hands yet
+950,Xu Yang,2746357,0,0,,,,,,,,,no graded hands yet
+951,Demo Kiriopoulos,2744837,0,0,,,,,,,,,no graded hands yet
+952,Vadzim Lipauka,2740160,0,0,,,,,,,,,no graded hands yet
+953,Alexander Greenblatt,2739433,0,0,,,,,,,,,no graded hands yet
+954,Edson Tsutsumi,2734550,0,0,,,,,,,,,no graded hands yet
+955,Justin Chu,2732734,0,0,,,,,,,,,no graded hands yet
+956,Kazuhiko Yotsushika,2731150,0,0,,,,,,,,,no graded hands yet
+957,Samuel Chartier,2729146,0,0,,,,,,,,,no graded hands yet
+958,Patrick Truong,2727359,0,0,,,,,,,,,no graded hands yet
+959,Narcis-Gabriel Nedelcu,2727255,0,0,,,,,,,,,no graded hands yet
+960,Jinho Hong,2720624,0,0,,,,,,,,,no graded hands yet
+961,Zvi Stern,2719785,0,0,,,,,,,,,no graded hands yet
+962,Preben Stokkan,2718927,8,24,92.7,84.4,100.0,1.0,,94.6,100.0,75.0,early
+963,Bartlomiej Machon,2716260,0,0,,,,,,,,,no graded hands yet
+964,Jonathan Pastore,2709834,18,26,89.7,79.0,98.1,1.55,92.1,98.0,74.0,89.2,early
+965,Blake Whittington,2709290,0,0,,,,,,,,,no graded hands yet
+966,Maxime Chilaud,2709220,18,43,91.5,81.8,99.0,1.4,100.0,96.1,88.5,81.4,early
+967,Simeon Spasov,2705741,16,39,91.8,82.0,98.7,1.21,80.0,93.3,90.4,97.3,early
+968,Jeremy Joseph,2704793,0,0,,,,,,,,,no graded hands yet
+969,Daniel Sindelar,2704463,0,0,,,,,,,,,no graded hands yet
+970,Kathy Lehne,2701771,0,0,,,,,,,,,no graded hands yet
+971,Phachara Wongwichit,2698350,0,0,,,,,,,,,no graded hands yet
+972,Alexander Yen,2694433,0,0,,,,,,,,,no graded hands yet
+973,David Moses,2692253,0,0,,,,,,,,,no graded hands yet
+974,Eric Sfez,2688439,0,0,,,,,,,,,no graded hands yet
+975,Vinny Lingham,2686812,0,0,,,,,,,,,no graded hands yet
+976,Nick Yunis,2685889,0,0,,,,,,,,,no graded hands yet
+977,Alexander Lakhov,2683139,0,0,,,,,,,,,no graded hands yet
+978,Marc Mclaughlin,2681247,0,0,,,,,,,,,no graded hands yet
+979,Ran Ilani,2679240,0,0,,,,,,,,,no graded hands yet
+980,Omar Zazay,2670325,0,0,,,,,,,,,no graded hands yet
+981,Chris Oliver,2661380,0,0,,,,,,,,,no graded hands yet
+982,Raffaele Sorrentino,2658295,0,0,,,,,,,,,no graded hands yet
+983,Lester Edoc,2656002,0,0,,,,,,,,,no graded hands yet
+984,Hugues Girard,2654880,0,0,,,,,,,,,no graded hands yet
+985,Steven Snyder,2649195,0,0,,,,,,,,,no graded hands yet
+986,Ian Steinman,2644252,0,0,,,,,,,,,no graded hands yet
+987,David Diaz,2644058,0,0,,,,,,,,,no graded hands yet
+988,Rob Sherwood,2641233,0,0,,,,,,,,,no graded hands yet
+989,Je Wook Oh,2640518,0,0,,,,,,,,,no graded hands yet
+990,Kane Kalas,2638950,0,0,,,,,,,,,no graded hands yet
+991,Daniel Lazrus,2638295,0,0,,,,,,,,,no graded hands yet
+992,Christopher Brammer,2638173,0,0,,,,,,,,,no graded hands yet
+993,Aditya Prasetyo,2635397,0,0,,,,,,,,,no graded hands yet
+994,Aymon Hata,2632591,0,0,,,,,,,,,no graded hands yet
+995,James Hopkins,2626174,0,0,,,,,,,,,no graded hands yet
+996,Kevin Schulz,2624744,0,0,,,,,,,,,no graded hands yet
+997,William Berry,2623582,0,0,,,,,,,,,no graded hands yet
+998,Michael Lech,2623430,0,0,,,,,,,,,no graded hands yet
+999,Jingyao Yan,2622948,0,0,,,,,,,,,no graded hands yet
+1000,Fausto Tantillo,2618806,9,17,95.2,89.0,100.0,0.69,,94.5,94.8,100.0,early

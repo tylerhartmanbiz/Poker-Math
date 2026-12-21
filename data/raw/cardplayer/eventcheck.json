@@ -1,0 +1,9017 @@
+{
+ "events_checked": 3901,
+ "cashes>=thr": 16255,
+ "distinct_players": 3655,
+ "not_in_index": 425,
+ "in_index_not_crawled": 2236,
+ "extras_added_total": 340,
+ "not_in_index_examples": [
+  [
+   175811,
+   "pablo-fernandez",
+   "$103,736",
+   "https://www.cardplayer.com/poker-tournaments/6064-ept-season-xiii-prague/1116189/results"
+  ],
+  [
+   482939,
+   "kane-hope",
+   "$180,500",
+   "https://www.cardplayer.com/poker-tournaments/10417-2023-triton-poker-super-high-roller-series-london/1148129/results"
+  ],
+  [
+   328667,
+   "canlin-chen",
+   "$179,660",
+   "https://www.cardplayer.com/poker-tournaments/6365-2017-pokerstars-championship-macau/1118326/results"
+  ],
+  [
+   520559,
+   "ricky-huang",
+   "$146,744",
+   "https://www.cardplayer.com/poker-tournaments/11686-2025-apt-manila-classic/1160606/results"
+  ],
+  [
+   487054,
+   "artur-teshaev",
+   "$120,000",
+   "https://www.cardplayer.com/poker-tournaments/1644400-2026-triton-super-high-roller-series-north-cyprus/1752050/results"
+  ],
+  [
+   276576,
+   "vasily-kylukin",
+   "$133,371",
+   "https://www.cardplayer.com/poker-tournaments/4529-ept-season-x-monte-carlo-grand-final/1103504/results"
+  ],
+  [
+   30129,
+   "richard-sklar",
+   "$250,984",
+   "https://www.cardplayer.com/poker-tournaments/10804-2024-world-series-of-poker/1152985/results"
+  ],
+  [
+   465589,
+   "aaron-pahlawani",
+   "$186,666",
+   "https://www.cardplayer.com/poker-tournaments/11446-2024-diamond-poker-series/1157841/results"
+  ],
+  [
+   1390500,
+   "ruogo-wen",
+   "$431,000",
+   "https://www.cardplayer.com/poker-tournaments/1615026-2025-triton-one-series-jeju/1615042/results"
+  ],
+  [
+   1390501,
+   "dajie-zhuo",
+   "$328,000",
+   "https://www.cardplayer.com/poker-tournaments/1615026-2025-triton-one-series-jeju/1615042/results"
+  ]
+ ],
+ "cutoff_2011plus": 0,
+ "not_crawled_alltime_above_cutoff": [
+  [
+   "Adrian Piasecki",
+   159044
+  ],
+  [
+   "Raphael Blouet",
+   365032
+  ],
+  [
+   "Joseph Ressler",
+   256755
+  ],
+  [
+   "Nikhil Arcot",
+   232409
+  ],
+  [
+   "James Cheung",
+   373749
+  ],
+  [
+   "Adam Wagner",
+   490928
+  ],
+  [
+   "Joshua Lisberger",
+   343845
+  ],
+  [
+   "Ali Fatehi",
+   230789
+  ],
+  [
+   "Aleksandar Trajkovski",
+   509285
+  ],
+  [
+   "Michael Frierson",
+   173893
+  ],
+  [
+   "Richard Green",
+   1129919
+  ],
+  [
+   "Daehyung Lee",
+   1185480
+  ],
+  [
+   "John Beauprez",
+   1458700
+  ],
+  [
+   "Lucas Foster",
+   1409324
+  ],
+  [
+   "Daniel Myers",
+   438208
+  ],
+  [
+   "Kent Stephens",
+   587899
+  ],
+  [
+   "Benoit Gury",
+   255711
+  ],
+  [
+   "Iago Savino",
+   358220
+  ],
+  [
+   "Yu Lei",
+   954160
+  ],
+  [
+   "Qi Luo",
+   884295
+  ],
+  [
+   "Daniel Marton",
+   668408
+  ],
+  [
+   "Albert Calderon",
+   1719275
+  ],
+  [
+   "Wai Sim Kok",
+   1527144
+  ],
+  [
+   "Stephen Hubbard",
+   1730184
+  ],
+  [
+   "Micah Raskin",
+   2405121
+  ],
+  [
+   "Leon Zeaiter",
+   216475
+  ],
+  [
+   "Aleh Plauski",
+   601005
+  ],
+  [
+   "David Tuthill",
+   2177497
+  ],
+  [
+   "Da Zhuo",
+   670474
+  ],
+  [
+   "Owen Dodd",
+   573980
+  ],
+  [
+   "Todd Dakake",
+   363746
+  ],
+  [
+   "Kalle Parkkinen",
+   546418
+  ],
+  [
+   "Alex Lee",
+   399196
+  ],
+  [
+   "Jeremy Trojand",
+   1131060
+  ],
+  [
+   "Steven Brackesy",
+   441547
+  ],
+  [
+   "Jean Louis Tepper",
+   185804
+  ],
+  [
+   "Michael Kanaan",
+   1271125
+  ],
+  [
+   "Jack Germaine",
+   846924
+  ],
+  [
+   "Andrey Kotelnikov",
+   2102500
+  ],
+  [
+   "Andrew Prock",
+   244491
+  ],
+  [
+   "Alexey Savenkov",
+   842431
+  ],
+  [
+   "Ewe Soon",
+   545841
+  ],
+  [
+   "Melissa Burr",
+   341402
+  ],
+  [
+   "Frederick Heller",
+   1328159
+  ],
+  [
+   "Gavin Andreanoff",
+   1008548
+  ],
+  [
+   "Kaspars Renga",
+   515172
+  ],
+  [
+   "Victoria Coren",
+   1961573
+  ],
+  [
+   "Adalfer Morales Gamarra",
+   163937
+  ],
+  [
+   "Jose Carlos Garcia",
+   935835
+  ],
+  [
+   "Mauricio Ferreira Pais",
+   850734
+  ],
+  [
+   "Oliver Bithell",
+   1523420
+  ],
+  [
+   "Ganesh Letchumanan",
+   305528
+  ],
+  [
+   "Yong Chen",
+   502136
+  ],
+  [
+   "Madis Muur",
+   705861
+  ],
+  [
+   "Nicholas Howard",
+   690437
+  ],
+  [
+   "Ramzi Jelassi",
+   2369449
+  ],
+  [
+   "Akseli Paalanen",
+   560296
+  ],
+  [
+   "David Kaufmann",
+   2095391
+  ],
+  [
+   "James Wiese",
+   381814
+  ],
+  [
+   "Sammy Bolung",
+   166162
+  ],
+  [
+   "Hao Su",
+   318342
+  ],
+  [
+   "Jonathan Dokler",
+   2050560
+  ],
+  [
+   "Matthew Stumpf",
+   453097
+  ],
+  [
+   "Eduardo Pereira",
+   462040
+  ],
+  [
+   "James Park",
+   1272014
+  ],
+  [
+   "Viktor Kudinov",
+   1794543
+  ],
+  [
+   "Gershon Distenfeld",
+   384961
+  ],
+  [
+   "Angelos Michael",
+   698212
+  ],
+  [
+   "Tristan Wade",
+   2438642
+  ],
+  [
+   "Alexandr Merzhvinskij",
+   1269572
+  ],
+  [
+   "Oscar Kemps",
+   524299
+  ],
+  [
+   "Phillip McAllister",
+   883806
+  ],
+  [
+   "Tang Seng",
+   153634
+  ],
+  [
+   "Chase Bianchi",
+   1840910
+  ],
+  [
+   "Thomas Miller",
+   738507
+  ],
+  [
+   "Samantha Abernathy",
+   615893
+  ],
+  [
+   "Lavrentiy Ni",
+   379615
+  ],
+  [
+   "Matthew Cosentino",
+   938563
+  ],
+  [
+   "Bolivar Palacios Vasquez",
+   911734
+  ],
+  [
+   "Alfie Poetra",
+   1015469
+  ],
+  [
+   "Alexander Helbig",
+   280848
+  ],
+  [
+   "Roman Samoylov",
+   235571
+  ],
+  [
+   "Guillermo Sanchez Otero",
+   827955
+  ],
+  [
+   "Ohad Geiger",
+   744740
+  ],
+  [
+   "Liran Twito",
+   920025
+  ],
+  [
+   "Nichan Khorchidian",
+   1878176
+  ],
+  [
+   "Joshua Bergman",
+   1402116
+  ],
+  [
+   "Griffin Paul",
+   1943216
+  ],
+  [
+   "Dmitry Grinenko",
+   423845
+  ],
+  [
+   "Joao Brito",
+   236511
+  ],
+  [
+   "Italo Modena",
+   909031
+  ],
+  [
+   "Diego Zeiter",
+   2039601
+  ],
+  [
+   "Lingkun Lu",
+   390478
+  ],
+  [
+   "Andrija Martic",
+   120664
+  ],
+  [
+   "Tomas Soderstrom",
+   884909
+  ],
+  [
+   "Romans Lihacovs",
+   268933
+  ],
+  [
+   "David Farkas",
+   241666
+  ],
+  [
+   "Bob Carbone",
+   180580
+  ],
+  [
+   "Luis Rodriguez",
+   300967
+  ],
+  [
+   "Jakob Madsen",
+   408609
+  ],
+  [
+   "Laszlo Molnar",
+   1842882
+  ],
+  [
+   "Andrey Zhigalov",
+   1242892
+  ],
+  [
+   "Patrick Chan",
+   1626977
+  ],
+  [
+   "Barth Melius",
+   107547
+  ],
+  [
+   "Aleksandr Mozhnyakov",
+   370770
+  ],
+  [
+   "Brandon Lulov",
+   917321
+  ],
+  [
+   "Luis Dono",
+   411477
+  ],
+  [
+   "Michael Trivett",
+   1135318
+  ],
+  [
+   "Leonid Orman",
+   725869
+  ],
+  [
+   "Thomas Conway",
+   498464
+  ],
+  [
+   "Damir Gabdullin",
+   1320040
+  ],
+  [
+   "Dennis Stevermer",
+   1139433
+  ],
+  [
+   "Michael Lim",
+   359849
+  ],
+  [
+   "Shaun Suller",
+   1117249
+  ],
+  [
+   "Kenneth Hicks Jr",
+   880942
+  ],
+  [
+   "Nathanael Kogel",
+   1947197
+  ],
+  [
+   "Timothe Busso",
+   741986
+  ],
+  [
+   "Casimir Seire",
+   1293209
+  ],
+  [
+   "Marcin Barwinski",
+   202813
+  ],
+  [
+   "Manuel Saavedra Nunez",
+   310325
+  ],
+  [
+   "Tzur Levy",
+   1310570
+  ],
+  [
+   "Vicente Delgado",
+   2209526
+  ],
+  [
+   "Daniel Thaller",
+   1494286
+  ],
+  [
+   "John Hewitt",
+   666163
+  ],
+  [
+   "Alberto Gomez",
+   973585
+  ],
+  [
+   "Henry Lu",
+   2105793
+  ],
+  [
+   "Andrei Konopelko",
+   1550014
+  ],
+  [
+   "Mikhail Shalamov",
+   711796
+  ],
+  [
+   "George Tomescu",
+   1797011
+  ],
+  [
+   "Anthony Guetti",
+   192346
+  ],
+  [
+   "Chad Campbell",
+   264161
+  ],
+  [
+   "Harcharan Dogra",
+   378355
+  ],
+  [
+   "Glen Keogh",
+   507396
+  ],
+  [
+   "Rustam Hajiyev",
+   270192
+  ],
+  [
+   "Ding Fan",
+   243480
+  ],
+  [
+   "Chase Cokaliong",
+   605245
+  ],
+  [
+   "Gha Iakobishvili",
+   410000
+  ],
+  [
+   "Alexander Fitzgerald",
+   619499
+  ],
+  [
+   "Simon Burns",
+   1073160
+  ],
+  [
+   "Daniel Aharoni",
+   1534857
+  ],
+  [
+   "Fady Kamar",
+   879738
+  ],
+  [
+   "Christopher Park",
+   1776509
+  ],
+  [
+   "Andrija Robovic",
+   1172011
+  ],
+  [
+   "Vijay Ramani",
+   581681
+  ],
+  [
+   "Sergey Chudopal",
+   592818
+  ],
+  [
+   "Leonid Markin",
+   1226089
+  ],
+  [
+   "Vlada Stojanovic",
+   1374646
+  ],
+  [
+   "Siarhei Alontsau",
+   252707
+  ],
+  [
+   "Aaron Jones",
+   642240
+  ],
+  [
+   "Harry Law",
+   384795
+  ],
+  [
+   "Rustem Muratov",
+   240372
+  ],
+  [
+   "Diego Montone",
+   721714
+  ],
+  [
+   "Pasi Sormunen",
+   1280526
+  ],
+  [
+   "Bahram Chobineh",
+   544975
+  ],
+  [
+   "Pascal Vos",
+   1684874
+  ],
+  [
+   "Tom\u00e1s Paiva",
+   484469
+  ],
+  [
+   "Mark Drover",
+   511981
+  ],
+  [
+   "Connor Rash",
+   1483627
+  ],
+  [
+   "Graeme Newman",
+   635328
+  ],
+  [
+   "Lukas Rutkauskas",
+   580683
+  ],
+  [
+   "Jarred Solomon",
+   1347353
+  ],
+  [
+   "Hermogenes Gelonezi",
+   191420
+  ],
+  [
+   "Hassan El Hakim",
+   832799
+  ],
+  [
+   "Andrei Boghean",
+   1668315
+  ],
+  [
+   "Mihai Niste",
+   2483709
+  ],
+  [
+   "Sergio Veloso",
+   685233
+  ],
+  [
+   "Meng Ling Lin",
+   1888841
+  ],
+  [
+   "Larry Wright",
+   1661600
+  ],
+  [
+   "Kyle Montgomery",
+   954272
+  ],
+  [
+   "David Lin",
+   1000115
+  ],
+  [
+   "Ivan Banic",
+   1069487
+  ],
+  [
+   "Tomasz Gluszko",
+   1340517
+  ],
+  [
+   "Grant Lang",
+   982510
+  ],
+  [
+   "Juho Suutari",
+   904725
+  ],
+  [
+   "Timothy Rutherford",
+   1169431
+  ],
+  [
+   "Jacob Mulhern",
+   891363
+  ],
+  [
+   "Jeremy Pantin",
+   583569
+  ],
+  [
+   "Joe Ghio",
+   397243
+  ],
+  [
+   "Martin Quack",
+   161696
+  ],
+  [
+   "Daniel Hindin",
+   715235
+  ],
+  [
+   "Ye Yuan",
+   437948
+  ],
+  [
+   "Kainalu McCue-Unciano",
+   1741046
+  ],
+  [
+   "Kyle Miaso",
+   574611
+  ],
+  [
+   "Lirui Zhang",
+   575476
+  ],
+  [
+   "Aaron Li",
+   686678
+  ],
+  [
+   "Santtu Leinonen",
+   589005
+  ],
+  [
+   "Alexandre Vuilleumier",
+   2397579
+  ],
+  [
+   "Luke Marsh",
+   1054748
+  ],
+  [
+   "Chris Lee",
+   1920237
+  ],
+  [
+   "Noel Jaber",
+   185978
+  ],
+  [
+   "Aaron Duczak",
+   1987974
+  ],
+  [
+   "Jozef Cibicek",
+   553452
+  ],
+  [
+   "Frederic Magen",
+   320350
+  ],
+  [
+   "Abraham Ceesvin",
+   1731749
+  ],
+  [
+   "John Perry",
+   1794342
+  ],
+  [
+   "Jakub Mroczek",
+   252236
+  ],
+  [
+   "Samuel Golbuff",
+   281563
+  ],
+  [
+   "Espen Sandvik",
+   1600400
+  ],
+  [
+   "Michael Phillips",
+   758144
+  ],
+  [
+   "Peter Turmezey",
+   997342
+  ],
+  [
+   "Lou Garza",
+   902902
+  ],
+  [
+   "Joshua Ladines",
+   1433616
+  ],
+  [
+   "Daniel Park",
+   937309
+  ],
+  [
+   "Anton Bardziyan",
+   172459
+  ],
+  [
+   "Jun Yap",
+   1035215
+  ],
+  [
+   "Casey McCarrell",
+   856889
+  ],
+  [
+   "Roland Shen",
+   633979
+  ],
+  [
+   "Alejandro Torres",
+   337917
+  ],
+  [
+   "Roman Stoika",
+   550693
+  ],
+  [
+   "Stuart Rutter",
+   1733681
+  ],
+  [
+   "Mateusz Rypulak",
+   622858
+  ],
+  [
+   "Tom Kunze",
+   1549691
+  ],
+  [
+   "Dee Tiller",
+   183932
+  ],
+  [
+   "Yannick Jobin",
+   903564
+  ],
+  [
+   "Mohamad Kowssarie",
+   611860
+  ],
+  [
+   "Artem Maksimov",
+   2297953
+  ],
+  [
+   "Bobby Baldwin",
+   2092623
+  ],
+  [
+   "Steven Landfish",
+   806506
+  ],
+  [
+   "Per Hildebrand",
+   1240947
+  ],
+  [
+   "Javier Francort",
+   748655
+  ],
+  [
+   "Jiri Desmo Horak",
+   623530
+  ],
+  [
+   "Adam Junglen",
+   917626
+  ],
+  [
+   "Xuming Qi",
+   2268411
+  ],
+  [
+   "Aki Vihikainen",
+   622474
+  ],
+  [
+   "Lei Lei",
+   183897
+  ],
+  [
+   "Alvan Zheng",
+   863013
+  ],
+  [
+   "Nir Cohen",
+   592029
+  ],
+  [
+   "Justin Schwartz",
+   1159972
+  ],
+  [
+   "Justin Kindred",
+   512623
+  ],
+  [
+   "Mike Shin",
+   1221040
+  ],
+  [
+   "Dianlei Zhang",
+   420812
+  ],
+  [
+   "Dori Yacoub",
+   1139679
+  ],
+  [
+   "Adrian Troya",
+   189125
+  ],
+  [
+   "Timothy Su",
+   1343769
+  ],
+  [
+   "Jack Thu",
+   230000
+  ],
+  [
+   "Kevin Albers",
+   598095
+  ],
+  [
+   "Robert Panitch",
+   467345
+  ],
+  [
+   "Jarrod Glennon",
+   314863
+  ],
+  [
+   "Barry Woods",
+   1078266
+  ],
+  [
+   "Mark Betts",
+   240355
+  ],
+  [
+   "Wookuk Lee",
+   298460
+  ],
+  [
+   "Ruben Lopes",
+   534020
+  ],
+  [
+   "Michael Stembera",
+   1277921
+  ],
+  [
+   "Kanan Taherkhani",
+   590900
+  ],
+  [
+   "Liwei Sun",
+   538599
+  ],
+  [
+   "Thomas Midena",
+   450613
+  ],
+  [
+   "Ilkin Savalan Amirov",
+   1795852
+  ],
+  [
+   "Ronald Minnis",
+   210817
+  ],
+  [
+   "Yakov Nesterov",
+   333050
+  ],
+  [
+   "Alexander Seibt",
+   856208
+  ],
+  [
+   "Oliver Bosch",
+   876042
+  ],
+  [
+   "Colin Dentan",
+   224394
+  ],
+  [
+   "Jaroslaw Jaskiewicz",
+   541302
+  ],
+  [
+   "Tyler Montoya",
+   580776
+  ],
+  [
+   "Robert Lipkin",
+   863736
+  ],
+  [
+   "Ryan O'Donnell",
+   1237205
+  ],
+  [
+   "Jun Liu",
+   675848
+  ],
+  [
+   "Jeffrey Vaughn",
+   318293
+  ],
+  [
+   "Xianchao Shen",
+   425145
+  ],
+  [
+   "Francisco Belaustegui",
+   524422
+  ],
+  [
+   "Mikhail Smirnov",
+   902073
+  ],
+  [
+   "Sami Kelopuro",
+   2314557
+  ],
+  [
+   "Yahor Dambrouski",
+   889473
+  ],
+  [
+   "Sean Lefort",
+   401793
+  ],
+  [
+   "Joona Nyholm",
+   178333
+  ],
+  [
+   "Bob Buckenmayer",
+   1682183
+  ],
+  [
+   "John Haigh",
+   386357
+  ],
+  [
+   "Armin Rezaei",
+   2311205
+  ],
+  [
+   "Josh Boulton",
+   1095735
+  ],
+  [
+   "Anthony Huntsman",
+   597140
+  ],
+  [
+   "Karo Nuri",
+   352066
+  ],
+  [
+   "Rui Ye",
+   224841
+  ],
+  [
+   "Greg Baird",
+   841031
+  ],
+  [
+   "Mauricio Pais",
+   628313
+  ],
+  [
+   "Andrew Graham",
+   522826
+  ],
+  [
+   "Mario Navarro",
+   2257628
+  ],
+  [
+   "Zhaoxing Wang",
+   696739
+  ],
+  [
+   "Rami Hammoud",
+   2202542
+  ],
+  [
+   "Wei Huang",
+   892285
+  ],
+  [
+   "Josue Sauvageau",
+   479799
+  ],
+  [
+   "Brian Tate",
+   599471
+  ],
+  [
+   "Steve Miranda",
+   195761
+  ],
+  [
+   "Kyle Dilschneider",
+   244554
+  ],
+  [
+   "Matt Grapenthien",
+   1610869
+  ],
+  [
+   "Timo Kamphues",
+   1904856
+  ],
+  [
+   "Thomas Clack",
+   1286798
+  ],
+  [
+   "Tommy Hang",
+   2058691
+  ],
+  [
+   "Arie Kliper",
+   1803102
+  ],
+  [
+   "Matthew Schreiber",
+   1295799
+  ],
+  [
+   "Chi Zhang",
+   1693495
+  ],
+  [
+   "Bill Klien",
+   265115
+  ],
+  [
+   "Aleksey Donets",
+   215793
+  ],
+  [
+   "Lee Salem",
+   970599
+  ],
+  [
+   "Marc Levy",
+   1142619
+  ],
+  [
+   "Abdullah Alajmi",
+   236840
+  ],
+  [
+   "Choon Siow",
+   594826
+  ],
+  [
+   "Jonathan Bowers",
+   1274522
+  ],
+  [
+   "Benjamin Keiley",
+   340343
+  ],
+  [
+   "Asheque Elahi",
+   173896
+  ],
+  [
+   "Marcus Dieleman",
+   1618119
+  ],
+  [
+   "Shunjiro Kita",
+   638364
+  ],
+  [
+   "Matthew Parry",
+   2282075
+  ],
+  [
+   "Neel Murthy",
+   1795682
+  ],
+  [
+   "Fehim Hajdari",
+   764156
+  ],
+  [
+   "Gueorgui Gantchev",
+   514500
+  ],
+  [
+   "Jacob Snider",
+   527014
+  ],
+  [
+   "Brent Hanks",
+   2007466
+  ],
+  [
+   "Fraser MacIntyre",
+   919447
+  ],
+  [
+   "Ying Lin Chua",
+   1199776
+  ],
+  [
+   "Harpreet Gill",
+   760833
+  ],
+  [
+   "Yurii Zabrodotskyi",
+   778293
+  ],
+  [
+   "Mikel Habb",
+   219518
+  ],
+  [
+   "Vladimir Shchemelev",
+   2248630
+  ],
+  [
+   "Patrick Eskandar",
+   2362678
+  ],
+  [
+   "Ziao Guo",
+   440171
+  ],
+  [
+   "Jack O'neill",
+   1912388
+  ],
+  [
+   "Alexandr Chernikov",
+   1202453
+  ],
+  [
+   "Andre Berg",
+   2465529
+  ],
+  [
+   "Berndt Gleissner",
+   1191618
+  ],
+  [
+   "Thomas Vinas",
+   526928
+  ],
+  [
+   "Dawid Smolka",
+   2499619
+  ],
+  [
+   "Matt Keikoan",
+   2042495
+  ],
+  [
+   "Tobias Ziegler",
+   1699123
+  ],
+  [
+   "Daniel Weinand",
+   302380
+  ],
+  [
+   "Huang Shan",
+   424086
+  ],
+  [
+   "Luigi D'Alterio",
+   921189
+  ],
+  [
+   "Lukas Hafner",
+   2266620
+  ],
+  [
+   "Thierry Gogniat",
+   579971
+  ],
+  [
+   "Terry Tang",
+   303699
+  ],
+  [
+   "Christopher McClung",
+   465935
+  ],
+  [
+   "Joseph Oren",
+   1689776
+  ],
+  [
+   "Alexey Tsessarskiy",
+   237991
+  ],
+  [
+   "Martin Felix Schneiders",
+   1089364
+  ],
+  [
+   "Konstantin Voronin",
+   1075078
+  ],
+  [
+   "Huabao Chen",
+   524452
+  ],
+  [
+   "Rob Tepper",
+   676397
+  ],
+  [
+   "Shawn Rice",
+   2080740
+  ],
+  [
+   "Johan Schumacher",
+   1348530
+  ],
+  [
+   "Juan Dominguez",
+   1181434
+  ],
+  [
+   "Dong Hyun Kim",
+   951501
+  ],
+  [
+   "Victor Sbrissa",
+   498538
+  ],
+  [
+   "Todd Barlow",
+   454121
+  ],
+  [
+   "Ramiro Araujo",
+   234750
+  ],
+  [
+   "Iuri Ribeiro",
+   792553
+  ],
+  [
+   "Andy Seth",
+   1826546
+  ],
+  [
+   "Thomas Hoglund",
+   386621
+  ],
+  [
+   "Terry Schumacher",
+   608359
+  ],
+  [
+   "Jake Liebeskind",
+   437309
+  ],
+  [
+   "Yann Dion",
+   1095769
+  ],
+  [
+   "Stefan Vagner",
+   294959
+  ],
+  [
+   "Robert Tanita",
+   666652
+  ],
+  [
+   "Eric Zheng",
+   445359
+  ],
+  [
+   "Glenn Poole",
+   255167
+  ],
+  [
+   "Lawrence Brandt",
+   1840338
+  ],
+  [
+   "Fernando Habegger",
+   1081283
+  ],
+  [
+   "Egor Procop",
+   351757
+  ],
+  [
+   "Patrick Healy",
+   436316
+  ],
+  [
+   "Patrick Kennedy",
+   809762
+  ],
+  [
+   "Frederik Brink",
+   1291686
+  ],
+  [
+   "Don Zewin",
+   1835185
+  ],
+  [
+   "Krystal Seiling",
+   133013
+  ],
+  [
+   "Daniel Scroggins",
+   735355
+  ],
+  [
+   "Artur Papazyan",
+   1814409
+  ],
+  [
+   "Eli Heath",
+   635687
+  ],
+  [
+   "Roy Thung",
+   878053
+  ],
+  [
+   "Stuart Taylor",
+   1419687
+  ],
+  [
+   "Leo Cheng",
+   404397
+  ],
+  [
+   "Anh Do",
+   614150
+  ],
+  [
+   "Aleksey Borovkov",
+   845103
+  ],
+  [
+   "Filippos Stavrakis",
+   1110355
+  ],
+  [
+   "Zhihua Yang",
+   456336
+  ],
+  [
+   "Emmanouil Chalkiotis",
+   855557
+  ],
+  [
+   "Isai Scheinberg",
+   374333
+  ],
+  [
+   "Aaron Motoyama",
+   1554190
+  ],
+  [
+   "David Oppenheim",
+   2155561
+  ],
+  [
+   "Marvin Karlins",
+   342099
+  ],
+  [
+   "Michael Heritsch",
+   219411
+  ],
+  [
+   "Alexander Petersen",
+   2252584
+  ],
+  [
+   "Shinobu Tanaka",
+   363437
+  ],
+  [
+   "Paul Dlugozima",
+   454386
+  ],
+  [
+   "Rafael Mota",
+   1022256
+  ],
+  [
+   "Hermogenes Junior",
+   464051
+  ],
+  [
+   "Eric Kurtzman",
+   736837
+  ],
+  [
+   "Ziya Rahim",
+   366801
+  ],
+  [
+   "Vladislav Batrakov",
+   1073592
+  ],
+  [
+   "Oliver Sprason",
+   464697
+  ],
+  [
+   "Thomas Pettersson",
+   416408
+  ],
+  [
+   "Jim McCrink",
+   969800
+  ],
+  [
+   "Shiva Dudani",
+   2391474
+  ],
+  [
+   "Salih Atac",
+   360114
+  ],
+  [
+   "Anil Jivani",
+   645636
+  ],
+  [
+   "San Kim",
+   481768
+  ],
+  [
+   "Kevin Choi",
+   1032128
+  ],
+  [
+   "Jerome Naye",
+   133989
+  ],
+  [
+   "Colton Blomberg",
+   1739308
+  ],
+  [
+   "Chul Park",
+   485177
+  ],
+  [
+   "Jordan Westmorland",
+   2217523
+  ],
+  [
+   "Yu Liang",
+   482959
+  ],
+  [
+   "Oliver Price",
+   2004423
+  ],
+  [
+   "Kyle Keranen",
+   1190445
+  ],
+  [
+   "Martin Raus",
+   2000729
+  ],
+  [
+   "Eddie Tran",
+   198300
+  ],
+  [
+   "Peter Apostolou",
+   421480
+  ],
+  [
+   "Ryutaro Suzuki",
+   1063105
+  ],
+  [
+   "Samuel Guilabert",
+   689388
+  ],
+  [
+   "Vlad Stefan Lache",
+   609274
+  ],
+  [
+   "Michal Mrakes",
+   2223142
+  ],
+  [
+   "Patrik Demus",
+   1318231
+  ],
+  [
+   "Soi Nguyen",
+   1483503
+  ],
+  [
+   "Jeremy Chan",
+   869194
+  ],
+  [
+   "Oren Rosen",
+   1234561
+  ],
+  [
+   "Arnaud Mattern",
+   2493636
+  ],
+  [
+   "Feng Zhao",
+   2067640
+  ],
+  [
+   "Aleksandr Denisov",
+   2421093
+  ],
+  [
+   "Pablo Melogno",
+   2342663
+  ],
+  [
+   "Valentin Marius Cristea",
+   192727
+  ],
+  [
+   "Gregory Shuda",
+   586137
+  ],
+  [
+   "Nitesh Rawtani",
+   1300962
+  ],
+  [
+   "Chi Yanfei",
+   690255
+  ],
+  [
+   "Yuya Arito",
+   827083
+  ],
+  [
+   "Timothy Mcdermott",
+   1161338
+  ],
+  [
+   "Luca Pagano",
+   2163829
+  ],
+  [
+   "Nang Nguyen",
+   879959
+  ],
+  [
+   "Alexis Lucarini",
+   422260
+  ],
+  [
+   "John Krpan",
+   1550535
+  ],
+  [
+   "Yang Li",
+   363967
+  ],
+  [
+   "Chenxiang Miao",
+   2013143
+  ],
+  [
+   "Pierre Calamusa",
+   958107
+  ],
+  [
+   "Chun Lei Zhou",
+   602742
+  ],
+  [
+   "Eric Werner",
+   164049
+  ],
+  [
+   "Longmao Fan",
+   944275
+  ],
+  [
+   "Tung Wong",
+   600310
+  ],
+  [
+   "Andrius Bielskis",
+   362787
+  ],
+  [
+   "Kirill Kruglov",
+   394013
+  ],
+  [
+   "Chi-Jen Chu",
+   1068038
+  ],
+  [
+   "Art Parmann",
+   1617110
+  ],
+  [
+   "Onur Unsal",
+   1220920
+  ],
+  [
+   "Danny Ayman Qutami",
+   1833944
+  ],
+  [
+   "David Olson",
+   843245
+  ],
+  [
+   "Chunlei Zhou",
+   290875
+  ],
+  [
+   "Andy Park",
+   578063
+  ],
+  [
+   "Luca Fiorini",
+   628625
+  ],
+  [
+   "Gregor Sverko",
+   696431
+  ],
+  [
+   "Kirk Steele",
+   445759
+  ],
+  [
+   "Halil Baybars",
+   207873
+  ],
+  [
+   "Dustin Dirksen",
+   2299472
+  ],
+  [
+   "Ruslan Volkov",
+   561484
+  ],
+  [
+   "Oleg Semionov",
+   342470
+  ],
+  [
+   "Renato Nowak",
+   347385
+  ],
+  [
+   "Chan Kit",
+   464690
+  ],
+  [
+   "Karen Sarkisyan",
+   2235106
+  ],
+  [
+   "Vadzim Godzdanker",
+   1240203
+  ],
+  [
+   "Trevor Pope",
+   1144391
+  ],
+  [
+   "Owais Ahmed",
+   2184837
+  ],
+  [
+   "Antonios Roungeris",
+   764597
+  ],
+  [
+   "Damarjai Davenport",
+   1204667
+  ],
+  [
+   "Julian Pineda",
+   1227819
+  ],
+  [
+   "Xiaohu Liu",
+   748708
+  ],
+  [
+   "David Djian",
+   620038
+  ],
+  [
+   "Victor Paredes",
+   2035256
+  ],
+  [
+   "John Richards",
+   1583249
+  ],
+  [
+   "Artem Kobylynskyi",
+   1437350
+  ],
+  [
+   "Dante Goya",
+   1341734
+  ],
+  [
+   "Giuliano Lentini",
+   871232
+  ],
+  [
+   "Andre Moreira",
+   1732273
+  ],
+  [
+   "Joao Sydenstricker",
+   1404340
+  ],
+  [
+   "Poseidon Ho",
+   2522088
+  ],
+  [
+   "Anton Astapau",
+   1892960
+  ],
+  [
+   "JUDITH BIELAN",
+   1234195
+  ],
+  [
+   "Scott Abrams",
+   2055626
+  ],
+  [
+   "Zachary Clark",
+   1798923
+  ],
+  [
+   "Dao Nguyen",
+   240487
+  ],
+  [
+   "Lior Orel",
+   490254
+  ],
+  [
+   "Pierce McKellar",
+   1906410
+  ],
+  [
+   "Rami Boukai",
+   1542943
+  ],
+  [
+   "Andrei Stoenescu",
+   764329
+  ],
+  [
+   "Christopher Csik",
+   2010299
+  ],
+  [
+   "DARIUS STUDDARD",
+   681342
+  ],
+  [
+   "UGIS STEINMAN",
+   199807
+  ],
+  [
+   "Jason Mo",
+   1961753
+  ],
+  [
+   "David Greufe",
+   628632
+  ],
+  [
+   "Wayne Yap",
+   1421635
+  ],
+  [
+   "Wesley Pantling",
+   997462
+  ],
+  [
+   "Renat Bohdanov",
+   2507395
+  ],
+  [
+   "Fabrice Touil",
+   792261
+  ],
+  [
+   "Michael Esposito",
+   1735657
+  ],
+  [
+   "Sandeep Pulusani",
+   2054715
+  ],
+  [
+   "Hady Asmar",
+   1060389
+  ],
+  [
+   "Shahar Levi",
+   751235
+  ],
+  [
+   "Yilu Yuan",
+   1022376
+  ],
+  [
+   "Nicholas Go",
+   384590
+  ],
+  [
+   "Gamir Gabdullin",
+   125000
+  ],
+  [
+   "Jonathan Guedes",
+   177331
+  ],
+  [
+   "Yi Ye",
+   984562
+  ],
+  [
+   "Jason Lavallee",
+   2495066
+  ],
+  [
+   "Daniel Petersen",
+   1229495
+  ],
+  [
+   "Jeffrey Lo",
+   551853
+  ],
+  [
+   "Heikki Piira",
+   218030
+  ],
+  [
+   "Chuanshu Chen",
+   970048
+  ],
+  [
+   "Ezequiel Kleinman",
+   1736346
+  ],
+  [
+   "John Veltri",
+   195577
+  ],
+  [
+   "Marat Kasparov",
+   269977
+  ],
+  [
+   "Max Greenwood",
+   2069926
+  ],
+  [
+   "Raul Manzanares",
+   1345050
+  ],
+  [
+   "Karim Jomeen",
+   314324
+  ],
+  [
+   "Josef Schusteritsch",
+   1380173
+  ],
+  [
+   "Darren Kramer",
+   910309
+  ],
+  [
+   "Robert Yass",
+   138005
+  ],
+  [
+   "Phillip Krnyaich",
+   473096
+  ],
+  [
+   "Jennifer Shahade",
+   712427
+  ],
+  [
+   "Doug Lorgeree",
+   764967
+  ],
+  [
+   "Barrett Threadgill",
+   266276
+  ],
+  [
+   "Vadim Rozin",
+   750766
+  ],
+  [
+   "Andrew Leathem",
+   1910180
+  ],
+  [
+   "Joshua Hopkins",
+   473088
+  ],
+  [
+   "Kiryl Radzivonau",
+   1325996
+  ],
+  [
+   "Anthony Merulla",
+   1377521
+  ],
+  [
+   "Andy Ni",
+   1587700
+  ],
+  [
+   "Yuexin Wang",
+   179578
+  ],
+  [
+   "Luke Schwartz",
+   1852152
+  ],
+  [
+   "Yaxi Zhu",
+   455566
+  ],
+  [
+   "Brian Senie",
+   705009
+  ],
+  [
+   "Hyun Kim",
+   219933
+  ],
+  [
+   "Michael Lancaster",
+   410554
+  ],
+  [
+   "Sergio Barrios",
+   394408
+  ],
+  [
+   "Tolga Karakaya",
+   839130
+  ],
+  [
+   "Eduard Bhaggoe",
+   241550
+  ],
+  [
+   "Rui Sousa",
+   1634161
+  ],
+  [
+   "Moon Kim",
+   1346449
+  ],
+  [
+   "Nikolaos Lampropoulos",
+   2053977
+  ],
+  [
+   "Neil Warren",
+   2516891
+  ],
+  [
+   "Tamer Alkamli",
+   792392
+  ],
+  [
+   "Daniel Coupal",
+   403127
+  ],
+  [
+   "Mori Eskandani",
+   1232944
+  ],
+  [
+   "Johannes Strassmann",
+   1521184
+  ],
+  [
+   "Moschonas Aristeidis",
+   317616
+  ],
+  [
+   "Dmitrii Nazarov",
+   384459
+  ],
+  [
+   "Vuong Trong",
+   431369
+  ],
+  [
+   "Olivier Rogez",
+   204673
+  ],
+  [
+   "Dylan Destefano",
+   1948044
+  ],
+  [
+   "Anatolii Zyrin",
+   2517191
+  ],
+  [
+   "Amir Touma",
+   421545
+  ],
+  [
+   "Michael Dietrich",
+   520804
+  ],
+  [
+   "Peter Neff",
+   2421018
+  ],
+  [
+   "Andrew Yeh",
+   2185607
+  ],
+  [
+   "Ari Oxman",
+   347042
+  ],
+  [
+   "Jonathan Azoulay",
+   614734
+  ],
+  [
+   "Joe Cabret",
+   1358189
+  ],
+  [
+   "Andrey Malyshev",
+   497975
+  ],
+  [
+   "Max Casal",
+   305405
+  ],
+  [
+   "Christopher Ng",
+   213702
+  ],
+  [
+   "Ravi Sheth",
+   760962
+  ],
+  [
+   "Roger Suter",
+   127927
+  ],
+  [
+   "Caner Gunes",
+   429005
+  ],
+  [
+   "Gabriele Lepore",
+   783112
+  ],
+  [
+   "Birizdo Istvan",
+   227473
+  ],
+  [
+   "Natan Chauskin",
+   955922
+  ],
+  [
+   "Roman Herold",
+   358930
+  ],
+  [
+   "Jamie Flynn",
+   959854
+  ],
+  [
+   "Tobias Hausen",
+   1441727
+  ],
+  [
+   "Ivan Ermin",
+   317529
+  ],
+  [
+   "Hassan Nashar",
+   1328144
+  ],
+  [
+   "Yorane Kerignard",
+   1837196
+  ],
+  [
+   "Ozgur Secilmis",
+   1853470
+  ],
+  [
+   "Tomer Daniel",
+   273239
+  ],
+  [
+   "Joel Dodds",
+   619429
+  ],
+  [
+   "Oscar Johansson",
+   698335
+  ],
+  [
+   "Oleksandr Zubov",
+   160075
+  ],
+  [
+   "Lander Bereciartua",
+   116696
+  ],
+  [
+   "Yigit Aksoy",
+   819512
+  ],
+  [
+   "Sheldon Mayer",
+   640289
+  ],
+  [
+   "Harrison Dobin",
+   718005
+  ],
+  [
+   "Jayakrishnan Nair",
+   504307
+  ],
+  [
+   "Don Nguyen",
+   1572172
+  ],
+  [
+   "Timothy Capretta",
+   1225513
+  ],
+  [
+   "Renan Meneguetti",
+   730291
+  ],
+  [
+   "David Kim",
+   467380
+  ],
+  [
+   "Karim Rebei",
+   725109
+  ],
+  [
+   "Samuel Taylor",
+   2284968
+  ],
+  [
+   "Andrei Nikonov",
+   535217
+  ],
+  [
+   "Alexander Haro",
+   292968
+  ],
+  [
+   "Brian Reinert",
+   605037
+  ],
+  [
+   "Katie Swift",
+   553303
+  ],
+  [
+   "Stephen Deutsch",
+   991477
+  ],
+  [
+   "Jett Schencker",
+   561390
+  ],
+  [
+   "Steven Sarmiento",
+   2121113
+  ],
+  [
+   "Christopher Lindh",
+   678503
+  ],
+  [
+   "Franck Kalfon",
+   742112
+  ],
+  [
+   "Raul Martinez",
+   930793
+  ],
+  [
+   "Bradley St. Vincent",
+   784679
+  ],
+  [
+   "Teemu Jaatinen",
+   551215
+  ],
+  [
+   "Michael Kinney",
+   199729
+  ],
+  [
+   "Mathijs Jonkers",
+   603012
+  ],
+  [
+   "Alan Sass",
+   2002233
+  ],
+  [
+   "Gregory Fabiao",
+   187191
+  ],
+  [
+   "Thomas Kearney",
+   671759
+  ],
+  [
+   "Krasimir Zdravkov Neychev",
+   448191
+  ],
+  [
+   "David Moskowitz",
+   372220
+  ],
+  [
+   "Kevin Killeen",
+   1130654
+  ],
+  [
+   "Hans Winzeler",
+   2160639
+  ],
+  [
+   "Costantino Russo",
+   318564
+  ],
+  [
+   "David Funkhouser",
+   1539723
+  ],
+  [
+   "Dayane Kotoviezy",
+   243720
+  ],
+  [
+   "Thomas Muhlocker",
+   1890506
+  ],
+  [
+   "Christopher George",
+   571009
+  ],
+  [
+   "Jordi Urlings",
+   236067
+  ],
+  [
+   "Franco Luca",
+   244060
+  ],
+  [
+   "Florian Langmann",
+   2252414
+  ],
+  [
+   "Anthony Piacquadio",
+   785200
+  ],
+  [
+   "Hugo Nazar",
+   395932
+  ],
+  [
+   "Mats Karlsson",
+   843793
+  ],
+  [
+   "Dimitrios Farmakoulis",
+   1185870
+  ],
+  [
+   "Daniel Iachan",
+   753492
+  ],
+  [
+   "Benjamin Sage",
+   137113
+  ],
+  [
+   "Aditya Agarwal",
+   2240974
+  ],
+  [
+   "Zhargal Tsydypov",
+   473577
+  ],
+  [
+   "Masaaki Kagawa",
+   1485057
+  ],
+  [
+   "Bruno Pega",
+   130203
+  ],
+  [
+   "Murad Akhundov",
+   1373548
+  ],
+  [
+   "Jonathan Krela",
+   514035
+  ],
+  [
+   "Jack Hu",
+   306585
+  ],
+  [
+   "Yue Hsiang",
+   445508
+  ],
+  [
+   "Shant Marashlian",
+   650687
+  ],
+  [
+   "Thomas Ross",
+   287555
+  ],
+  [
+   "Jens Lakemeier",
+   1303590
+  ],
+  [
+   "Hal Rotholz",
+   1822190
+  ],
+  [
+   "Soojo Kim",
+   388465
+  ],
+  [
+   "Edward Yam",
+   534629
+  ],
+  [
+   "Alexander Shelukhin",
+   2082368
+  ],
+  [
+   "Anton Ionel",
+   1926472
+  ],
+  [
+   "Max Weinberg",
+   649234
+  ],
+  [
+   "Liu Xiaohu",
+   524906
+  ],
+  [
+   "Gregory Baksic",
+   121454
+  ],
+  [
+   "Victor Simionato",
+   392185
+  ],
+  [
+   "Timothy Nuter",
+   440609
+  ],
+  [
+   "Rahul Byrraju",
+   1810885
+  ],
+  [
+   "Lin Jianwei",
+   311737
+  ],
+  [
+   "Jared Talarico",
+   454008
+  ],
+  [
+   "Leong Juns",
+   571056
+  ],
+  [
+   "Nikolas Stone",
+   663503
+  ],
+  [
+   "Luc Greenwood",
+   896900
+  ],
+  [
+   "Ben Sulsky",
+   1732683
+  ],
+  [
+   "Hun Wei Lee",
+   2386925
+  ],
+  [
+   "Antonio Buonanno",
+   2490706
+  ],
+  [
+   "Max Heinzelmann",
+   1840475
+  ],
+  [
+   "Diego Gomez",
+   452192
+  ],
+  [
+   "Hugo Rodilla",
+   165600
+  ],
+  [
+   "Krzysztof Stybaniewicz",
+   1425133
+  ],
+  [
+   "Esteban Maquillon",
+   176959
+  ],
+  [
+   "Hugo Lemaire",
+   1344001
+  ],
+  [
+   "Andreas Klatt",
+   1187097
+  ],
+  [
+   "Qiao Du",
+   833954
+  ],
+  [
+   "Paul Siddle",
+   537938
+  ],
+  [
+   "Kent Lundmark",
+   2323912
+  ],
+  [
+   "Glenn LaFaye",
+   1073011
+  ],
+  [
+   "Chris Dombrowski",
+   1696705
+  ],
+  [
+   "Adrian Boon Chye Chua",
+   828169
+  ],
+  [
+   "Grant Levy",
+   2063265
+  ],
+  [
+   "Mariano Martiradonna",
+   290115
+  ],
+  [
+   "Gareth Pepper",
+   840347
+  ],
+  [
+   "Joseph Khoury",
+   557403
+  ],
+  [
+   "Grzegorz Wyraz",
+   908068
+  ],
+  [
+   "Niclas Thumm",
+   1351433
+  ],
+  [
+   "Florian Loehnert",
+   886699
+  ],
+  [
+   "Andy Hwang",
+   1931875
+  ],
+  [
+   "Matthew Szymaszek",
+   628307
+  ],
+  [
+   "Takashi Ogura",
+   2048705
+  ],
+  [
+   "Sean Boyle",
+   606251
+  ],
+  [
+   "Ilan Boujenah",
+   1515987
+  ],
+  [
+   "Michael Banducci",
+   2000893
+  ],
+  [
+   "Salim Admon",
+   1713033
+  ],
+  [
+   "Erik Bystrom",
+   226422
+  ],
+  [
+   "Leonardo Rizzo",
+   1169772
+  ],
+  [
+   "Andrea Ricci",
+   1051355
+  ],
+  [
+   "Alan Zheng",
+   734969
+  ],
+  [
+   "Rudy Edenata",
+   1369204
+  ],
+  [
+   "Aage Ravn",
+   705864
+  ],
+  [
+   "Christopher King",
+   353224
+  ],
+  [
+   "Joseph Ozimok",
+   979478
+  ],
+  [
+   "Paul Zappulla",
+   1068524
+  ],
+  [
+   "Chad Power",
+   946684
+  ],
+  [
+   "William Pappaconstantinou",
+   2329333
+  ],
+  [
+   "Ilya Anatski",
+   1920960
+  ],
+  [
+   "Luke Martinelli",
+   2079710
+  ],
+  [
+   "Tom Alner",
+   1478036
+  ],
+  [
+   "Mindaugas Kriauciunas",
+   304272
+  ],
+  [
+   "Michael Egan",
+   854258
+  ],
+  [
+   "MJ Gonzales",
+   1140601
+  ],
+  [
+   "Charles Russell",
+   365727
+  ],
+  [
+   "Jules Dickerson",
+   2496786
+  ],
+  [
+   "Vitor Dzivielevski",
+   912127
+  ],
+  [
+   "Viacheslav Goryachev",
+   1464958
+  ],
+  [
+   "Mykhailo Ostash",
+   726757
+  ],
+  [
+   "Malo Latinois",
+   1170707
+  ],
+  [
+   "Jorge Gomez",
+   179872
+  ],
+  [
+   "Lee Nelson",
+   1728270
+  ],
+  [
+   "Bruce Buffer",
+   571762
+  ],
+  [
+   "Samad Razavi",
+   1864029
+  ],
+  [
+   "Grigorii Rodin",
+   366957
+  ],
+  [
+   "Ryan Fair",
+   941642
+  ],
+  [
+   "Jose Rodriguez Zurita",
+   422403
+  ],
+  [
+   "Axel Hallay",
+   2116275
+  ],
+  [
+   "Ryan Miller",
+   2225960
+  ],
+  [
+   "Omer Rotman",
+   797773
+  ],
+  [
+   "Dan Perper",
+   2113425
+  ],
+  [
+   "John Matsuda",
+   838005
+  ],
+  [
+   "Patrick Mahoney",
+   1945925
+  ],
+  [
+   "Dmitry Kuzmin",
+   274979
+  ],
+  [
+   "Jeremiah Williams",
+   1264636
+  ],
+  [
+   "Cory Wood",
+   366362
+  ],
+  [
+   "Raiden Kan",
+   441133
+  ],
+  [
+   "Michael Pesek",
+   632353
+  ],
+  [
+   "John Amato",
+   156971
+  ],
+  [
+   "Fabian Rolli",
+   1263856
+  ],
+  [
+   "Brandon Mitchell",
+   1554782
+  ],
+  [
+   "Martin Diaz",
+   256407
+  ],
+  [
+   "Kyriakos Papadopoulos",
+   1240968
+  ],
+  [
+   "Simon Lam",
+   2201125
+  ],
+  [
+   "Mario Puccini",
+   671867
+  ],
+  [
+   "Rhys Jones",
+   945368
+  ],
+  [
+   "Matthew Wood",
+   1230546
+  ],
+  [
+   "Tommy Chen",
+   1078297
+  ],
+  [
+   "Randy Lew",
+   1098601
+  ],
+  [
+   "Espen Solaas",
+   1110950
+  ],
+  [
+   "Robert Chorlian",
+   631622
+  ],
+  [
+   "Ryan Mandara",
+   2176801
+  ],
+  [
+   "Boris Kuzmanovic",
+   1137207
+  ],
+  [
+   "Tamer Kamel",
+   2189607
+  ],
+  [
+   "Fabio Colonese",
+   781363
+  ],
+  [
+   "Bruno Politano",
+   1402147
+  ],
+  [
+   "Vasili Firsau",
+   1491463
+  ],
+  [
+   "Tomas Ribeiro",
+   1759930
+  ],
+  [
+   "Hauke Heseding",
+   429977
+  ],
+  [
+   "Robin Berggren",
+   450781
+  ],
+  [
+   "Jeremy Dan",
+   1073285
+  ],
+  [
+   "Charlotte Godwin",
+   711264
+  ],
+  [
+   "Urmo Velvelt",
+   1550557
+  ],
+  [
+   "Rasmus Agerskov Larsen",
+   508792
+  ],
+  [
+   "Wang Qiang",
+   748593
+  ],
+  [
+   "Denis Timofeev",
+   764346
+  ],
+  [
+   "Jacques Zaicik",
+   549705
+  ],
+  [
+   "Vitaliy Rizhkov",
+   953023
+  ],
+  [
+   "Joe Zou",
+   1032000
+  ],
+  [
+   "Peter Chien",
+   1909825
+  ],
+  [
+   "Maximilian Klostermeier",
+   788067
+  ],
+  [
+   "Zhewen Hu",
+   1620594
+  ],
+  [
+   "Viktor Rau",
+   600000
+  ],
+  [
+   "Jinlong Hu",
+   1786933
+  ],
+  [
+   "Mario Sanchez",
+   258881
+  ],
+  [
+   "Gregory Brown",
+   705594
+  ],
+  [
+   "Wu Jun Hao",
+   564270
+  ],
+  [
+   "Phillip Nagy",
+   1573737
+  ],
+  [
+   "Gjergj Sinishtaj",
+   539646
+  ],
+  [
+   "Sindre Hansen",
+   190747
+  ],
+  [
+   "Tjenno Eskes",
+   270988
+  ],
+  [
+   "Ricardo Caridade",
+   682260
+  ],
+  [
+   "Jamie Shaevel",
+   1902127
+  ],
+  [
+   "Jorma Nuutinen",
+   1133967
+  ],
+  [
+   "Chen Wang",
+   288909
+  ],
+  [
+   "Zhong Wang",
+   408502
+  ],
+  [
+   "Andrei Razov",
+   173150
+  ],
+  [
+   "Javed Abrahams",
+   1017996
+  ],
+  [
+   "Peter Tran",
+   592028
+  ],
+  [
+   "Demetrius Campbell",
+   967019
+  ],
+  [
+   "Saar Wilf",
+   1735890
+  ],
+  [
+   "Xiao Wu",
+   415562
+  ],
+  [
+   "Mariusz Golinski",
+   1141803
+  ],
+  [
+   "Antonio Gonzalez",
+   225851
+  ],
+  [
+   "Mathieu Meglio",
+   918747
+  ],
+  [
+   "Allen Carter",
+   1653454
+  ],
+  [
+   "Miltiadis Kyriakides",
+   1318950
+  ],
+  [
+   "Viatcheslav Ortynskiy",
+   1051224
+  ],
+  [
+   "Jose Criado",
+   1143396
+  ],
+  [
+   "Zheyu Weng",
+   428830
+  ],
+  [
+   "Alexander Venovski",
+   1236364
+  ],
+  [
+   "Naji Tannoury",
+   336574
+  ],
+  [
+   "Keith Gipson",
+   611859
+  ],
+  [
+   "Daiki Shingae",
+   673811
+  ],
+  [
+   "Sami El-Dein",
+   180956
+  ],
+  [
+   "Xinjing Li",
+   192242
+  ],
+  [
+   "Meng La",
+   958026
+  ],
+  [
+   "Patrick Bruel",
+   1608102
+  ],
+  [
+   "Horace Wei",
+   680000
+  ],
+  [
+   "Straton Wilhelm",
+   304940
+  ],
+  [
+   "Christopher Greaves",
+   592878
+  ],
+  [
+   "Jakov Nesterov",
+   141187
+  ],
+  [
+   "Jason Lester",
+   2310612
+  ],
+  [
+   "John O'Shea",
+   1374731
+  ],
+  [
+   "Thomas Sarra",
+   443375
+  ],
+  [
+   "Scott Mahin",
+   374065
+  ],
+  [
+   "Blake Eastman",
+   198047
+  ],
+  [
+   "Erik Bakker",
+   730672
+  ],
+  [
+   "Arne Ruge",
+   372201
+  ],
+  [
+   "Lukas van Eeden",
+   1133310
+  ],
+  [
+   "Ricardo Rocha",
+   543331
+  ],
+  [
+   "Elizabeth Chen",
+   672500
+  ],
+  [
+   "Ryan Rapaski",
+   217641
+  ],
+  [
+   "Fabian Bernhauser",
+   1584370
+  ],
+  [
+   "Vasil Medarov",
+   853738
+  ],
+  [
+   "Herbert Montalbano",
+   763375
+  ],
+  [
+   "Jerome Huge",
+   364446
+  ],
+  [
+   "Leo McClean",
+   631660
+  ],
+  [
+   "Debbie Lee",
+   241908
+  ],
+  [
+   "Kyle Carlston",
+   1205353
+  ],
+  [
+   "Alan Schein",
+   1849757
+  ],
+  [
+   "Gabe Kaplan",
+   1413061
+  ],
+  [
+   "Trung Nguyen",
+   1948554
+  ],
+  [
+   "Amir Mozaffarian",
+   634104
+  ],
+  [
+   "Monika Hrabec",
+   885238
+  ],
+  [
+   "Vadim Zakharyan",
+   542496
+  ],
+  [
+   "Mauricio Salazar Sanchez",
+   1763849
+  ],
+  [
+   "Daniel Smuskovics",
+   443505
+  ],
+  [
+   "Shyam Srinivasan",
+   1231259
+  ],
+  [
+   "Raul Hernandez",
+   284137
+  ],
+  [
+   "Christine Do",
+   1407335
+  ],
+  [
+   "George Rakitzis",
+   539156
+  ],
+  [
+   "Clyde Tjauw Foe",
+   719807
+  ],
+  [
+   "Anthony Marsico",
+   764391
+  ],
+  [
+   "Abraham Korotki",
+   1917109
+  ],
+  [
+   "Dejan Boskovic",
+   1219178
+  ],
+  [
+   "Cheng Hu",
+   1137753
+  ],
+  [
+   "Najeem Ajez",
+   2353907
+  ],
+  [
+   "Demetrio Caminita",
+   582454
+  ],
+  [
+   "Wayne Boich",
+   515435
+  ],
+  [
+   "Adam Coats",
+   429787
+  ],
+  [
+   "Marko Neumann",
+   1864230
+  ],
+  [
+   "Carla Sabini",
+   674896
+  ],
+  [
+   "Matthew Kramer",
+   760732
+  ],
+  [
+   "Umberto Ruggeri",
+   2106260
+  ],
+  [
+   "Kabeelan Rajamurthy",
+   450960
+  ],
+  [
+   "Robert Burlacu",
+   1041375
+  ],
+  [
+   "Zhapar Sultanov",
+   256317
+  ],
+  [
+   "John Kincaid",
+   2128213
+  ],
+  [
+   "Jussi Nevanlinna",
+   2450579
+  ],
+  [
+   "Eric Salazar",
+   1913982
+  ],
+  [
+   "Artem Babakhanyan",
+   537387
+  ],
+  [
+   "Thanisorn Saelor",
+   1012662
+  ],
+  [
+   "Paul Leckey",
+   846696
+  ],
+  [
+   "Cheng Zhao",
+   637198
+  ],
+  [
+   "Johan Schultz-Pedersen",
+   1517826
+  ],
+  [
+   "Bruno Kawauti",
+   628483
+  ],
+  [
+   "Kinesh Pather",
+   606800
+  ],
+  [
+   "Cristian Egues",
+   108858
+  ],
+  [
+   "Steve Buell",
+   1765927
+  ],
+  [
+   "Alessandro Longobardi",
+   651416
+  ],
+  [
+   "Matthias Gude",
+   241898
+  ],
+  [
+   "Z Stein",
+   847128
+  ],
+  [
+   "Morten Hvam",
+   755730
+  ],
+  [
+   "Alfred Atamian",
+   339572
+  ],
+  [
+   "Francisco Correia",
+   1540655
+  ],
+  [
+   "Shaun Davis",
+   629694
+  ],
+  [
+   "Daniel Moran",
+   376854
+  ],
+  [
+   "Vyacheslav Igin",
+   361904
+  ],
+  [
+   "Fabio Freitas",
+   401043
+  ],
+  [
+   "Carlo van Ravenswoud",
+   1025717
+  ],
+  [
+   "Randy Dorfman",
+   1435857
+  ],
+  [
+   "Anatoly Nikitin",
+   2128600
+  ],
+  [
+   "Greg Jensen",
+   2148324
+  ],
+  [
+   "Carmino Argiero",
+   409204
+  ],
+  [
+   "Lev Margolin",
+   396765
+  ],
+  [
+   "Adam Bilzerian",
+   877687
+  ],
+  [
+   "Christopher Fraser",
+   332139
+  ],
+  [
+   "Bryan Paris",
+   1189788
+  ],
+  [
+   "Kenneth Fishman",
+   1190267
+  ],
+  [
+   "Pedro Lopes",
+   177180
+  ],
+  [
+   "Antonios Paschalidis",
+   462760
+  ],
+  [
+   "Ruslan Khadartcev",
+   697142
+  ],
+  [
+   "Ky Nguyen",
+   1563931
+  ],
+  [
+   "Aaron Katz",
+   1823485
+  ],
+  [
+   "Michael Kamran",
+   2447171
+  ],
+  [
+   "Matthew Costanzo",
+   623578
+  ],
+  [
+   "Drake Kemper",
+   705139
+  ],
+  [
+   "Gautam Dhingra",
+   900758
+  ],
+  [
+   "Lasse Frost",
+   852686
+  ],
+  [
+   "Adrien Delmas",
+   1510829
+  ],
+  [
+   "Ilios Kamatakis",
+   171713
+  ],
+  [
+   "Stephen Malone",
+   223282
+  ],
+  [
+   "Aaron Lim",
+   2240513
+  ],
+  [
+   "Timothy Burt",
+   1366731
+  ],
+  [
+   "Justin Steinbrenner",
+   1435312
+  ],
+  [
+   "Enrico Coppola",
+   1216659
+  ],
+  [
+   "Lorenzo Arduini",
+   675570
+  ],
+  [
+   "Anthony Marquez",
+   1974465
+  ],
+  [
+   "Ville Mattila",
+   857217
+  ],
+  [
+   "Giuseppe Calio",
+   576992
+  ],
+  [
+   "Joe Hindry",
+   1641394
+  ],
+  [
+   "Rodger Johnson",
+   2064512
+  ],
+  [
+   "Wouter Beumers",
+   148129
+  ],
+  [
+   "Tony Guglietti",
+   322378
+  ],
+  [
+   "Tore Lukashaugen",
+   489574
+  ],
+  [
+   "Roman Emelyanov",
+   1617638
+  ],
+  [
+   "Bernard Larabi",
+   1340129
+  ],
+  [
+   "Joao Nogueira",
+   165900
+  ],
+  [
+   "Petr Knopp",
+   242684
+  ],
+  [
+   "Gleb Tremzin",
+   1861786
+  ],
+  [
+   "Jason Burt",
+   526547
+  ],
+  [
+   "Alexander Timoshenko",
+   951379
+  ],
+  [
+   "Matthew Su",
+   991123
+  ],
+  [
+   "Ben Grise",
+   859271
+  ],
+  [
+   "Manh Nguyen",
+   1810473
+  ],
+  [
+   "Kees van Brugge",
+   534007
+  ],
+  [
+   "Jean Ferreira",
+   709755
+  ],
+  [
+   "Arkadi Onikoul",
+   1155935
+  ],
+  [
+   "Ya Liu",
+   507969
+  ],
+  [
+   "Sean Ripp",
+   299092
+  ],
+  [
+   "Jacob Powers",
+   1246157
+  ],
+  [
+   "Ilija Savevski",
+   1298871
+  ],
+  [
+   "Samuel Wagner",
+   168789
+  ],
+  [
+   "Vincent Lam",
+   673787
+  ],
+  [
+   "Sami Bechahed",
+   2052144
+  ],
+  [
+   "Brian Hawkins",
+   987047
+  ],
+  [
+   "Mark Buckley",
+   861354
+  ],
+  [
+   "Bin Duan",
+   2023588
+  ],
+  [
+   "Nitis Udornpim",
+   1971051
+  ],
+  [
+   "Jaroslaw Sikora",
+   1113430
+  ],
+  [
+   "Alexandre Brivot",
+   343882
+  ],
+  [
+   "Kitson Kho",
+   830687
+  ],
+  [
+   "Roussos Koliakoudakis",
+   1137174
+  ],
+  [
+   "Perry Friedman",
+   1133070
+  ],
+  [
+   "Andrew Porter",
+   1628962
+  ],
+  [
+   "Ezequiel Waigel",
+   2427132
+  ],
+  [
+   "Konstantin Beylin",
+   637575
+  ],
+  [
+   "Dongwoo Ko",
+   476099
+  ],
+  [
+   "Jung Woo",
+   315617
+  ],
+  [
+   "Pavel Veksler",
+   1008363
+  ],
+  [
+   "Casey Hatmaker",
+   1925869
+  ],
+  [
+   "Francois Pirault",
+   687898
+  ],
+  [
+   "Hao Huang",
+   293405
+  ],
+  [
+   "Pablo Gordillo Caballero",
+   687634
+  ],
+  [
+   "Josh Hutchins",
+   925846
+  ],
+  [
+   "Simon Pedersen",
+   557646
+  ],
+  [
+   "Mark Ioli",
+   2068460
+  ],
+  [
+   "Oleg Vasylchenko",
+   1503470
+  ],
+  [
+   "Quoc Mai",
+   321260
+  ],
+  [
+   "Leon Yanovsky",
+   618341
+  ],
+  [
+   "Benjamin Buhr",
+   280835
+  ],
+  [
+   "Craig McCorkell",
+   2397484
+  ],
+  [
+   "Affif Prado",
+   498989
+  ],
+  [
+   "Christian Nilles",
+   616912
+  ],
+  [
+   "Kenny Shih",
+   945121
+  ],
+  [
+   "Daniel Lee",
+   1086177
+  ],
+  [
+   "Tanupat Punjarojanakul",
+   1634675
+  ],
+  [
+   "Craig Timmis",
+   395349
+  ],
+  [
+   "Juan Martin Pastor",
+   548170
+  ],
+  [
+   "Jonathan Spinks",
+   920535
+  ],
+  [
+   "Victor Yugay",
+   133815
+  ],
+  [
+   "Jordan Glazer",
+   1155394
+  ],
+  [
+   "Andreas Wiese",
+   372901
+  ],
+  [
+   "Richard Seymour",
+   1419257
+  ],
+  [
+   "Margareta Morris",
+   341294
+  ],
+  [
+   "Michael Shklover",
+   569828
+  ],
+  [
+   "Pat Mahoney",
+   113208
+  ],
+  [
+   "Shashank Rathi",
+   355664
+  ],
+  [
+   "Sofoklis Palekykthritis",
+   104520
+  ],
+  [
+   "Ben Farrell",
+   1340069
+  ],
+  [
+   "Koray Korkmaz",
+   1268341
+  ],
+  [
+   "Li Tong",
+   260605
+  ],
+  [
+   "Tom Heung",
+   2087688
+  ],
+  [
+   "Saman Nakhjavani",
+   548397
+  ],
+  [
+   "Khac-Trung Tran",
+   857794
+  ],
+  [
+   "Ivo Donev",
+   1489538
+  ],
+  [
+   "Mark Mounsey",
+   777890
+  ],
+  [
+   "Arthur Pro",
+   520069
+  ],
+  [
+   "Mikael Thuritz",
+   2175703
+  ],
+  [
+   "Hing Yang Chow",
+   1686570
+  ],
+  [
+   "Philippe Souki",
+   2146584
+  ],
+  [
+   "Kasparas Klezys",
+   1881324
+  ],
+  [
+   "Leandro Zavodini",
+   1349698
+  ],
+  [
+   "Chad Wassmuth",
+   1160200
+  ],
+  [
+   "Eduardo Silva",
+   918655
+  ],
+  [
+   "Robert Zlatkiss",
+   199036
+  ],
+  [
+   "Ben Lai",
+   465021
+  ],
+  [
+   "Matthew Sabia",
+   1538507
+  ],
+  [
+   "Adria Dalmau",
+   637284
+  ],
+  [
+   "Pedro Madeira",
+   842731
+  ],
+  [
+   "Tommy Kim",
+   168500
+  ],
+  [
+   "Juan Dominguez",
+   548692
+  ],
+  [
+   "Giulio Spampinato",
+   280750
+  ],
+  [
+   "Ron West",
+   281482
+  ],
+  [
+   "Benjamin Millian",
+   167785
+  ],
+  [
+   "Tyler Moncek",
+   413819
+  ],
+  [
+   "Stanislav Barshak",
+   1400335
+  ],
+  [
+   "Matt Belcher",
+   1133026
+  ],
+  [
+   "Robert Mantin",
+   312782
+  ],
+  [
+   "Joshua Wang",
+   709338
+  ],
+  [
+   "Akihiro Konishi",
+   2376513
+  ],
+  [
+   "Michael Rossi",
+   369681
+  ],
+  [
+   "Ming Xi",
+   594379
+  ],
+  [
+   "Frank Crivello",
+   1097932
+  ],
+  [
+   "Travis Endersby",
+   1319352
+  ],
+  [
+   "Furkat Rakhimov",
+   2357066
+  ],
+  [
+   "Oleksii Mezhenkov",
+   501959
+  ],
+  [
+   "Warwick Mirzikinian",
+   1391312
+  ],
+  [
+   "Fabrizio Cataldi",
+   592967
+  ],
+  [
+   "Leandro Bustillo",
+   280315
+  ],
+  [
+   "Billy Wragg",
+   125400
+  ],
+  [
+   "Jared Hamby",
+   2508314
+  ],
+  [
+   "Thomas Stocker",
+   220250
+  ],
+  [
+   "Manuel Bevand",
+   709233
+  ],
+  [
+   "Armin Ghojehvand",
+   860893
+  ],
+  [
+   "Zdravko Duvnjak",
+   203645
+  ],
+  [
+   "Georgiy Klenin",
+   975688
+  ],
+  [
+   "Stephen Kehoe",
+   1537762
+  ],
+  [
+   "Jerome Moreau",
+   146411
+  ],
+  [
+   "Matthew Davenport",
+   2191540
+  ],
+  [
+   "Oscar Brodkin",
+   203000
+  ],
+  [
+   "Anson Ewe",
+   2075707
+  ],
+  [
+   "Firas Sadou",
+   465035
+  ],
+  [
+   "Roberto Gomez",
+   174710
+  ],
+  [
+   "Andrii Novak",
+   1022759
+  ],
+  [
+   "Darryl Ronconi",
+   2459096
+  ],
+  [
+   "Jean-Pascal Savard",
+   1706707
+  ],
+  [
+   "Giia Iakobishvili",
+   435923
+  ],
+  [
+   "Bjorn Li",
+   389021
+  ],
+  [
+   "William Pilossoph",
+   1339292
+  ],
+  [
+   "Richard Dubini",
+   1913262
+  ],
+  [
+   "Elvyn Bello Santos",
+   1989544
+  ],
+  [
+   "Tay Nguyen",
+   318106
+  ],
+  [
+   "Yoon Kang",
+   823575
+  ],
+  [
+   "Bobby Suer",
+   2174357
+  ],
+  [
+   "Julien Claudepierre",
+   379793
+  ],
+  [
+   "Anthony Hnatow",
+   190952
+  ],
+  [
+   "Francisco Neto",
+   722106
+  ],
+  [
+   "Eugene Golubchik",
+   491479
+  ],
+  [
+   "Hao Tian",
+   1086689
+  ],
+  [
+   "Nan Hong",
+   968532
+  ],
+  [
+   "Hannes Speiser",
+   445224
+  ],
+  [
+   "Aram Sargsyan",
+   1444604
+  ],
+  [
+   "Erik Nordstrand",
+   517316
+  ],
+  [
+   "Stanley Tang",
+   1985038
+  ],
+  [
+   "Kyna England",
+   1197682
+  ],
+  [
+   "Guillaume Diaz",
+   1508652
+  ],
+  [
+   "Vasile Buboi",
+   672543
+  ],
+  [
+   "Ka Wong",
+   445615
+  ],
+  [
+   "Konstantin Pogodin",
+   301832
+  ],
+  [
+   "Nino Marotta",
+   744692
+  ],
+  [
+   "Numit Agrawal",
+   441939
+  ],
+  [
+   "Tomasz Kozub",
+   1150585
+  ],
+  [
+   "Leonardo Drago",
+   1759291
+  ],
+  [
+   "Xueying Zhao",
+   484220
+  ],
+  [
+   "Marty Mathis",
+   763452
+  ],
+  [
+   "Bassel Alanaz",
+   226901
+  ],
+  [
+   "Moshe Refaelowitz",
+   1314263
+  ],
+  [
+   "Bjorn Wiesler",
+   266458
+  ],
+  [
+   "Ashkan Fattahi",
+   743084
+  ],
+  [
+   "Jan Sjavik",
+   1489038
+  ],
+  [
+   "Ricky Vikas",
+   312491
+  ],
+  [
+   "Viktor Wessman",
+   267798
+  ],
+  [
+   "Denys Drobyna",
+   421763
+  ],
+  [
+   "Raul Martinez Gallego",
+   503918
+  ],
+  [
+   "Olivier Ferrero",
+   317895
+  ],
+  [
+   "Andreas Torbergsen",
+   773725
+  ],
+  [
+   "Mack Lee",
+   1418953
+  ],
+  [
+   "Matt Hyman",
+   1962822
+  ],
+  [
+   "Bruno Jais",
+   469404
+  ],
+  [
+   "Chongxian Yang",
+   2329268
+  ],
+  [
+   "Matt Widdoes",
+   412021
+  ],
+  [
+   "Pascal Theodosiadis",
+   326597
+  ],
+  [
+   "Aditya Sadhu",
+   368527
+  ],
+  [
+   "Qiang Lin",
+   263640
+  ],
+  [
+   "Zhao Hongjun",
+   1045119
+  ],
+  [
+   "Axel Bayout",
+   1037693
+  ],
+  [
+   "Marcin Chmielewski",
+   922051
+  ],
+  [
+   "Jeremy Wien",
+   1806222
+  ],
+  [
+   "Xin Fan",
+   592537
+  ],
+  [
+   "Joshua Mcswiney",
+   1035927
+  ],
+  [
+   "Timothy Cramer",
+   1357327
+  ],
+  [
+   "Severin Schlesser",
+   703050
+  ],
+  [
+   "Kyle Cheong",
+   392204
+  ],
+  [
+   "Julien Perouse",
+   874116
+  ],
+  [
+   "Ekrem Bozkurt",
+   1452918
+  ],
+  [
+   "Lucas Vandenbelt",
+   473855
+  ],
+  [
+   "Nicolas Vayssieres",
+   1337134
+  ],
+  [
+   "Ihor Shkliaruk",
+   186600
+  ],
+  [
+   "Ming Liu",
+   1706461
+  ],
+  [
+   "Minh Quang Nguyen",
+   244013
+  ],
+  [
+   "Kao Saechao",
+   2062590
+  ],
+  [
+   "Ralph Wong",
+   1352669
+  ],
+  [
+   "Abe Mosseri",
+   2246014
+  ],
+  [
+   "Kaoru Kishimoto",
+   590071
+  ],
+  [
+   "Bojan Gledovic",
+   300140
+  ],
+  [
+   "Qiang Liu",
+   147590
+  ],
+  [
+   "Paul Balzano",
+   2328542
+  ],
+  [
+   "Alex Difelice",
+   1124241
+  ],
+  [
+   "Wellington Guedes",
+   391831
+  ],
+  [
+   "Franco Cantarella",
+   271754
+  ],
+  [
+   "Ryan Julius",
+   1186851
+  ],
+  [
+   "Emil Patel",
+   1076128
+  ],
+  [
+   "Peng Shan",
+   546883
+  ],
+  [
+   "Bryan Huang",
+   491194
+  ],
+  [
+   "Stefan Lehner",
+   1687957
+  ],
+  [
+   "Emin Bora Kurtulus",
+   945745
+  ],
+  [
+   "Vasu Amarapu",
+   699901
+  ],
+  [
+   "Michael Niwinski",
+   1053778
+  ],
+  [
+   "Askar Bekbayev",
+   285283
+  ],
+  [
+   "Iago Botelho",
+   1467442
+  ],
+  [
+   "David Pelosi",
+   362712
+  ],
+  [
+   "Dong Cheng",
+   179457
+  ],
+  [
+   "Frankie Rivera",
+   142428
+  ],
+  [
+   "Zuo Wang",
+   1499607
+  ],
+  [
+   "Sergio Di Pego",
+   273867
+  ],
+  [
+   "Nissim Vaknin",
+   338494
+  ],
+  [
+   "Elias Harala",
+   730261
+  ],
+  [
+   "Marc Foggin",
+   1975784
+  ],
+  [
+   "Richard Fullerton",
+   1213991
+  ],
+  [
+   "Linglin Zeng",
+   1464934
+  ],
+  [
+   "Jonah Labranche",
+   2296454
+  ],
+  [
+   "Yaqi Sun",
+   210295
+  ],
+  [
+   "Allen Pock",
+   476298
+  ],
+  [
+   "Keith Carter",
+   561853
+  ],
+  [
+   "Joseph Leung",
+   321950
+  ],
+  [
+   "Siegfried Kapeller",
+   234009
+  ],
+  [
+   "Albert Paik",
+   352463
+  ],
+  [
+   "Craig Bergeron",
+   1093486
+  ],
+  [
+   "Lamar Wilkinson",
+   1302524
+  ],
+  [
+   "Anuj Agarwal",
+   2197060
+  ],
+  [
+   "Calvin Tan",
+   328476
+  ],
+  [
+   "Bin Leng",
+   298111
+  ],
+  [
+   "Jeff Sluzinski",
+   1444854
+  ],
+  [
+   "Henry Wang",
+   410137
+  ],
+  [
+   "Ekrem Sanioglu",
+   732502
+  ],
+  [
+   "David Gonzalez",
+   617761
+  ],
+  [
+   "Robert Wells",
+   1348501
+  ],
+  [
+   "Daniel Idema",
+   2491898
+  ],
+  [
+   "Harvey Jackson",
+   604233
+  ],
+  [
+   "Bengt Sonnert",
+   1564878
+  ],
+  [
+   "Ezra Abu Gazal",
+   429693
+  ],
+  [
+   "Nikolay Prokhorskiy",
+   1433324
+  ],
+  [
+   "Brian Kaufman",
+   1275727
+  ],
+  [
+   "Laurynas Levinskas",
+   2449715
+  ],
+  [
+   "Roman Valerstein",
+   1479126
+  ],
+  [
+   "Qiang Xu",
+   1597133
+  ],
+  [
+   "David MacDonald",
+   543607
+  ],
+  [
+   "Brad Albrinck",
+   2339504
+  ],
+  [
+   "Giacomo Fundaro",
+   1237795
+  ],
+  [
+   "Tu Tran",
+   515379
+  ],
+  [
+   "Elisabeth Hille",
+   619965
+  ],
+  [
+   "Richard Tuhrim",
+   1002503
+  ],
+  [
+   "Jen Chun Chiu",
+   194570
+  ],
+  [
+   "Gabriel Moura",
+   1144230
+  ],
+  [
+   "Yi Sha Chen",
+   270010
+  ],
+  [
+   "William Jennings",
+   1348991
+  ],
+  [
+   "Charles Sinn",
+   264417
+  ],
+  [
+   "Ming Dai",
+   258972
+  ],
+  [
+   "Nicolau Villa-Lobos",
+   1190291
+  ],
+  [
+   "Jerry Robinson",
+   1557576
+  ],
+  [
+   "Huu Nguyen",
+   2043017
+  ],
+  [
+   "Hasan Onay",
+   559561
+  ],
+  [
+   "John Shipley",
+   1149369
+  ],
+  [
+   "Percy Mahatan",
+   415988
+  ],
+  [
+   "David Balkin",
+   369026
+  ],
+  [
+   "Mario Boos",
+   1424329
+  ],
+  [
+   "John Hinds",
+   668451
+  ],
+  [
+   "Amit Ben Yacov",
+   1241495
+  ],
+  [
+   "Raul Lozano",
+   330278
+  ],
+  [
+   "Jason Les",
+   1627493
+  ],
+  [
+   "Ali Shahni",
+   954813
+  ],
+  [
+   "Michael Krasienko",
+   757907
+  ],
+  [
+   "Aaron Ogus",
+   416032
+  ],
+  [
+   "Lee Hwan",
+   912791
+  ],
+  [
+   "Enio Bozzano",
+   776892
+  ],
+  [
+   "Scott Vener",
+   864868
+  ],
+  [
+   "Gavin Cochrane",
+   2160325
+  ],
+  [
+   "Jordan Siegel",
+   1553480
+  ],
+  [
+   "Antoine Vranken",
+   1553464
+  ],
+  [
+   "Michele Di Lauro",
+   672231
+  ],
+  [
+   "Antonio Lievano",
+   576043
+  ],
+  [
+   "Martinsh Seilis",
+   146936
+  ],
+  [
+   "Robert Salaburu",
+   1834734
+  ],
+  [
+   "Lion Yiming Lee",
+   202765
+  ],
+  [
+   "Nobuaki Sasaki",
+   388580
+  ],
+  [
+   "Jeffrey Farnes",
+   2323722
+  ],
+  [
+   "Lin Meng-Ling",
+   712000
+  ],
+  [
+   "Paul-Adrian Covaciu",
+   1092033
+  ],
+  [
+   "Giuseppe Iadisernia",
+   2159865
+  ],
+  [
+   "Steven Veneziano",
+   844344
+  ],
+  [
+   "Benjamin Chalot",
+   1610742
+  ],
+  [
+   "Bjarke Hansen",
+   194882
+  ],
+  [
+   "Canay Ekmen",
+   112721
+  ],
+  [
+   "Umang Dattani",
+   918919
+  ],
+  [
+   "Pierre-Paul Paulin",
+   689274
+  ],
+  [
+   "Yunpeng Bai",
+   395945
+  ],
+  [
+   "Tracy Nguyen",
+   311467
+  ],
+  [
+   "Christian Pham",
+   916687
+  ],
+  [
+   "Michele Tocci",
+   1041465
+  ],
+  [
+   "Harley Stoffmaker",
+   301217
+  ],
+  [
+   "Gabriel Costa",
+   544047
+  ],
+  [
+   "Leo Worthington-Leese",
+   2215483
+  ],
+  [
+   "Aleksandr Isachenko",
+   207965
+  ],
+  [
+   "Josh Ray",
+   113607
+  ],
+  [
+   "Dimitrios Gkatzas",
+   1247731
+  ],
+  [
+   "Sergei Nesterenko",
+   918668
+  ],
+  [
+   "Michael Gentili",
+   846206
+  ],
+  [
+   "Gustavo Jimenez",
+   1546872
+  ],
+  [
+   "Neng Lee",
+   441606
+  ],
+  [
+   "Dmitry Vitkind",
+   1825398
+  ],
+  [
+   "Philip Chiu",
+   785445
+  ],
+  [
+   "Ido Ashkenazi",
+   1191866
+  ],
+  [
+   "Jonathan Willis",
+   444624
+  ],
+  [
+   "Nadya Magnus",
+   2280717
+  ],
+  [
+   "Sebastian Toro Henao",
+   1878912
+  ],
+  [
+   "Ali Abdulzahra",
+   2019258
+  ],
+  [
+   "Eric Rodawig",
+   1170694
+  ],
+  [
+   "Christopher Barton",
+   902801
+  ],
+  [
+   "Daniel Triana",
+   392071
+  ],
+  [
+   "Kevin Iacofano",
+   1583631
+  ],
+  [
+   "Wesley Fei",
+   783973
+  ],
+  [
+   "Xiong Chen",
+   237076
+  ],
+  [
+   "Levon Khachatryan",
+   1661170
+  ],
+  [
+   "Tal Avivi",
+   334798
+  ],
+  [
+   "Ken Tong",
+   1572046
+  ],
+  [
+   "Rong Long",
+   295450
+  ],
+  [
+   "Jordan Fisch",
+   365271
+  ],
+  [
+   "Manuel Zapf",
+   786341
+  ],
+  [
+   "Thair Kallabat",
+   215326
+  ],
+  [
+   "Firas Kashat",
+   209606
+  ],
+  [
+   "Yilong Wang",
+   1756574
+  ],
+  [
+   "Jamie Robbins",
+   1381068
+  ],
+  [
+   "Paul Fischill",
+   166939
+  ],
+  [
+   "Ricardo Ibanez",
+   185271
+  ],
+  [
+   "Kyle Merron",
+   690330
+  ],
+  [
+   "Evagoras Evagorou",
+   1151389
+  ],
+  [
+   "Jason Tompkins",
+   788275
+  ],
+  [
+   "Efthymia Litsou",
+   381231
+  ],
+  [
+   "Jose Gonzalez",
+   1174468
+  ],
+  [
+   "Gabriel Souza",
+   134826
+  ],
+  [
+   "Ryan Phan",
+   1681160
+  ],
+  [
+   "Samuel Gagnon",
+   1146537
+  ],
+  [
+   "Paulo Pinto",
+   358399
+  ],
+  [
+   "Georgios Karakousis",
+   1482437
+  ],
+  [
+   "Andreas Chalkiadakis",
+   637645
+  ],
+  [
+   "Gilles Bernies",
+   397622
+  ],
+  [
+   "Joshua Payne",
+   687289
+  ],
+  [
+   "Jonathan Neckar",
+   403649
+  ],
+  [
+   "Christopher Bibb",
+   312634
+  ],
+  [
+   "Kristijonas Andrulis",
+   1527859
+  ],
+  [
+   "Pedro Oliveira",
+   421503
+  ],
+  [
+   "Tom Hu",
+   567629
+  ],
+  [
+   "Noah Bronstein",
+   2147067
+  ],
+  [
+   "Steven Kelly",
+   1530685
+  ],
+  [
+   "Hyun Kim",
+   168822
+  ],
+  [
+   "Conrad Simpson",
+   765817
+  ],
+  [
+   "Mikhail Yakovlev",
+   296909
+  ],
+  [
+   "Gyeong Byeong Lee",
+   600971
+  ],
+  [
+   "Jimmy Setna",
+   1088241
+  ],
+  [
+   "Song Xue",
+   207914
+  ],
+  [
+   "Sean Berrios",
+   790355
+  ],
+  [
+   "Scott Wellenbach",
+   1475726
+  ],
+  [
+   "Yifu He",
+   1985264
+  ],
+  [
+   "Micah Smith",
+   591903
+  ],
+  [
+   "Markus Ross",
+   292155
+  ],
+  [
+   "Daniel Santoro",
+   1042470
+  ],
+  [
+   "Yassin Mahmoud",
+   337800
+  ],
+  [
+   "Mykhailo Lendel",
+   1453165
+  ],
+  [
+   "Brian Kamphorst",
+   437410
+  ],
+  [
+   "Nikolay Bibov",
+   778534
+  ],
+  [
+   "Magnus Karlsson",
+   643550
+  ],
+  [
+   "Fabrice Bigot",
+   1913010
+  ],
+  [
+   "Atanas Kavrakov",
+   1474882
+  ],
+  [
+   "Scott Ball",
+   2021091
+  ],
+  [
+   "John Parker",
+   357572
+  ],
+  [
+   "Elias Suhonen",
+   1042374
+  ],
+  [
+   "Pang Feng",
+   356240
+  ],
+  [
+   "Janessa Kan",
+   232700
+  ],
+  [
+   "Yat Wai Cheng",
+   650899
+  ],
+  [
+   "Aidan Tam",
+   522249
+  ],
+  [
+   "Dmitry Nemirovsky",
+   404524
+  ],
+  [
+   "Javier Fernandez",
+   534933
+  ],
+  [
+   "Predrag Lekovic",
+   506977
+  ],
+  [
+   "Kazu Oshima",
+   433255
+  ],
+  [
+   "Louis Salter",
+   1528590
+  ],
+  [
+   "Valerie Novak",
+   597348
+  ],
+  [
+   "Philippe Ktorza",
+   1731548
+  ],
+  [
+   "Ragnar Toompere",
+   297326
+  ],
+  [
+   "Thi Nguyen",
+   686516
+  ],
+  [
+   "Nicolas Levi",
+   1810963
+  ],
+  [
+   "Hikaru Hishinuma",
+   308961
+  ],
+  [
+   "Charlie Chiu",
+   579439
+  ],
+  [
+   "Nang Quang Nguyen",
+   1005652
+  ],
+  [
+   "Beau Winn",
+   526524
+  ],
+  [
+   "Alexander Trevallion",
+   987190
+  ],
+  [
+   "Tyler Rueger",
+   2088215
+  ],
+  [
+   "Yuki Ko",
+   449091
+  ],
+  [
+   "Rodrigo Caprioli",
+   1018337
+  ],
+  [
+   "Ken Demlakian",
+   907912
+  ],
+  [
+   "Andrei Spataru",
+   361084
+  ],
+  [
+   "Traian Stanciu",
+   891607
+  ],
+  [
+   "Ryan Otto",
+   696020
+  ],
+  [
+   "Angelina Rich",
+   1293621
+  ],
+  [
+   "Robert Akery",
+   1275227
+  ],
+  [
+   "Piotr Franczak",
+   810086
+  ],
+  [
+   "Vanessa Kade",
+   1535361
+  ],
+  [
+   "Jon Kalmar",
+   1825273
+  ],
+  [
+   "Anton Yakuba",
+   516065
+  ],
+  [
+   "Fatih Aydin",
+   470958
+  ],
+  [
+   "Ruben Correia",
+   584775
+  ],
+  [
+   "John Kabbaj",
+   2409457
+  ],
+  [
+   "Kok Beh",
+   661072
+  ],
+  [
+   "Erik Bauer",
+   1664895
+  ],
+  [
+   "Christopher Johnson",
+   2087470
+  ],
+  [
+   "Kristopher Tong",
+   1624754
+  ],
+  [
+   "Uwe Ritter",
+   243830
+  ],
+  [
+   "Andreas Thelin",
+   250121
+  ],
+  [
+   "Jimmy Zhou",
+   1106943
+  ],
+  [
+   "Wayne Harmon",
+   1783691
+  ],
+  [
+   "Lars Kamphues",
+   1915543
+  ],
+  [
+   "Yegor Moroz",
+   688743
+  ],
+  [
+   "Alexander Dovzhenko",
+   2164008
+  ],
+  [
+   "Krasimir Neychev",
+   257780
+  ],
+  [
+   "Bruno Lopes",
+   2205337
+  ],
+  [
+   "Troy Quenneville",
+   1624758
+  ],
+  [
+   "Bernard Guigon",
+   1152141
+  ],
+  [
+   "Rania Nasreddine",
+   2309813
+  ],
+  [
+   "Stevan Chew",
+   1287046
+  ],
+  [
+   "Chung Cheung",
+   483666
+  ],
+  [
+   "Benjamin Richardson",
+   876547
+  ],
+  [
+   "Paul Sokoloff",
+   1405433
+  ],
+  [
+   "Didier Guerin",
+   754711
+  ],
+  [
+   "Santiago Soriano",
+   629980
+  ],
+  [
+   "Bo Magnus Edengren",
+   503620
+  ],
+  [
+   "Fabrizio Gonzalez",
+   1735346
+  ],
+  [
+   "Dylan Drazen",
+   770615
+  ],
+  [
+   "Raghav Bansal",
+   1086236
+  ],
+  [
+   "Liviu Ignat",
+   1059004
+  ],
+  [
+   "Sam Holden",
+   979371
+  ],
+  [
+   "James Rann",
+   1626108
+  ],
+  [
+   "Viacheslav Zhukov",
+   1926226
+  ],
+  [
+   "Mark Fisher",
+   712041
+  ],
+  [
+   "Daniel Laidlaw",
+   1273351
+  ],
+  [
+   "Niklas Hambitzer",
+   511941
+  ],
+  [
+   "Gary Friedlander",
+   1410301
+  ],
+  [
+   "Zohair Karim",
+   1677278
+  ],
+  [
+   "Aubin Cazals",
+   922801
+  ],
+  [
+   "Iraj Parvizi",
+   265092
+  ],
+  [
+   "Duane Blanchard",
+   411955
+  ],
+  [
+   "Jonathan Cohen",
+   1606295
+  ],
+  [
+   "Chun Kwan",
+   907019
+  ],
+  [
+   "Vanessa Peng",
+   182663
+  ],
+  [
+   "Wilfried Haerig",
+   592113
+  ],
+  [
+   "Ismail Erkenov",
+   876334
+  ],
+  [
+   "Lawrence Greenberg",
+   312344
+  ],
+  [
+   "Satoshi Isomae",
+   1015935
+  ],
+  [
+   "Dmitry Savelyev",
+   503742
+  ],
+  [
+   "Mike Meskin",
+   706131
+  ],
+  [
+   "Matt O'Donnell",
+   1352740
+  ],
+  [
+   "Bjorn Li",
+   1430167
+  ],
+  [
+   "Hakim Zoufri",
+   1379696
+  ],
+  [
+   "Federico Butteroni",
+   1367873
+  ],
+  [
+   "Alexandru Baron",
+   472108
+  ],
+  [
+   "Chahn Jung",
+   2481237
+  ],
+  [
+   "Marc-Andre Ladouceur",
+   2356817
+  ],
+  [
+   "Lily Kiletto",
+   1576192
+  ],
+  [
+   "Shalom Elharrar",
+   693301
+  ],
+  [
+   "Jaehyung Park",
+   707651
+  ],
+  [
+   "Hugo Sebastian Nazar",
+   461869
+  ],
+  [
+   "Shan Huang",
+   892074
+  ],
+  [
+   "Marius Torbergsen",
+   371653
+  ],
+  [
+   "Matt Zambanini",
+   1266288
+  ],
+  [
+   "Khoa Nguyen",
+   767900
+  ],
+  [
+   "Artsion Lasouski",
+   116300
+  ],
+  [
+   "Wil Wilkinson",
+   152478
+  ],
+  [
+   "Paul Fontan",
+   470997
+  ],
+  [
+   "Alexi Skoulos",
+   440752
+  ],
+  [
+   "Joe Nguyen",
+   1481987
+  ],
+  [
+   "Aden Salazar",
+   728908
+  ],
+  [
+   "Tue Ullerup Hansen",
+   587511
+  ],
+  [
+   "Danny Chang",
+   1156229
+  ],
+  [
+   "Sameer Aljanedi",
+   952283
+  ],
+  [
+   "Eugene Yanayt",
+   441224
+  ],
+  [
+   "Steven Gee",
+   1680620
+  ],
+  [
+   "Ben Wilinofsky",
+   1956188
+  ],
+  [
+   "Rami Owera",
+   804176
+  ],
+  [
+   "Ben Warrington",
+   1105319
+  ],
+  [
+   "Alexey Makarov",
+   617168
+  ],
+  [
+   "Farhad Jamasi",
+   1554055
+  ],
+  [
+   "Jason Mcconnon",
+   681682
+  ],
+  [
+   "Joseph Jordan",
+   292799
+  ],
+  [
+   "Fernando Pons",
+   1241946
+  ],
+  [
+   "Yasuhiro Waki",
+   585951
+  ],
+  [
+   "Hari Bercovici",
+   857649
+  ],
+  [
+   "Massimiliano Manigrasso",
+   256990
+  ],
+  [
+   "Roberto Spada",
+   121688
+  ],
+  [
+   "Remi Castaignon",
+   1955394
+  ],
+  [
+   "Roberto Romeo",
+   375714
+  ],
+  [
+   "George Lind",
+   834325
+  ],
+  [
+   "Pascal Aznar",
+   225047
+  ],
+  [
+   "Michael Macchia",
+   750418
+  ],
+  [
+   "Hugo Pingray",
+   1807966
+  ],
+  [
+   "Lucas Reeves",
+   865418
+  ],
+  [
+   "Ryan Salunga",
+   278715
+  ],
+  [
+   "Matthew Reed",
+   984418
+  ],
+  [
+   "David Mock",
+   808632
+  ],
+  [
+   "Tamon Nakamura",
+   1194891
+  ],
+  [
+   "Konstantin Held",
+   2104604
+  ],
+  [
+   "Michael Ryan",
+   536511
+  ],
+  [
+   "Honglin Jiang",
+   895209
+  ],
+  [
+   "Brian Roberts",
+   1344420
+  ],
+  [
+   "Konstantinos Mamaliadis",
+   482926
+  ],
+  [
+   "Troy Burkholder",
+   317449
+  ],
+  [
+   "Jody Howe",
+   356100
+  ],
+  [
+   "Ruben Perceval",
+   704784
+  ],
+  [
+   "Anton Makiievskyi",
+   1068404
+  ],
+  [
+   "Morten Sen",
+   124000
+  ],
+  [
+   "Lyle Vincent",
+   287395
+  ],
+  [
+   "Ben Jones",
+   1353218
+  ],
+  [
+   "Shirley Rosario",
+   1013897
+  ],
+  [
+   "Ivan Galinec",
+   753008
+  ],
+  [
+   "Clayton Mozdzen",
+   958354
+  ],
+  [
+   "Stanislav Koleno",
+   1730467
+  ],
+  [
+   "Juan Duenas",
+   1311319
+  ],
+  [
+   "Dong Kim",
+   538865
+  ],
+  [
+   "Andreas Goeller",
+   528262
+  ],
+  [
+   "Tamas Adamszky",
+   635565
+  ],
+  [
+   "Augusto Hagen",
+   775137
+  ],
+  [
+   "Xu Hang",
+   948481
+  ],
+  [
+   "Phillip Willcocks",
+   400608
+  ],
+  [
+   "Peng Chen",
+   1252769
+  ],
+  [
+   "Kevin Maahs",
+   2385380
+  ],
+  [
+   "Miroslav Alilovic",
+   2106502
+  ],
+  [
+   "Michael Hahn",
+   2252386
+  ],
+  [
+   "Marc Perrault",
+   1085940
+  ],
+  [
+   "Arturo Paduano",
+   194603
+  ],
+  [
+   "Vladimir Dobrovolskii",
+   753988
+  ],
+  [
+   "Ben Tarzia",
+   629734
+  ],
+  [
+   "Yuriy Suvorov",
+   559770
+  ],
+  [
+   "Thiago Crema De Macedo",
+   980408
+  ],
+  [
+   "Ryan Hoenig",
+   2060785
+  ],
+  [
+   "Frank Russo",
+   323579
+  ],
+  [
+   "Kent Staahle",
+   342222
+  ],
+  [
+   "Brian Breck",
+   793913
+  ],
+  [
+   "Caio Pimenta",
+   340140
+  ],
+  [
+   "Brandon Schwartz",
+   462874
+  ],
+  [
+   "Rifat Palevic",
+   1506171
+  ],
+  [
+   "Daniel Aziz",
+   534105
+  ],
+  [
+   "Neville Costa",
+   1544828
+  ],
+  [
+   "Vicent Bosca",
+   791697
+  ],
+  [
+   "Scott Davies",
+   2000199
+  ],
+  [
+   "Justin Scott",
+   1545514
+  ],
+  [
+   "Simon Trumper",
+   1054479
+  ],
+  [
+   "Eric Yanovsky",
+   2140406
+  ],
+  [
+   "Benjamin Wu",
+   455548
+  ],
+  [
+   "Cai Lin Jin",
+   167073
+  ],
+  [
+   "Alex Repik",
+   106865
+  ],
+  [
+   "Nate Silver",
+   1053718
+  ],
+  [
+   "Jason Daly",
+   2285208
+  ],
+  [
+   "Patrick Serda",
+   1855752
+  ],
+  [
+   "Larry Greenberg",
+   2034303
+  ],
+  [
+   "Sergio Castelluccio",
+   2341237
+  ],
+  [
+   "Ryan Hagerty",
+   1038277
+  ],
+  [
+   "Roeland Peeks",
+   2369627
+  ],
+  [
+   "Eran Carmi",
+   885899
+  ],
+  [
+   "David Llacer",
+   200907
+  ],
+  [
+   "Philipp Hofbauer",
+   642676
+  ],
+  [
+   "Mario Nagel",
+   162294
+  ],
+  [
+   "Narendra Banwari",
+   566485
+  ],
+  [
+   "Andrew Christoforou",
+   624351
+  ],
+  [
+   "Kristina Holst",
+   1147632
+  ],
+  [
+   "Andrey Danilyuk",
+   1451558
+  ],
+  [
+   "Elie Saad",
+   525664
+  ],
+  [
+   "Stoyan Obreshkov",
+   2165849
+  ],
+  [
+   "Sunny Jung",
+   1298651
+  ],
+  [
+   "Benjamin Jacobs",
+   915249
+  ],
+  [
+   "Mikhail Tulchinskiy",
+   1306118
+  ],
+  [
+   "Dmitry Ivanov",
+   470385
+  ],
+  [
+   "Jason Koonce",
+   1310427
+  ],
+  [
+   "Alexander Turyansky",
+   1717999
+  ],
+  [
+   "Jiang Chen",
+   178787
+  ],
+  [
+   "Robert Welch",
+   745444
+  ],
+  [
+   "Vito Recchimurzo",
+   273343
+  ],
+  [
+   "David Lopez",
+   796234
+  ],
+  [
+   "Manuel Carvalho",
+   958593
+  ],
+  [
+   "Kurt Yusuf",
+   281058
+  ],
+  [
+   "Jan Suchanek",
+   1148560
+  ],
+  [
+   "Rui Neves",
+   901427
+  ],
+  [
+   "Patrick Clarke",
+   1813218
+  ],
+  [
+   "Kamel Mokhammad",
+   1340677
+  ],
+  [
+   "Scott Schwalich",
+   796148
+  ],
+  [
+   "Martin Sedlak",
+   1595301
+  ],
+  [
+   "Tuan Phan",
+   846242
+  ],
+  [
+   "Chenxu Zhang",
+   781368
+  ],
+  [
+   "Michael Kane",
+   927544
+  ],
+  [
+   "Tyler Kenney",
+   1422251
+  ],
+  [
+   "George McDonald",
+   757496
+  ],
+  [
+   "Jamie O'Connor",
+   1529149
+  ],
+  [
+   "Evgeniy Tereshchenko",
+   484405
+  ],
+  [
+   "Malcolm Franchi",
+   1885134
+  ],
+  [
+   "Jingxuan Zhu",
+   1025635
+  ],
+  [
+   "Ray Dehkharghani",
+   2068341
+  ],
+  [
+   "Erasmus Morfe",
+   345474
+  ],
+  [
+   "Daniel Maor",
+   2396827
+  ],
+  [
+   "Adekunle Olonoh",
+   808860
+  ],
+  [
+   "Eddy Maksoud",
+   672682
+  ],
+  [
+   "Florencio Campomanes",
+   2375514
+  ],
+  [
+   "Erkan Soenmez",
+   200760
+  ],
+  [
+   "Darrell Goh",
+   883749
+  ],
+  [
+   "Slaven Popov",
+   1163399
+  ],
+  [
+   "Brad Owen",
+   1406809
+  ],
+  [
+   "Moonho Seo",
+   1922305
+  ],
+  [
+   "Grzegorz Trelski",
+   141094
+  ],
+  [
+   "Petar Kalev",
+   1568145
+  ],
+  [
+   "Michael Allen",
+   908047
+  ],
+  [
+   "Chin Lim",
+   494239
+  ],
+  [
+   "Diego Ponce",
+   577079
+  ],
+  [
+   "Tom Dobrilovic",
+   1625985
+  ],
+  [
+   "Kyle Arora",
+   950881
+  ],
+  [
+   "Chang Hwan Lee",
+   446053
+  ],
+  [
+   "Derrick Cutler",
+   658072
+  ],
+  [
+   "Denys Chufarin",
+   977389
+  ],
+  [
+   "Ramana Epparla",
+   623385
+  ],
+  [
+   "Sergio Coutinho",
+   595129
+  ],
+  [
+   "Juan Manuel Pastor",
+   532809
+  ],
+  [
+   "Chun Keat Liu",
+   1058519
+  ],
+  [
+   "Paraskevas Tsokaridis",
+   833273
+  ],
+  [
+   "Zhen Chen",
+   1460437
+  ],
+  [
+   "Trace Henderson",
+   1664376
+  ],
+  [
+   "Markku Koplimaa",
+   1552287
+  ],
+  [
+   "Robert Haigh",
+   1238692
+  ],
+  [
+   "Vyacheslav Goryachev",
+   455965
+  ],
+  [
+   "Maksim Shuts",
+   990811
+  ],
+  [
+   "Viktor Katzenberger",
+   813997
+  ],
+  [
+   "Mikael Andersson",
+   725861
+  ],
+  [
+   "Sergei Petrushevskii",
+   1436313
+  ],
+  [
+   "Yosuke Miki",
+   1803507
+  ],
+  [
+   "Krzysztof Magott",
+   798985
+  ],
+  [
+   "Jason Min",
+   1174656
+  ],
+  [
+   "Evan Krentzman",
+   2051916
+  ],
+  [
+   "Robert James",
+   601874
+  ],
+  [
+   "Lauren Roberts",
+   993194
+  ],
+  [
+   "Johan Espholm",
+   616430
+  ],
+  [
+   "Vladislav Mezheritsky",
+   1124190
+  ],
+  [
+   "Matthew Gallin",
+   276386
+  ],
+  [
+   "Luca Marki",
+   1837189
+  ],
+  [
+   "Usman Siddique",
+   1035994
+  ],
+  [
+   "Mandy Calara",
+   222891
+  ],
+  [
+   "Tobias Leknes",
+   1595910
+  ],
+  [
+   "Fadi Kamar",
+   1415553
+  ],
+  [
+   "Sam El Sayed",
+   936851
+  ],
+  [
+   "Iacopo Brandi",
+   579160
+  ],
+  [
+   "Ian Johns",
+   1934553
+  ],
+  [
+   "Igor Dubinskyy",
+   1014227
+  ],
+  [
+   "Kresten Nielsen",
+   590673
+  ],
+  [
+   "Christopher Costa",
+   906013
+  ],
+  [
+   "Viliyan Petleshkov",
+   2400709
+  ],
+  [
+   "Steve Merrifield",
+   1393279
+  ],
+  [
+   "Georg Lehmann",
+   812506
+  ],
+  [
+   "Tomasz Krzesinski",
+   742755
+  ],
+  [
+   "John Thrower",
+   295626
+  ],
+  [
+   "Larry Klur",
+   485921
+  ],
+  [
+   "Brian Phillis",
+   706444
+  ],
+  [
+   "Nikolay Evdakov",
+   1004374
+  ],
+  [
+   "Jorge Gomez",
+   1302227
+  ],
+  [
+   "Shander De Vries",
+   139845
+  ],
+  [
+   "Niko Soininen",
+   649664
+  ],
+  [
+   "Daniel Ospina",
+   1072475
+  ],
+  [
+   "Kirill Shcherbakov",
+   1897750
+  ],
+  [
+   "Mayu Roca Uribe",
+   1351088
+  ],
+  [
+   "Ernest Bush",
+   1063339
+  ],
+  [
+   "Philip Long",
+   1008899
+  ],
+  [
+   "Joel Douaglin",
+   525293
+  ],
+  [
+   "Lo Shing Fung",
+   1111252
+  ],
+  [
+   "Lennart Uphoff",
+   798757
+  ],
+  [
+   "Dai Ishibashi",
+   481020
+  ],
+  [
+   "Danielle Noja",
+   1255482
+  ],
+  [
+   "Timo Pfutzenreuter",
+   781576
+  ],
+  [
+   "Daniel Reijmer",
+   1303309
+  ],
+  [
+   "Eduard Barsegian",
+   1048440
+  ],
+  [
+   "Manuel Ruivo",
+   1891641
+  ],
+  [
+   "Michiel Brummelhuis",
+   2017210
+  ],
+  [
+   "Martijn Gerrits",
+   1409991
+  ],
+  [
+   "Jarod Minghini",
+   2365607
+  ],
+  [
+   "Davide Marchi",
+   953713
+  ],
+  [
+   "Danut Chisu",
+   1354491
+  ],
+  [
+   "Hua Wei Lin",
+   396036
+  ],
+  [
+   "Mario Sequeira",
+   402643
+  ],
+  [
+   "David Sonelin",
+   582961
+  ],
+  [
+   "Brandon Meyers",
+   1356930
+  ],
+  [
+   "Alexey Melnikov",
+   214362
+  ],
+  [
+   "Alex Epstein",
+   855395
+  ],
+  [
+   "Yi Chi Li",
+   485020
+  ],
+  [
+   "Aliaksandr Hirs",
+   1730835
+  ],
+  [
+   "Rayan Chamas",
+   2378363
+  ],
+  [
+   "Jonathan Kozel",
+   197766
+  ],
+  [
+   "J.P. Kelly",
+   2026655
+  ],
+  [
+   "Jan Nakladal",
+   674975
+  ],
+  [
+   "Sean Dempsey",
+   1496378
+  ],
+  [
+   "Batmunkh Unubukh",
+   537407
+  ],
+  [
+   "Gregory Paryani",
+   278643
+  ],
+  [
+   "Mauricio Salazar",
+   579372
+  ],
+  [
+   "Yixi Tang",
+   847965
+  ],
+  [
+   "Badih Bounahra",
+   2225221
+  ],
+  [
+   "Dominique Mosley",
+   1430186
+  ],
+  [
+   "Mingcong Chen",
+   1543400
+  ],
+  [
+   "Timothy Chung",
+   2431695
+  ],
+  [
+   "Harrison Brown",
+   168030
+  ],
+  [
+   "Danny Hannawa",
+   1576559
+  ],
+  [
+   "Viktor Khodorenko",
+   295837
+  ],
+  [
+   "Antonin Duda",
+   526710
+  ],
+  [
+   "Samuel Rodriguez",
+   293285
+  ],
+  [
+   "Anaras Alekberovas",
+   597522
+  ],
+  [
+   "Tom Parsons",
+   170008
+  ],
+  [
+   "Jose Gonzalez",
+   173983
+  ],
+  [
+   "Oktay Kahyaoglu",
+   339186
+  ],
+  [
+   "Xue Song",
+   1807493
+  ],
+  [
+   "Walter Chambers",
+   2010121
+  ],
+  [
+   "Jonathan Wong",
+   671959
+  ],
+  [
+   "Jason Lee",
+   377015
+  ],
+  [
+   "Abdullah Akbarpoor",
+   320614
+  ],
+  [
+   "Lisa Hamilton",
+   1434340
+  ],
+  [
+   "Iaron Lightbourne",
+   1804676
+  ],
+  [
+   "Jamie Armstrong",
+   914690
+  ],
+  [
+   "Luis Medina",
+   297587
+  ],
+  [
+   "Dorel Eldabach",
+   544310
+  ],
+  [
+   "James Clarke",
+   839855
+  ],
+  [
+   "Gustav Christensen",
+   438923
+  ],
+  [
+   "JEREMY DRUCKMAN",
+   1259831
+  ],
+  [
+   "Taramas Ioannis",
+   184808
+  ],
+  [
+   "Mikhail Soltanov",
+   360673
+  ],
+  [
+   "Ken Wong",
+   1060693
+  ],
+  [
+   "Kosei Ichinose",
+   1635096
+  ],
+  [
+   "Arian Stolt",
+   1159382
+  ],
+  [
+   "Marco Caza",
+   328797
+  ],
+  [
+   "Diego Falcone",
+   551214
+  ],
+  [
+   "Aeragan Arunan",
+   235996
+  ],
+  [
+   "Ivan Zufic",
+   2177908
+  ],
+  [
+   "Gor Kazaryan",
+   592118
+  ],
+  [
+   "Michael Egan",
+   599543
+  ],
+  [
+   "Mohsin Virani",
+   339098
+  ],
+  [
+   "Pedro Oliviera",
+   744728
+  ],
+  [
+   "Mikhail Rudoy",
+   864800
+  ],
+  [
+   "Radoslav Stoyanov",
+   1237546
+  ],
+  [
+   "Symeon Alexandridis",
+   1497886
+  ],
+  [
+   "Drew O'Connell",
+   2285580
+  ],
+  [
+   "Lap Key Chen",
+   1234347
+  ],
+  [
+   "Daniel Gomez",
+   217790
+  ],
+  [
+   "Travis Pearson",
+   1683389
+  ],
+  [
+   "Jesse Chinni",
+   983876
+  ],
+  [
+   "Henri Puustinen",
+   463362
+  ],
+  [
+   "Duey Duong",
+   1415400
+  ],
+  [
+   "Sampo Ryynanen",
+   1497096
+  ],
+  [
+   "Ryan Plant",
+   1973734
+  ],
+  [
+   "Pat Lyons",
+   2344754
+  ],
+  [
+   "Johan Pedersen",
+   387536
+  ],
+  [
+   "Artem Litvinov",
+   1230730
+  ],
+  [
+   "Nicholas Argyrou",
+   157817
+  ],
+  [
+   "Kartik Ved",
+   2474577
+  ],
+  [
+   "Emmanuel Sebag",
+   412828
+  ],
+  [
+   "Aaron Been",
+   1839588
+  ],
+  [
+   "Scott Palmer",
+   397599
+  ],
+  [
+   "Gabor Szabo",
+   336470
+  ],
+  [
+   "Jacob Amsellem",
+   684339
+  ],
+  [
+   "Thi Xoa Nguyen",
+   1241554
+  ],
+  [
+   "Yu Xiangyu",
+   497991
+  ],
+  [
+   "Jose Quintas",
+   969958
+  ],
+  [
+   "Georges Hanna",
+   672997
+  ],
+  [
+   "Fabian Riebau-Schmithals",
+   895228
+  ],
+  [
+   "Jeremy Meacham",
+   1231928
+  ],
+  [
+   "Fredrik Lindstrom",
+   268094
+  ],
+  [
+   "Carlos Branco",
+   544502
+  ],
+  [
+   "Andrea Cortellazzi",
+   888027
+  ],
+  [
+   "Jorge Abreu",
+   1998460
+  ],
+  [
+   "Alexandre Luneau",
+   351718
+  ],
+  [
+   "Maximilian Senft",
+   722412
+  ],
+  [
+   "Andrew Badecker",
+   1929895
+  ],
+  [
+   "Vahan Sudzhyan",
+   842148
+  ],
+  [
+   "Ory Hen",
+   1890199
+  ],
+  [
+   "Zachary Freeman",
+   407919
+  ],
+  [
+   "Yunkyu Song",
+   1645594
+  ],
+  [
+   "Richard Malone",
+   353244
+  ],
+  [
+   "Melad Marji",
+   1646225
+  ],
+  [
+   "Peter Mugar",
+   1756788
+  ],
+  [
+   "Ardit Kurshumi",
+   2156610
+  ],
+  [
+   "Guang Lu",
+   334082
+  ],
+  [
+   "William Reynolds",
+   2057039
+  ],
+  [
+   "Nils Pudel",
+   1404839
+  ],
+  [
+   "Michael McKenna",
+   671170
+  ],
+  [
+   "Eduardo Pires",
+   1667301
+  ],
+  [
+   "Jason Gooch",
+   2106271
+  ],
+  [
+   "Robert Gianquitti",
+   916701
+  ],
+  [
+   "Scott Hempel",
+   618639
+  ],
+  [
+   "Stephane Albertini",
+   1038385
+  ],
+  [
+   "Craig Chait",
+   1891870
+  ],
+  [
+   "Benjamin Juhasz",
+   1555515
+  ],
+  [
+   "Valentyn Shabelnyk",
+   1790852
+  ],
+  [
+   "Alen Bilic",
+   623046
+  ],
+  [
+   "Oleh Okhotskyi",
+   1140771
+  ],
+  [
+   "Lucille Cailly",
+   1475781
+  ],
+  [
+   "Grayson Ramage",
+   2104207
+  ],
+  [
+   "Cyril Monbrun-Massot",
+   130471
+  ],
+  [
+   "Eric Worre",
+   2317543
+  ],
+  [
+   "Qing Lu",
+   921020
+  ],
+  [
+   "Maksim Shornikau",
+   1018935
+  ],
+  [
+   "Udo Erlei",
+   285354
+  ],
+  [
+   "Franz Ditz",
+   625396
+  ],
+  [
+   "Alain Confino",
+   190846
+  ],
+  [
+   "William Romaine",
+   1278005
+  ],
+  [
+   "Jason Berilgen",
+   716250
+  ],
+  [
+   "Zurvan Tumboli",
+   980846
+  ],
+  [
+   "Zhikang Dai",
+   971203
+  ],
+  [
+   "Gaspar Fernandez",
+   646731
+  ],
+  [
+   "Bahadir Kilickeser",
+   224860
+  ],
+  [
+   "Austin Lewis",
+   1011280
+  ],
+  [
+   "Roberto Sagra",
+   544881
+  ],
+  [
+   "Elias Gutierrez",
+   2018061
+  ],
+  [
+   "Derek Hanauer",
+   546254
+  ],
+  [
+   "Parker Talbot",
+   2470008
+  ],
+  [
+   "Ivan Soshnikov",
+   1520987
+  ],
+  [
+   "Kuisong Wu",
+   1691501
+  ],
+  [
+   "Jun Wang",
+   1523570
+  ],
+  [
+   "Andrey Andreev",
+   1067747
+  ],
+  [
+   "Steven Buckner",
+   1891130
+  ],
+  [
+   "Malte Moennig",
+   765453
+  ],
+  [
+   "Hirokazu Kobayashi",
+   1500996
+  ],
+  [
+   "Heng Zhang",
+   750105
+  ],
+  [
+   "Hong Zhu",
+   1012944
+  ],
+  [
+   "Muhyedine Fares",
+   926793
+  ],
+  [
+   "Ramon Munoz",
+   1451854
+  ],
+  [
+   "Joshua Stewart",
+   543733
+  ],
+  [
+   "Peter Aristidou",
+   437981
+  ],
+  [
+   "Andrey Plotnikov",
+   338492
+  ],
+  [
+   "Josef Snejberg",
+   2067757
+  ],
+  [
+   "Thomas Winters",
+   1260472
+  ],
+  [
+   "Joseph Elpayaa",
+   2043611
+  ],
+  [
+   "Danyel Boyaciyan",
+   1558413
+  ],
+  [
+   "Denis Strebkov",
+   1342736
+  ],
+  [
+   "Simon Lofberg",
+   1243382
+  ],
+  [
+   "Daniel Koloszar",
+   1393064
+  ],
+  [
+   "Joseph Carlino",
+   148441
+  ],
+  [
+   "Nikolaus Jedlicka",
+   951823
+  ],
+  [
+   "Christina Lindley",
+   479391
+  ],
+  [
+   "Yaman Nakdali",
+   1044036
+  ],
+  [
+   "Vincent Meli",
+   860311
+  ],
+  [
+   "Ji Zhang",
+   319905
+  ],
+  [
+   "Danick Landriault",
+   192799
+  ],
+  [
+   "Nathan Schoo",
+   225592
+  ],
+  [
+   "Philip Wiszowaty",
+   990771
+  ],
+  [
+   "Tony Utnage",
+   626006
+  ],
+  [
+   "Shota Nakanishi",
+   1663616
+  ],
+  [
+   "Abraham Passet",
+   1267413
+  ],
+  [
+   "Alexander Roumeliotis",
+   745700
+  ],
+  [
+   "Sachin Joshi",
+   1384344
+  ],
+  [
+   "Carlos Serrano",
+   743940
+  ],
+  [
+   "Nino Ullmann",
+   1716822
+  ],
+  [
+   "Aleks Dimitrov",
+   1456537
+  ],
+  [
+   "Yuan Lei",
+   1170356
+  ],
+  [
+   "Mike Telker",
+   324883
+  ],
+  [
+   "Aleksei Istomin",
+   1276287
+  ],
+  [
+   "Derek Wolters",
+   1329589
+  ],
+  [
+   "Marko Grujic",
+   751543
+  ],
+  [
+   "Daniel Pidin",
+   119492
+  ],
+  [
+   "Hunter Mcclelland",
+   299576
+  ],
+  [
+   "Isaiah Goldman",
+   755476
+  ],
+  [
+   "Tomasz Brzezinski",
+   1797374
+  ],
+  [
+   "Mohamed Wely",
+   1167679
+  ],
+  [
+   "Halil Tasyurek",
+   1298441
+  ],
+  [
+   "Bogdan Capitan",
+   1518116
+  ],
+  [
+   "Pakinai Lisawad",
+   1862530
+  ],
+  [
+   "Vladimir Troyanovskiy",
+   484605
+  ],
+  [
+   "Alf Martinsson",
+   278876
+  ],
+  [
+   "Mudassar Khan",
+   119424
+  ],
+  [
+   "Daniel Savas",
+   458856
+  ],
+  [
+   "Venkat Chivukula",
+   1066480
+  ],
+  [
+   "Samuel Sternfield",
+   783380
+  ],
+  [
+   "Geoffrey Mooney",
+   2086692
+  ],
+  [
+   "Derek Gregory",
+   1493058
+  ],
+  [
+   "Abhijith Cheruku",
+   605008
+  ],
+  [
+   "Sanat Mehrotra",
+   393863
+  ],
+  [
+   "Theodore McQuilkin",
+   583944
+  ],
+  [
+   "Robert Glasspool",
+   224244
+  ],
+  [
+   "Steve Ng",
+   677080
+  ],
+  [
+   "Daniel Letts",
+   291546
+  ],
+  [
+   "Eshaan Bhalla",
+   1274051
+  ],
+  [
+   "Milos Petakovic",
+   1323315
+  ],
+  [
+   "Bill Chen",
+   1893952
+  ],
+  [
+   "Ignas Jasinevicius",
+   714509
+  ],
+  [
+   "Alessandro Limblici",
+   141002
+  ],
+  [
+   "Simon Higgins",
+   2005829
+  ],
+  [
+   "Pedro Pellicer Coloma",
+   172962
+  ],
+  [
+   "Andre Klebanov",
+   482139
+  ],
+  [
+   "Alejandro Peinado",
+   618052
+  ],
+  [
+   "Hengtao Zhu",
+   418517
+  ],
+  [
+   "Balakrishna Patur",
+   2229370
+  ],
+  [
+   "Jun Hao Wu",
+   2002794
+  ],
+  [
+   "Tommi Lankinen",
+   1601927
+  ],
+  [
+   "Gautam Sabaharwal",
+   202061
+  ],
+  [
+   "Sotirios Koutoupas",
+   2013900
+  ],
+  [
+   "Jessie Bryant",
+   1279682
+  ],
+  [
+   "Justin Filtz",
+   1063504
+  ],
+  [
+   "Zackary Estes",
+   435453
+  ],
+  [
+   "Marius-Catalin Pertea",
+   913024
+  ],
+  [
+   "Liangce Ni",
+   494795
+  ],
+  [
+   "Joseph Orsino",
+   498797
+  ],
+  [
+   "Cedric Schwaederle",
+   2451943
+  ],
+  [
+   "Cate Hall",
+   1096536
+  ],
+  [
+   "Gabriel Tavares",
+   1566637
+  ],
+  [
+   "Cesar Dominguez",
+   290717
+  ],
+  [
+   "Arsenii Malinov",
+   505504
+  ],
+  [
+   "Daniel Clifford",
+   401633
+  ],
+  [
+   "Michael Kolkowicz",
+   169267
+  ],
+  [
+   "Anton Smirnov",
+   1417228
+  ],
+  [
+   "Konstantinos Bouloutsos",
+   552636
+  ],
+  [
+   "Tamas Adamszki",
+   2223158
+  ],
+  [
+   "Said Madani",
+   378338
+  ],
+  [
+   "Ferdinand Putra",
+   2066410
+  ],
+  [
+   "Krisztian Gyorgyi",
+   220800
+  ],
+  [
+   "Robin Ylitalo",
+   2503617
+  ],
+  [
+   "Vitezslav Cech",
+   449690
+  ],
+  [
+   "Anton Lu",
+   1502897
+  ],
+  [
+   "Mads Amot",
+   2454361
+  ],
+  [
+   "Yuriy Anisimov",
+   317346
+  ],
+  [
+   "Akin Tuna",
+   1928807
+  ],
+  [
+   "Daniela Rodriguez",
+   394321
+  ],
+  [
+   "Rehman Kassam",
+   2065759
+  ],
+  [
+   "Nikolai Mamut",
+   1841773
+  ],
+  [
+   "Paul-Adrian Runcan",
+   1183458
+  ],
+  [
+   "Jared Hyman",
+   457817
+  ],
+  [
+   "Rostyslav Sabishchenko",
+   1404216
+  ],
+  [
+   "Stanislav Halatenko",
+   1078343
+  ],
+  [
+   "Ali Reza Fatehi",
+   2114948
+  ],
+  [
+   "Aleksei Barkov",
+   328291
+  ],
+  [
+   "Curtis Knight",
+   1964922
+  ],
+  [
+   "Ho Qiang",
+   791973
+  ],
+  [
+   "Ofir Mor",
+   1463680
+  ],
+  [
+   "Umberto Zaffagnini",
+   846838
+  ],
+  [
+   "Sandhy Sitepu",
+   550316
+  ],
+  [
+   "Luke Brereton",
+   1595549
+  ],
+  [
+   "Nicolas Fierro",
+   995611
+  ],
+  [
+   "Frei Dilling",
+   289306
+  ],
+  [
+   "Ana Marquez",
+   2369543
+  ],
+  [
+   "Rickie Silcock",
+   512717
+  ],
+  [
+   "Shi Ning Dan",
+   553000
+  ],
+  [
+   "Vincent Rubianes",
+   716741
+  ],
+  [
+   "Quirin Heinz",
+   448578
+  ],
+  [
+   "Goran Mandic",
+   2200202
+  ],
+  [
+   "Tan Nguyen",
+   424472
+  ],
+  [
+   "Siarhei Ahapau",
+   233135
+  ],
+  [
+   "Nicola Grieco",
+   866887
+  ],
+  [
+   "Jelle Moene",
+   1199039
+  ],
+  [
+   "Denzel Spekman",
+   323730
+  ],
+  [
+   "Jelle Kroon",
+   426568
+  ],
+  [
+   "Daniel Vicente",
+   922047
+  ],
+  [
+   "Jason Helder",
+   1887759
+  ],
+  [
+   "Steve Bouya",
+   123900
+  ],
+  [
+   "Xiaoyao Ma",
+   1415358
+  ],
+  [
+   "Youssef Zereg",
+   303797
+  ],
+  [
+   "Theo J\u00f8rgensen",
+   275383
+  ],
+  [
+   "Athanasios Kidas",
+   451878
+  ],
+  [
+   "Marcus Lau",
+   310628
+  ],
+  [
+   "Motoyoshi Okamura",
+   1503371
+  ],
+  [
+   "Alex Komaromi",
+   1119763
+  ],
+  [
+   "Juan Carlos Alvarado",
+   764071
+  ],
+  [
+   "Michael Dwyer",
+   1219110
+  ],
+  [
+   "Rasmus Larsen",
+   291301
+  ],
+  [
+   "Corel Theuma",
+   1215335
+  ],
+  [
+   "Joshua Hopkins",
+   432007
+  ],
+  [
+   "Andrew Li",
+   253413
+  ],
+  [
+   "Jonathan Bensadoun",
+   307546
+  ],
+  [
+   "Rafael Golka",
+   160031
+  ],
+  [
+   "Hank Yang",
+   183652
+  ],
+  [
+   "Justin Carey",
+   1678410
+  ],
+  [
+   "Kamal Bejjani",
+   503422
+  ],
+  [
+   "Anthony Gargano",
+   1839275
+  ],
+  [
+   "Mark Berente",
+   343428
+  ],
+  [
+   "Christian Pedersen",
+   977359
+  ],
+  [
+   "Giovani Torre",
+   987967
+  ],
+  [
+   "Eracles Panayiotou",
+   1488502
+  ],
+  [
+   "Ryan Tamanini",
+   982040
+  ],
+  [
+   "John Pannucci",
+   1682623
+  ],
+  [
+   "Daniel Chalifour",
+   1672805
+  ],
+  [
+   "Fabian Brandes",
+   1460954
+  ],
+  [
+   "Nicolas Malo Majeau",
+   188914
+  ],
+  [
+   "Aleksei Opalikhin",
+   388394
+  ],
+  [
+   "Adrian Bussman",
+   358293
+  ],
+  [
+   "Dean Lyall",
+   1867555
+  ],
+  [
+   "Ahadpur Khangah",
+   2366981
+  ],
+  [
+   "Dan Fleyshman",
+   634806
+  ],
+  [
+   "Matt Stone",
+   126839
+  ],
+  [
+   "Jisup Hwang",
+   267662
+  ],
+  [
+   "Randy Pfeifer",
+   1983491
+  ],
+  [
+   "Hai Pan",
+   1019184
+  ],
+  [
+   "Michael Pinto",
+   352516
+  ],
+  [
+   "Tsz Kin Heung",
+   159481
+  ],
+  [
+   "Anthony Legg",
+   221704
+  ],
+  [
+   "Jonathan Aguiar",
+   1711806
+  ],
+  [
+   "Maxime Dube",
+   373378
+  ],
+  [
+   "Joshua Weiss",
+   1116132
+  ],
+  [
+   "Matthew Moss",
+   1746177
+  ],
+  [
+   "Christophe Panetti",
+   708898
+  ],
+  [
+   "Vamerdino Magsakay",
+   1543698
+  ],
+  [
+   "Derric Haynie",
+   465272
+  ],
+  [
+   "Gabriel Nassif",
+   1150151
+  ],
+  [
+   "Lin Wei",
+   1617180
+  ],
+  [
+   "Joshua Gordon",
+   801482
+  ],
+  [
+   "Tai Hoang",
+   997250
+  ],
+  [
+   "Ruben Visser",
+   2264960
+  ],
+  [
+   "Wai Yong",
+   1545116
+  ],
+  [
+   "Paul Guichard",
+   981741
+  ],
+  [
+   "Stan Jablonski",
+   2139109
+  ],
+  [
+   "Bernard Vu",
+   844657
+  ],
+  [
+   "Oin Sinn",
+   530651
+  ],
+  [
+   "ST Ya",
+   132663
+  ],
+  [
+   "Yake Wu",
+   1921429
+  ],
+  [
+   "Hwany Lee",
+   925397
+  ],
+  [
+   "Mihails Morozovs",
+   2171567
+  ],
+  [
+   "Gabriel Schroeder",
+   1322455
+  ],
+  [
+   "Vicent Ramon",
+   1544424
+  ],
+  [
+   "Daewoong Song",
+   2449214
+  ],
+  [
+   "Duc Nguyen",
+   823631
+  ],
+  [
+   "Elmer Kalaquian",
+   504637
+  ],
+  [
+   "Andreas Berggren",
+   1049047
+  ],
+  [
+   "Matthew Beinner",
+   2396234
+  ],
+  [
+   "Peter Chan",
+   536702
+  ],
+  [
+   "Conor O'Driscoll",
+   1128682
+  ],
+  [
+   "Philippe D'Auteuil",
+   1558647
+  ],
+  [
+   "James Keys",
+   1407338
+  ],
+  [
+   "Terje Augdal",
+   632688
+  ],
+  [
+   "Alexandre Raymond",
+   1157375
+  ],
+  [
+   "Ben Fan",
+   818044
+  ],
+  [
+   "Joshua Adkins",
+   1343465
+  ],
+  [
+   "Marco Streda",
+   439433
+  ],
+  [
+   "Russell Dizer",
+   209733
+  ],
+  [
+   "Fredrick Andersson",
+   489458
+  ],
+  [
+   "Martin Hanowski",
+   898280
+  ],
+  [
+   "Valentin Messina",
+   1558532
+  ],
+  [
+   "Steven Van Zadelhoff",
+   2470042
+  ],
+  [
+   "Suraj Mishra",
+   880233
+  ],
+  [
+   "Cyril Andre",
+   803846
+  ],
+  [
+   "Sam Sweilem",
+   131206
+  ],
+  [
+   "Alex Cruz",
+   1001859
+  ],
+  [
+   "Adrian Garduno",
+   552795
+  ],
+  [
+   "Zachary Bruch",
+   640312
+  ],
+  [
+   "Kelly Minkin",
+   1561070
+  ],
+  [
+   "Wang Kun",
+   352341
+  ],
+  [
+   "Aidyn Auyezkanov",
+   572370
+  ],
+  [
+   "Bernardo Neves",
+   2075892
+  ],
+  [
+   "Dermot Blain",
+   2354700
+  ],
+  [
+   "Allan Mello",
+   1765789
+  ],
+  [
+   "Simon Wilson",
+   1653983
+  ],
+  [
+   "Filip Aleksic",
+   690876
+  ],
+  [
+   "Daniel Wilson",
+   1666597
+  ],
+  [
+   "Tibor Nagygyorgy",
+   982017
+  ],
+  [
+   "Gaelle Baumann",
+   1329578
+  ],
+  [
+   "Rocco Palumbo",
+   2107242
+  ],
+  [
+   "Nan Tu",
+   728473
+  ],
+  [
+   "Paolo Boi",
+   1788260
+  ],
+  [
+   "Andoni Larrabe",
+   2102472
+  ],
+  [
+   "Vadzim Markushevski",
+   357198
+  ],
+  [
+   "Alex Mostafavi",
+   125666
+  ],
+  [
+   "Harvey Castro",
+   1964488
+  ],
+  [
+   "Chao Duan",
+   790628
+  ],
+  [
+   "Jordan Woodall",
+   1130893
+  ],
+  [
+   "Francis Pena Cruz",
+   1394532
+  ],
+  [
+   "Miguel Capriles",
+   962755
+  ],
+  [
+   "Jorgen Sandvoll Lindebo",
+   112792
+  ],
+  [
+   "Peter Chan",
+   1222393
+  ],
+  [
+   "Ronny Kaiser",
+   2192282
+  ],
+  [
+   "Marcello Marigliano",
+   1046690
+  ],
+  [
+   "Jeffrey Halcomb",
+   435378
+  ],
+  [
+   "Michael Brinkenhoff",
+   1489600
+  ],
+  [
+   "Ali Al-Kubasi",
+   773166
+  ],
+  [
+   "Dmitriy Nikolaevich Prusov",
+   291517
+  ],
+  [
+   "Orhan Ates",
+   983454
+  ],
+  [
+   "Billy Tarango",
+   806153
+  ],
+  [
+   "Yong Wang",
+   797555
+  ],
+  [
+   "Daniel Gamez",
+   447040
+  ],
+  [
+   "Zhong Chen",
+   1463372
+  ],
+  [
+   "Matthew Wood",
+   192349
+  ],
+  [
+   "Mounir Tajiou",
+   935504
+  ],
+  [
+   "Alexander Molnar",
+   164447
+  ],
+  [
+   "Hao Chuang",
+   259538
+  ],
+  [
+   "Shawn Stroke",
+   856240
+  ],
+  [
+   "Markus Durnegger",
+   1692954
+  ],
+  [
+   "Stuart Wallensteen",
+   259840
+  ],
+  [
+   "Balazs Botond",
+   1050318
+  ],
+  [
+   "Damjan Radanov",
+   2338664
+  ],
+  [
+   "Nariman Yaghmai",
+   2208351
+  ],
+  [
+   "John Smith",
+   1615862
+  ],
+  [
+   "Vinodan Lingham",
+   107414
+  ],
+  [
+   "Sheng Sun",
+   761585
+  ],
+  [
+   "Chris Savage",
+   574061
+  ],
+  [
+   "Vlastimil Pustina",
+   960518
+  ],
+  [
+   "Mikko Sundell",
+   218115
+  ],
+  [
+   "Peter Kiem",
+   636439
+  ],
+  [
+   "Harsheel Kothari",
+   566522
+  ],
+  [
+   "Pablo Fernandez Campo",
+   364827
+  ],
+  [
+   "Ariel Mantel",
+   1741805
+  ],
+  [
+   "Dean Blatt",
+   1592650
+  ],
+  [
+   "Duco Haven",
+   1680278
+  ],
+  [
+   "Matheus Grazziotin",
+   608223
+  ],
+  [
+   "Joel Feldman",
+   871688
+  ],
+  [
+   "Michael Rodrigues",
+   1374358
+  ],
+  [
+   "Rastislav Paleta",
+   202447
+  ],
+  [
+   "Aaron Sarughieh",
+   184481
+  ],
+  [
+   "Garik Tamasyan",
+   1237882
+  ],
+  [
+   "Vladislav Dubanov",
+   339539
+  ],
+  [
+   "Sean Ragozzini",
+   2128820
+  ],
+  [
+   "Daniel Demicki",
+   550044
+  ],
+  [
+   "Ryan Mingho Yum",
+   361093
+  ],
+  [
+   "Viacheslav Balaev",
+   1526318
+  ],
+  [
+   "Ajay Chabra",
+   1650938
+  ],
+  [
+   "Asan Umarov",
+   357177
+  ],
+  [
+   "Catalin Pop",
+   570411
+  ],
+  [
+   "Seth Berger",
+   1328811
+  ],
+  [
+   "Ben Lakatos",
+   197183
+  ],
+  [
+   "Andreas Kniep",
+   1701978
+  ],
+  [
+   "Everett Carlton",
+   1568923
+  ],
+  [
+   "Koen De Visscher",
+   855427
+  ],
+  [
+   "Toni Kaukua",
+   1941155
+  ],
+  [
+   "Iulian-Remus Blebea",
+   1353164
+  ],
+  [
+   "Patrick Sekinger",
+   133610
+  ],
+  [
+   "Ilari Sahamies",
+   1909096
+  ],
+  [
+   "Dany Parlafes",
+   662636
+  ],
+  [
+   "Andres Viola",
+   474045
+  ],
+  [
+   "Tarmo Tammel",
+   676241
+  ],
+  [
+   "Mark Herm",
+   2172285
+  ],
+  [
+   "Bjorn Kozenkai",
+   267345
+  ],
+  [
+   "David Gent",
+   252706
+  ],
+  [
+   "Nicholas Wright",
+   211030
+  ],
+  [
+   "Pasquale Braco",
+   645765
+  ],
+  [
+   "Paul Scaturro",
+   623508
+  ],
+  [
+   "Anton Bertilsson",
+   1131518
+  ],
+  [
+   "Matt Guan",
+   411453
+  ],
+  [
+   "Jennifer Cassell",
+   692663
+  ],
+  [
+   "Fabian Niederreiter",
+   1746042
+  ],
+  [
+   "Brian Batt",
+   959839
+  ],
+  [
+   "Richard Leng",
+   281006
+  ],
+  [
+   "Sebastian Toro",
+   960347
+  ],
+  [
+   "Alexander Uskov",
+   664880
+  ],
+  [
+   "Raul Manzanares Lozano",
+   201091
+  ],
+  [
+   "Marcello Del Grosso",
+   1219868
+  ],
+  [
+   "Mark Demirjian",
+   1042575
+  ],
+  [
+   "Carter McMahon",
+   1212680
+  ],
+  [
+   "Guoliang Wang",
+   469124
+  ],
+  [
+   "Stanislau Melhui",
+   257413
+  ],
+  [
+   "Steve Warburton",
+   1093794
+  ],
+  [
+   "Louis Boutin",
+   882355
+  ],
+  [
+   "MICHAEL CANNON",
+   972831
+  ],
+  [
+   "Abbey Daniels",
+   639976
+  ],
+  [
+   "Nicolo Bartolone",
+   270156
+  ],
+  [
+   "Florian Schleps",
+   189941
+  ],
+  [
+   "Santi Jiang",
+   1745360
+  ],
+  [
+   "Murray Williams",
+   341000
+  ],
+  [
+   "Muhamet Perati",
+   876462
+  ],
+  [
+   "Yohan Rascar",
+   470063
+  ],
+  [
+   "Juan Manuel Perez",
+   158738
+  ],
+  [
+   "Isabel Baltazar",
+   932161
+  ],
+  [
+   "Georgios Kitsios",
+   447737
+  ],
+  [
+   "Rodrigo Carmo",
+   527838
+  ],
+  [
+   "Ville Wahlbeck",
+   1862472
+  ],
+  [
+   "Benjamin Scholl",
+   682189
+  ],
+  [
+   "Andreas Samuelsson",
+   871998
+  ],
+  [
+   "John Costiniano",
+   1503132
+  ],
+  [
+   "Pascal Hartmann",
+   2295628
+  ],
+  [
+   "Joel Nordkvist",
+   543189
+  ],
+  [
+   "Jaime Cervantes",
+   731913
+  ],
+  [
+   "Besim Hot",
+   1293505
+  ],
+  [
+   "Xavier Carruggi",
+   229142
+  ],
+  [
+   "Lorenzo Lavis",
+   888553
+  ],
+  [
+   "Yuzhu Wang",
+   1621396
+  ],
+  [
+   "Kai Lehto",
+   1281389
+  ],
+  [
+   "Garik Tamasian",
+   518445
+  ],
+  [
+   "Daniel Soltys",
+   234373
+  ],
+  [
+   "Ryan Lenaghan",
+   1401919
+  ],
+  [
+   "Kyung Min Lee",
+   380846
+  ],
+  [
+   "Samantha Cohen",
+   856386
+  ],
+  [
+   "Jean-Baptiste Tomi",
+   269839
+  ],
+  [
+   "Anton Morgenstern",
+   2418809
+  ],
+  [
+   "Jed Hoffman",
+   1657092
+  ],
+  [
+   "Thiago Macedo",
+   1148288
+  ],
+  [
+   "Di Dang",
+   618344
+  ],
+  [
+   "Gerard Pique",
+   737303
+  ],
+  [
+   "Christopher Putz",
+   927498
+  ],
+  [
+   "Viacheslav Osipov",
+   189398
+  ],
+  [
+   "Jason James",
+   1872645
+  ],
+  [
+   "Thomas De Rooij",
+   610342
+  ],
+  [
+   "Zorlu Er",
+   1161230
+  ],
+  [
+   "Artem Vezhenkov",
+   2143363
+  ],
+  [
+   "Zachary Schwartz",
+   1981116
+  ],
+  [
+   "Panagiotis Nifakos",
+   362708
+  ],
+  [
+   "Mile Krstanoski",
+   705798
+  ],
+  [
+   "Yeu Hsiang",
+   1236390
+  ],
+  [
+   "Kong Ming",
+   194404
+  ],
+  [
+   "Julian Milliard-Feral",
+   740610
+  ],
+  [
+   "Matthew Wakeman",
+   2269842
+  ],
+  [
+   "Ilyas Muradi",
+   1358472
+  ],
+  [
+   "Daniel Murphy",
+   308569
+  ],
+  [
+   "Daniel Geeng",
+   1151637
+  ],
+  [
+   "Anze Smajd",
+   1227862
+  ],
+  [
+   "Tyler Hirschfeld",
+   1551947
+  ],
+  [
+   "Sharon Levin",
+   843464
+  ],
+  [
+   "Andreas Mavromoustakis",
+   879157
+  ],
+  [
+   "Adria Calonge",
+   451800
+  ],
+  [
+   "Bjorn Ostby",
+   206332
+  ],
+  [
+   "Mario Navarro Arrocha",
+   906671
+  ],
+  [
+   "Carlos De Lima",
+   541396
+  ],
+  [
+   "Michael Glick",
+   327463
+  ],
+  [
+   "Gerardo Hernandez",
+   432753
+  ],
+  [
+   "Alberto Meran",
+   419233
+  ],
+  [
+   "Peter Eichhardt",
+   1284744
+  ],
+  [
+   "Christopher Bolek",
+   2155605
+  ],
+  [
+   "Ethan Cahn",
+   1557411
+  ],
+  [
+   "Musk Thomas",
+   1333000
+  ],
+  [
+   "Champie Douglas",
+   1989677
+  ],
+  [
+   "Romain Morvan",
+   830016
+  ],
+  [
+   "Luke Roberts",
+   174033
+  ],
+  [
+   "Hamish Crawshaw",
+   1334360
+  ],
+  [
+   "Guillem Usero",
+   333599
+  ],
+  [
+   "William Kassouf",
+   2129346
+  ],
+  [
+   "Artur Koren",
+   1822014
+  ],
+  [
+   "Joel Micka",
+   2260217
+  ],
+  [
+   "David Laka Calzada",
+   1642266
+  ],
+  [
+   "Mustafa Biz",
+   1531657
+  ],
+  [
+   "Stefan Kiwisch",
+   474825
+  ],
+  [
+   "Raphael Schreiner",
+   368500
+  ],
+  [
+   "Daniyar Aubakirov",
+   2085505
+  ],
+  [
+   "Jeremy Izquierdo",
+   550926
+  ],
+  [
+   "Koichi Chiba",
+   497709
+  ],
+  [
+   "Alexander Kirichenko",
+   923125
+  ],
+  [
+   "Bradley Anderson",
+   1016236
+  ],
+  [
+   "Yohwan Lim",
+   1575351
+  ],
+  [
+   "Clement Bonnant",
+   584536
+  ],
+  [
+   "Frank Williams",
+   143588
+  ],
+  [
+   "Sergii Baranov",
+   1499472
+  ],
+  [
+   "Denys Homliavyi",
+   462407
+  ],
+  [
+   "David Docherty",
+   1741713
+  ],
+  [
+   "Bali Gee",
+   136500
+  ],
+  [
+   "Marc Wright",
+   486136
+  ],
+  [
+   "Takumi Odani",
+   316399
+  ],
+  [
+   "Alexander Debus",
+   1032113
+  ],
+  [
+   "Jonas Gjelstad",
+   493280
+  ],
+  [
+   "Richard Leger",
+   1008561
+  ],
+  [
+   "Max Hoffman",
+   956017
+  ],
+  [
+   "Yin Yuzhou",
+   219661
+  ],
+  [
+   "Frederik Thiemer",
+   908687
+  ],
+  [
+   "Alexandru Masek",
+   1426437
+  ],
+  [
+   "Yongjia Lin",
+   992973
+  ],
+  [
+   "Morten Mortensen",
+   1293900
+  ],
+  [
+   "Thomas Saad",
+   127600
+  ],
+  [
+   "Tauan De Oliveira Naves",
+   2501158
+  ],
+  [
+   "Kimmo Kurko",
+   2245819
+  ],
+  [
+   "Michel Abecassis",
+   1286286
+  ],
+  [
+   "Carlos Ribeiro",
+   621373
+  ],
+  [
+   "Peter Jorgne",
+   1294681
+  ],
+  [
+   "Davi De Melo",
+   333152
+  ],
+  [
+   "Lo Fung",
+   265946
+  ],
+  [
+   "Victor Crisostomo",
+   424240
+  ],
+  [
+   "George Tsatsis",
+   306592
+  ],
+  [
+   "Kory Kilpatrick",
+   1230413
+  ],
+  [
+   "Steven Warburton",
+   1404603
+  ],
+  [
+   "Istvan Briski",
+   2312661
+  ],
+  [
+   "Nikolas Liakos",
+   232957
+  ],
+  [
+   "Brian Battistone",
+   1795863
+  ],
+  [
+   "Julian Pineda Lozano",
+   745842
+  ],
+  [
+   "Min Zhang",
+   1044109
+  ],
+  [
+   "Vitor Coelho",
+   1118413
+  ],
+  [
+   "Sam Barnhart",
+   1068072
+  ],
+  [
+   "Alex Wice",
+   2277399
+  ],
+  [
+   "Ubaid Habib",
+   1510905
+  ],
+  [
+   "Stefan-Sebastian Ionita",
+   1830773
+  ],
+  [
+   "Grzegorz Derkowski",
+   694109
+  ],
+  [
+   "Alexey Rybin",
+   1544685
+  ],
+  [
+   "Markus Ristola",
+   1017111
+  ],
+  [
+   "Ondrej Vinklarek",
+   849139
+  ],
+  [
+   "John Apostolidis",
+   302835
+  ],
+  [
+   "David Fong",
+   592635
+  ],
+  [
+   "Damir Zhugralin",
+   1218571
+  ],
+  [
+   "Andrea Benelli",
+   1454662
+  ],
+  [
+   "Richard Lyndaker",
+   1839024
+  ],
+  [
+   "Nichlas Mattsson",
+   440732
+  ],
+  [
+   "Maxim Panyak",
+   2135403
+  ],
+  [
+   "Richard Fohrenbach",
+   534009
+  ],
+  [
+   "Andrey Bondar",
+   594504
+  ],
+  [
+   "Andrew Brown",
+   1520074
+  ],
+  [
+   "Iliodoros Kamatakis",
+   729178
+  ],
+  [
+   "Konstantin Tolokno",
+   604953
+  ],
+  [
+   "Pedro Zagalo",
+   855303
+  ],
+  [
+   "Kevin Stani",
+   910129
+  ],
+  [
+   "Anton Bergstrom",
+   761610
+  ],
+  [
+   "Chris Parker",
+   644980
+  ],
+  [
+   "Dylan Honeyman",
+   623922
+  ],
+  [
+   "Philipp Zukernik",
+   982159
+  ],
+  [
+   "Raul Mestre",
+   889313
+  ],
+  [
+   "Joey Padron",
+   793921
+  ],
+  [
+   "Kento Nasu",
+   354990
+  ],
+  [
+   "Michael Martinelli",
+   338288
+  ],
+  [
+   "Marle Spragg",
+   383342
+  ],
+  [
+   "Jan Strazisar",
+   399217
+  ],
+  [
+   "Paul Richardson",
+   1347360
+  ],
+  [
+   "Peterson Machado",
+   174173
+  ],
+  [
+   "Ondrej Drozd",
+   387567
+  ],
+  [
+   "Henrique Zanetti",
+   356313
+  ],
+  [
+   "Matt Bond",
+   1517959
+  ],
+  [
+   "Kestutis Jungevicius",
+   1194226
+  ],
+  [
+   "Shawn Cunix",
+   2309860
+  ],
+  [
+   "Alan Richardson",
+   189110
+  ],
+  [
+   "Fabian Ortiz",
+   1510120
+  ],
+  [
+   "Paul Dhaliwal",
+   719564
+  ],
+  [
+   "Hsien Yuan Yang",
+   253318
+  ],
+  [
+   "Wayne Zhang",
+   767581
+  ],
+  [
+   "Vince Musso",
+   329279
+  ],
+  [
+   "Greg Lehn",
+   390076
+  ],
+  [
+   "Walid Habib",
+   2321531
+  ],
+  [
+   "Andrew Pacheco",
+   474529
+  ],
+  [
+   "Edward Sebesta",
+   1856706
+  ],
+  [
+   "Ravee Mathi",
+   435117
+  ],
+  [
+   "Anirban Das",
+   431613
+  ],
+  [
+   "William Benson",
+   537402
+  ],
+  [
+   "Alexandre Coussy",
+   234826
+  ],
+  [
+   "Wasim Korkis",
+   204405
+  ],
+  [
+   "Alyssa MacDonald",
+   143240
+  ],
+  [
+   "Thomas Butzhammer",
+   907010
+  ],
+  [
+   "Michael Aron",
+   1019293
+  ],
+  [
+   "Saya Ono",
+   944275
+  ],
+  [
+   "Stian Usterud",
+   867640
+  ],
+  [
+   "Joep van den Bijgaart",
+   935599
+  ],
+  [
+   "Edward Leonard",
+   1702408
+  ],
+  [
+   "Vincent Bartello",
+   279272
+  ],
+  [
+   "Bruno Stefanelli",
+   407089
+  ],
+  [
+   "Christian Stratmeyer",
+   608506
+  ],
+  [
+   "Wellington Ferreira",
+   114798
+  ],
+  [
+   "Artur Vyborov",
+   727476
+  ],
+  [
+   "Ray Pulford",
+   230578
+  ],
+  [
+   "David Kim",
+   222458
+  ],
+  [
+   "Stefan Christopher",
+   695339
+  ],
+  [
+   "Joseph Sabe",
+   1311265
+  ],
+  [
+   "Keith Johnson",
+   1360619
+  ],
+  [
+   "Per Linde",
+   1390404
+  ],
+  [
+   "Justin Vaysman",
+   2138843
+  ],
+  [
+   "Maximilian Schindler",
+   1047995
+  ],
+  [
+   "Montgomery McQuade",
+   300000
+  ],
+  [
+   "Samuel Phillips",
+   1952767
+  ],
+  [
+   "Donald Duarte Sierra",
+   116982
+  ],
+  [
+   "Aleksandr Kirichenko",
+   998996
+  ],
+  [
+   "Samy Boujmala",
+   671217
+  ],
+  [
+   "Stanley Weng",
+   812349
+  ],
+  [
+   "Simeon Tsonev",
+   661991
+  ],
+  [
+   "Josh Neufeld",
+   354764
+  ]
+ ]
+}
