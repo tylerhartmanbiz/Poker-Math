@@ -25,7 +25,7 @@ Poker solvers compute **GTO** (game-theory-optimal) strategy: a way of playing t
 | Does more GTO = more profit at the elite level? | **Not detectably.** No significant link over 10k hands, and the biggest winner was the *least* solver-like regular. |
 | Does it pay across the wider player pool? | **Yes.** Players furthest from GTO preflop lose about **1.7 BB/hour**; for every 10 points further from GTO, win rate drops **1.4 BB/hour** (p = 0.004). |
 | Are GTO-style players more consistent? | **Yes, strongly.** They swing far less from session to session and keep a steadier style. |
-| How close are the biggest tournament winners to GTO? | **Very close, and fairly even.** The 88 players with 50+ graded decisions score from 85% to 99% (median 94%). Errors grow street by street: flop 96%, turn 92%, river 89%. Higher earners lean slightly closer to GTO (ρ = 0.23, p ≈ 0.03). |
+| How close are the biggest tournament winners to GTO? | **Very close, and fairly even.** The 88 players with 50+ graded decisions score from 85% to 99% (median 94%). Errors grow street by street: flop 97%, turn 92%, river 89%. Higher earners lean slightly closer to GTO (ρ = 0.23, p ≈ 0.03). |
 | How much is luck? | **A lot.** It takes about **780 hours** of play before results say more about skill than luck. |
 
 **Verdict:** "instincts" only beat GTO at the very top. The elite players already play close to GTO, and their small departures from it are probably deliberate exploits. Everywhere else, the closer a player stays to solver fundamentals, the more they win and the less they swing. Luck hides all of this for hundreds of hours.
@@ -112,7 +112,7 @@ The first rows of the ranking (players with 50+ graded decisions; the full list 
 **Findings**
 
 - **Everyone at this level is close to GTO.** Among the 88 solid players the median is **94%**, the range 85–99%, and the average decision gives up about **1.0% of the pot**, about the same as the Pluribus pros in section 1.
-- **The river is where the money leaks.** Flop decisions score **96%**, turn **92%**, river **89%**. Short-stack preflop shoves and calls, checked against the push/fold equilibrium, score **89%**.
+- **The river is where the money leaks.** Flop decisions score **97%**, turn **92%**, river **89%**. Short-stack preflop shoves and calls, checked against the push/fold equilibrium, score **89%**.
 - **Earnings and GTO go together, weakly.** Among solid players, a higher earnings rank comes with a slightly higher GTO % (Spearman ρ = 0.23, p ≈ 0.03; ρ = 0.13, p ≈ 0.07 over all 210 players with 10+ decisions). It is a lean, not a law: Jesse Lonis, at #35 one of the biggest winners, is among the least solver-like regulars, much as MrBlue was in section 1.
 
 **How the hands were collected**
