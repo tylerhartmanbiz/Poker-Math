@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poker Math: do the biggest tournament winners play GTO?</title>
+<meta name="description" content="The top 1,000 live-tournament earners since 2011, graded hand by hand against a poker solver.">
+<meta property="og:title" content="Poker Math: do the biggest tournament winners play GTO?">
+<meta property="og:image" content="img/findings_video.png">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0d1117; color: #f0f6fc; font: 18px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+  .kicker { color: #3884ff; font-weight: 700; letter-spacing: .06em; font-size: 14px; margin: 0 0 8px; }
+  h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin: 0 0 12px; }
+  p.lede { color: #8b949e; margin: 0 0 28px; }
+  video { width: 100%; border-radius: 12px; background: #000; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .links a { color: #f0f6fc; background: #21262d; border: 1px solid #30363d; border-radius: 8px; padding: 10px 16px; text-decoration: none; }
+  .links a.primary { background: #2f6feb; border-color: #2f6feb; }
+  .links a:hover { filter: brightness(1.15); }
+  ul { color: #c9d1d9; padding-left: 20px; margin-top: 32px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">POKER MATH</p>
+  <h1>Do the biggest tournament winners actually play GTO?</h1>
+  <p class="lede">The top 1,000 live-tournament earners since 2011, graded hand by hand against a poker solver. 80 seconds.</p>
+  <video controls preload="metadata" poster="img/findings_video.png">
+    <source src="findings.mp4" type="video/mp4">
+    <a href="findings.mp4">Download the video</a>
+  </video>
+  <ul>
+    <li>1,439 hours of European Poker Tour livestreams, 23,737 hands read by computer vision, 13,691 decisions graded by a solver.</li>
+    <li>The 88 best-sampled players score 85–99% (median 94%). Accuracy falls street by street: flop 97%, turn 92%, river 89%.</li>
+    <li>Bigger winners lean slightly closer to GTO, but the link is weak (Spearman ρ = 0.23).</li>
+  </ul>
+  <div class="links">
+    <a class="primary" href="https://github.com/tylerhartmanbiz/Poker-Math/blob/main/LEADERBOARD.md">Full ranking of all 1,000</a>
+    <a href="https://github.com/tylerhartmanbiz/Poker-Math#4-the-top-1000-tournament-earners-vs-gto">Method and limits</a>
+    <a href="https://github.com/tylerhartmanbiz/Poker-Math">Code and data</a>
+  </div>
+</main>
+</body>
+</html>
